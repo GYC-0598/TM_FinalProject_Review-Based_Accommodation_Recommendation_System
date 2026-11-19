@@ -1,0 +1,10 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Model checkpoints
+output/models/
+output/checkpoints/
+
+# Keep evaluation results and demo examples

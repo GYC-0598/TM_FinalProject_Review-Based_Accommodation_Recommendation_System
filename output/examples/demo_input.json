@@ -1,0 +1,20 @@
+{
+  "aspects": ["Cleanliness", "Location", "Quietness", "Service", "Facilities", "Value", "Wi-Fi"],
+  "reviews": [
+    {
+      "review_id": "r001",
+      "listing_id": "A101",
+      "text": "The apartment was very clean. The location was close to the subway, but the room was noisy at night."
+    },
+    {
+      "review_id": "r002",
+      "listing_id": "A101",
+      "text": "The host was helpful and the Wi-Fi connection was reliable."
+    },
+    {
+      "review_id": "r003",
+      "listing_id": "B202",
+      "text": "The room was quiet and comfortable, but the price was too high."
+    }
+  ]
+}

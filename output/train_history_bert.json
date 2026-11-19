@@ -1,0 +1,23 @@
+{
+  "best_epoch": 3,
+  "history": [
+    {
+      "epoch": 1,
+      "average_training_loss": 0.3688479158775023,
+      "validation_macro_f1": 0.6319694305932163,
+      "validation_mentioned_f1": 0.8261258574410976
+    },
+    {
+      "epoch": 2,
+      "average_training_loss": 0.16340514577612333,
+      "validation_macro_f1": 0.6442650719720113,
+      "validation_mentioned_f1": 0.8405973788479122
+    },
+    {
+      "epoch": 3,
+      "average_training_loss": 0.10769790334782346,
+      "validation_macro_f1": 0.6639649362367099,
+      "validation_mentioned_f1": 0.8403053435114504
+    }
+  ]
+}
