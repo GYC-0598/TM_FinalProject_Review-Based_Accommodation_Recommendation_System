@@ -1,0 +1,30 @@
+[
+  {
+    "sentence_id": "s_example_001",
+    "labels": {
+      "Cleanliness": "Positive",
+      "Location": "Not Mentioned",
+      "Quietness": "Negative",
+      "Service": "Not Mentioned",
+      "Facilities": "Not Mentioned",
+      "Value": "Not Mentioned",
+      "Wi-Fi": "Not Mentioned"
+    },
+    "needs_review": false,
+    "reason": ""
+  },
+  {
+    "sentence_id": "s_example_002",
+    "labels": {
+      "Cleanliness": "Not Mentioned",
+      "Location": "Not Mentioned",
+      "Quietness": "Not Mentioned",
+      "Service": "Positive",
+      "Facilities": "Not Mentioned",
+      "Value": "Not Mentioned",
+      "Wi-Fi": "Negative"
+    },
+    "needs_review": false,
+    "reason": ""
+  }
+]

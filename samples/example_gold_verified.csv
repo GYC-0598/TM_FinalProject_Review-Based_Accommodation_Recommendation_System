@@ -1,0 +1,3 @@
+﻿set_type,sentence_id,listing_id,review_id,date,text,Cleanliness,Location,Quietness,Service,Facilities,Value,Wi-Fi,review_status,reviewer,notes
+random,s_example_001,A101,r001,2026-10-01,The room was spotless but very noisy at night.,Positive,Not Mentioned,Negative,Not Mentioned,Not Mentioned,Not Mentioned,Not Mentioned,verified,EXAMPLE_ONLY,SYNTHETIC EXAMPLE — NOT REAL AIRBNB DATA
+challenge,s_example_002,A102,r002,2026-10-01,The host was friendly but the internet was painfully slow.,Not Mentioned,Not Mentioned,Not Mentioned,Positive,Not Mentioned,Not Mentioned,Negative,verified,EXAMPLE_ONLY,SYNTHETIC EXAMPLE — NOT REAL AIRBNB DATA
