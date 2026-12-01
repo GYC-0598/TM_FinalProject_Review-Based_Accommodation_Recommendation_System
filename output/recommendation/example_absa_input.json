@@ -1,0 +1,23 @@
+{
+  "aspects": [
+    "Cleanliness",
+    "Location",
+    "Quietness",
+    "Service",
+    "Facilities",
+    "Value",
+    "Wi-Fi"
+  ],
+  "reviews": [
+    {
+      "review_id": "1740283419583603073",
+      "listing_id": "10150463",
+      "text": "​Great 4-night stay in Da’an! Clean, quiet, and super convenient location near NTU. Gregory and Risa were fantastic hosts. Highly recommended!"
+    },
+    {
+      "review_id": "1737461319570197319",
+      "listing_id": "10150463",
+      "text": "Gregory and Risa we're really kind and made my stay in Taipei worth it!"
+    }
+  ]
+}

@@ -1,0 +1,301 @@
+﻿case_id,method,rank,listing_id,score,rating,name
+case_01,rating,1,1305414523783704994,1.0,5.0,Taipei Main Warm Cozy 2B1b
+case_01,rating,2,1498270759104675795,1.0,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_01,rating,3,1578775250809521393,1.0,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_01,rating,4,911315797800647176,1.0,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_01,rating,5,1505551941770178517,0.9960000000000001,4.98,9.6台北西門町/三床露臺房
+case_02,rating,1,1305414523783704994,1.0,5.0,Taipei Main Warm Cozy 2B1b
+case_02,rating,2,1498270759104675795,1.0,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_02,rating,3,1578775250809521393,1.0,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_02,rating,4,911315797800647176,1.0,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_02,rating,5,1505551941770178517,0.9960000000000001,4.98,9.6台北西門町/三床露臺房
+case_03,rating,1,1305414523783704994,1.0,5.0,Taipei Main Warm Cozy 2B1b
+case_03,rating,2,1498270759104675795,1.0,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_03,rating,3,1578775250809521393,1.0,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_03,rating,4,911315797800647176,1.0,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_03,rating,5,1505551941770178517,0.9960000000000001,4.98,9.6台北西門町/三床露臺房
+case_04,rating,1,1305414523783704994,1.0,5.0,Taipei Main Warm Cozy 2B1b
+case_04,rating,2,1498270759104675795,1.0,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_04,rating,3,1578775250809521393,1.0,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_04,rating,4,911315797800647176,1.0,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_04,rating,5,1505551941770178517,0.9960000000000001,4.98,9.6台北西門町/三床露臺房
+case_05,rating,1,1305414523783704994,1.0,5.0,Taipei Main Warm Cozy 2B1b
+case_05,rating,2,1498270759104675795,1.0,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_05,rating,3,1578775250809521393,1.0,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_05,rating,4,911315797800647176,1.0,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_05,rating,5,1505551941770178517,0.9960000000000001,4.98,9.6台北西門町/三床露臺房
+case_06,rating,1,1305414523783704994,1.0,5.0,Taipei Main Warm Cozy 2B1b
+case_06,rating,2,1498270759104675795,1.0,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_06,rating,3,1578775250809521393,1.0,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_06,rating,4,911315797800647176,1.0,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_06,rating,5,1505551941770178517,0.9960000000000001,4.98,9.6台北西門町/三床露臺房
+case_07,rating,1,1305414523783704994,1.0,5.0,Taipei Main Warm Cozy 2B1b
+case_07,rating,2,1498270759104675795,1.0,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_07,rating,3,1578775250809521393,1.0,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_07,rating,4,911315797800647176,1.0,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_07,rating,5,1505551941770178517,0.9960000000000001,4.98,9.6台北西門町/三床露臺房
+case_08,rating,1,1305414523783704994,1.0,5.0,Taipei Main Warm Cozy 2B1b
+case_08,rating,2,1498270759104675795,1.0,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_08,rating,3,1578775250809521393,1.0,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_08,rating,4,911315797800647176,1.0,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_08,rating,5,1505551941770178517,0.9960000000000001,4.98,9.6台北西門町/三床露臺房
+case_09,rating,1,1305414523783704994,1.0,5.0,Taipei Main Warm Cozy 2B1b
+case_09,rating,2,1498270759104675795,1.0,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_09,rating,3,1578775250809521393,1.0,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_09,rating,4,911315797800647176,1.0,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_09,rating,5,1505551941770178517,0.9960000000000001,4.98,9.6台北西門町/三床露臺房
+case_10,rating,1,1305414523783704994,1.0,5.0,Taipei Main Warm Cozy 2B1b
+case_10,rating,2,1498270759104675795,1.0,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_10,rating,3,1578775250809521393,1.0,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_10,rating,4,911315797800647176,1.0,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_10,rating,5,1505551941770178517,0.9960000000000001,4.98,9.6台北西門町/三床露臺房
+case_11,rating,1,1305414523783704994,1.0,5.0,Taipei Main Warm Cozy 2B1b
+case_11,rating,2,1498270759104675795,1.0,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_11,rating,3,1578775250809521393,1.0,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_11,rating,4,911315797800647176,1.0,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_11,rating,5,1505551941770178517,0.9960000000000001,4.98,9.6台北西門町/三床露臺房
+case_12,rating,1,1305414523783704994,1.0,5.0,Taipei Main Warm Cozy 2B1b
+case_12,rating,2,1498270759104675795,1.0,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_12,rating,3,1578775250809521393,1.0,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_12,rating,4,911315797800647176,1.0,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_12,rating,5,1505551941770178517,0.9960000000000001,4.98,9.6台北西門町/三床露臺房
+case_13,rating,1,1305414523783704994,1.0,5.0,Taipei Main Warm Cozy 2B1b
+case_13,rating,2,1498270759104675795,1.0,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_13,rating,3,1578775250809521393,1.0,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_13,rating,4,911315797800647176,1.0,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_13,rating,5,1505551941770178517,0.9960000000000001,4.98,9.6台北西門町/三床露臺房
+case_14,rating,1,1305414523783704994,1.0,5.0,Taipei Main Warm Cozy 2B1b
+case_14,rating,2,1498270759104675795,1.0,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_14,rating,3,1578775250809521393,1.0,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_14,rating,4,911315797800647176,1.0,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_14,rating,5,1505551941770178517,0.9960000000000001,4.98,9.6台北西門町/三床露臺房
+case_15,rating,1,1305414523783704994,1.0,5.0,Taipei Main Warm Cozy 2B1b
+case_15,rating,2,1498270759104675795,1.0,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_15,rating,3,1578775250809521393,1.0,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_15,rating,4,911315797800647176,1.0,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_15,rating,5,1505551941770178517,0.9960000000000001,4.98,9.6台北西門町/三床露臺房
+case_16,rating,1,1305414523783704994,1.0,5.0,Taipei Main Warm Cozy 2B1b
+case_16,rating,2,1498270759104675795,1.0,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_16,rating,3,1578775250809521393,1.0,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_16,rating,4,911315797800647176,1.0,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_16,rating,5,1505551941770178517,0.9960000000000001,4.98,9.6台北西門町/三床露臺房
+case_17,rating,1,1305414523783704994,1.0,5.0,Taipei Main Warm Cozy 2B1b
+case_17,rating,2,1498270759104675795,1.0,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_17,rating,3,1578775250809521393,1.0,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_17,rating,4,911315797800647176,1.0,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_17,rating,5,1505551941770178517,0.9960000000000001,4.98,9.6台北西門町/三床露臺房
+case_18,rating,1,1305414523783704994,1.0,5.0,Taipei Main Warm Cozy 2B1b
+case_18,rating,2,1498270759104675795,1.0,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_18,rating,3,1578775250809521393,1.0,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_18,rating,4,911315797800647176,1.0,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_18,rating,5,1505551941770178517,0.9960000000000001,4.98,9.6台北西門町/三床露臺房
+case_19,rating,1,1305414523783704994,1.0,5.0,Taipei Main Warm Cozy 2B1b
+case_19,rating,2,1498270759104675795,1.0,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_19,rating,3,1578775250809521393,1.0,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_19,rating,4,911315797800647176,1.0,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_19,rating,5,1505551941770178517,0.9960000000000001,4.98,9.6台北西門町/三床露臺房
+case_20,rating,1,1305414523783704994,1.0,5.0,Taipei Main Warm Cozy 2B1b
+case_20,rating,2,1498270759104675795,1.0,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_20,rating,3,1578775250809521393,1.0,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_20,rating,4,911315797800647176,1.0,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_20,rating,5,1505551941770178517,0.9960000000000001,4.98,9.6台北西門町/三床露臺房
+case_01,tfidf,1,1383166539850383952,0.7461910526315789,4.83,Cozy Place @ Ximen MRT
+case_01,tfidf,2,1466687615711464846,0.7404374736842105,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_01,tfidf,3,9686963,0.7395111578947369,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_01,tfidf,4,1305414523783704994,0.7266162105263158,5.0,Taipei Main Warm Cozy 2B1b
+case_01,tfidf,5,1491249209370879427,0.7235003684210527,4.95,a 城市舒眠提案｜像家一樣溫暖的靜謐空間｜3 mins to blue n brown lines
+case_02,tfidf,1,1305414523783704994,0.8406874000000001,5.0,Taipei Main Warm Cozy 2B1b
+case_02,tfidf,2,9686963,0.8400516000000002,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_02,tfidf,3,1383166539850383952,0.8367275999999999,4.83,Cozy Place @ Ximen MRT
+case_02,tfidf,4,1466687615711464846,0.8357410000000001,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_02,tfidf,5,1270851241063358413,0.8304599333333335,4.87,H42｜3-6Pax・Bidet・500mToXimenMRT・Microwave・Lift
+case_03,tfidf,1,1466687615711464846,0.7410584999999998,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_03,tfidf,2,9686963,0.7363020454545456,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_03,tfidf,3,1383166539850383952,0.7357890454545455,4.83,Cozy Place @ Ximen MRT
+case_03,tfidf,4,990565569140981821,0.731164,4.84,TPEHS  HK401/午後空間/西門町/夜市/台北車站/捷運西門町站走路6分鐘/電梯/住1-6人
+case_03,tfidf,5,1305414523783704994,0.726913090909091,5.0,Taipei Main Warm Cozy 2B1b
+case_04,tfidf,1,1383166539850383952,0.8058021764705882,4.83,Cozy Place @ Ximen MRT
+case_04,tfidf,2,1305414523783704994,0.8048628823529411,5.0,Taipei Main Warm Cozy 2B1b
+case_04,tfidf,3,9686963,0.8035985882352942,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_04,tfidf,4,1466687615711464846,0.8034415294117647,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_04,tfidf,5,990565569140981821,0.7998069411764706,4.84,TPEHS  HK401/午後空間/西門町/夜市/台北車站/捷運西門町站走路6分鐘/電梯/住1-6人
+case_05,tfidf,1,1383166539850383952,0.8086264999999999,4.83,Cozy Place @ Ximen MRT
+case_05,tfidf,2,9686963,0.8060579999999999,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_05,tfidf,3,1466687615711464846,0.8056468888888889,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_05,tfidf,4,1305414523783704994,0.7917736666666667,5.0,Taipei Main Warm Cozy 2B1b
+case_05,tfidf,5,1491249209370879427,0.7860757777777779,4.95,a 城市舒眠提案｜像家一樣溫暖的靜謐空間｜3 mins to blue n brown lines
+case_06,tfidf,1,1466687615711464846,0.83295045,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_06,tfidf,2,1305414523783704994,0.8286704,5.0,Taipei Main Warm Cozy 2B1b
+case_06,tfidf,3,9686963,0.8275355000000001,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_06,tfidf,4,1324623588271554802,0.8130626,4.82,MUJI Loft 無印頂級家庭房 3Mins XimenMRT 西門町簡約自然 大片採光
+case_06,tfidf,5,693846133972752412,0.81219285,4.95,走路2mins永春MRT饒河夜市Taipei 101大廚房大多人空間
+case_07,tfidf,1,1466687615711464846,0.8446268888888889,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_07,tfidf,2,1305414523783704994,0.8442693888888889,5.0,Taipei Main Warm Cozy 2B1b
+case_07,tfidf,3,9686963,0.8412825555555555,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_07,tfidf,4,1324623588271554802,0.8307956666666666,4.82,MUJI Loft 無印頂級家庭房 3Mins XimenMRT 西門町簡約自然 大片採光
+case_07,tfidf,5,53266572,0.8290255,4.98,西門 Ximen 捷運步行4分鐘，高樓層好安靜- Ur home away from home
+case_08,tfidf,1,1466687615711464846,0.7847598333333333,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_08,tfidf,2,1305414523783704994,0.7803777222222222,5.0,Taipei Main Warm Cozy 2B1b
+case_08,tfidf,3,990565569140981821,0.780241,4.84,TPEHS  HK401/午後空間/西門町/夜市/台北車站/捷運西門町站走路6分鐘/電梯/住1-6人
+case_08,tfidf,4,9686963,0.7759655,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_08,tfidf,5,1383166539850383952,0.7700161666666667,4.83,Cozy Place @ Ximen MRT
+case_09,tfidf,1,1383166539850383952,0.8126226666666665,4.83,Cozy Place @ Ximen MRT
+case_09,tfidf,2,9686963,0.8119257777777777,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_09,tfidf,3,1466687615711464846,0.8110934444444445,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_09,tfidf,4,1305414523783704994,0.7985741111111112,5.0,Taipei Main Warm Cozy 2B1b
+case_09,tfidf,5,990565569140981821,0.7963784999999999,4.84,TPEHS  HK401/午後空間/西門町/夜市/台北車站/捷運西門町站走路6分鐘/電梯/住1-6人
+case_10,tfidf,1,1466687615711464846,0.7711738947368422,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_10,tfidf,2,9686963,0.7665238421052633,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_10,tfidf,3,1305414523783704994,0.7663017894736842,5.0,Taipei Main Warm Cozy 2B1b
+case_10,tfidf,4,990565569140981821,0.7587348947368421,4.84,TPEHS  HK401/午後空間/西門町/夜市/台北車站/捷運西門町站走路6分鐘/電梯/住1-6人
+case_10,tfidf,5,1383166539850383952,0.7528949473684211,4.83,Cozy Place @ Ximen MRT
+case_11,tfidf,1,1383166539850383952,0.7907894,4.83,Cozy Place @ Ximen MRT
+case_11,tfidf,2,9686963,0.7774548666666667,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_11,tfidf,3,1466687615711464846,0.7758719333333333,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_11,tfidf,4,1491249209370879427,0.7627752666666667,4.95,a 城市舒眠提案｜像家一樣溫暖的靜謐空間｜3 mins to blue n brown lines
+case_11,tfidf,5,1305414523783704994,0.7595109999999999,5.0,Taipei Main Warm Cozy 2B1b
+case_12,tfidf,1,9686963,0.8681408823529413,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_12,tfidf,2,1305414523783704994,0.8680434705882353,5.0,Taipei Main Warm Cozy 2B1b
+case_12,tfidf,3,1466687615711464846,0.8624472941176471,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_12,tfidf,4,1270851241063358413,0.8584874117647059,4.87,H42｜3-6Pax・Bidet・500mToXimenMRT・Microwave・Lift
+case_12,tfidf,5,1383166539850383952,0.8581209999999999,4.83,Cozy Place @ Ximen MRT
+case_13,tfidf,1,1466687615711464846,0.8292674444444444,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_13,tfidf,2,1305414523783704994,0.8287815555555555,5.0,Taipei Main Warm Cozy 2B1b
+case_13,tfidf,3,9686963,0.8250430555555556,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_13,tfidf,4,990565569140981821,0.8233736111111112,4.84,TPEHS  HK401/午後空間/西門町/夜市/台北車站/捷運西門町站走路6分鐘/電梯/住1-6人
+case_13,tfidf,5,1383166539850383952,0.8145637222222223,4.83,Cozy Place @ Ximen MRT
+case_14,tfidf,1,1466687615711464846,0.7569522083333333,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_14,tfidf,2,9686963,0.7513324166666667,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_14,tfidf,3,1383166539850383952,0.7467978333333333,4.83,Cozy Place @ Ximen MRT
+case_14,tfidf,4,990565569140981821,0.7450555833333333,4.84,TPEHS  HK401/午後空間/西門町/夜市/台北車站/捷運西門町站走路6分鐘/電梯/住1-6人
+case_14,tfidf,5,1305414523783704994,0.7436661666666667,5.0,Taipei Main Warm Cozy 2B1b
+case_15,tfidf,1,1305414523783704994,0.8751639473684211,5.0,Taipei Main Warm Cozy 2B1b
+case_15,tfidf,2,9686963,0.8737248421052631,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_15,tfidf,3,1466687615711464846,0.8701585789473685,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_15,tfidf,4,1270851241063358413,0.8614292105263158,4.87,H42｜3-6Pax・Bidet・500mToXimenMRT・Microwave・Lift
+case_15,tfidf,5,1383166539850383952,0.8596008947368421,4.83,Cozy Place @ Ximen MRT
+case_16,tfidf,1,1383166539850383952,0.7767386999999999,4.83,Cozy Place @ Ximen MRT
+case_16,tfidf,2,1466687615711464846,0.761749,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_16,tfidf,3,9686963,0.760869,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_16,tfidf,4,990565569140981821,0.75513365,4.84,TPEHS  HK401/午後空間/西門町/夜市/台北車站/捷運西門町站走路6分鐘/電梯/住1-6人
+case_16,tfidf,5,1305414523783704994,0.7486187999999999,5.0,Taipei Main Warm Cozy 2B1b
+case_17,tfidf,1,1305414523783704994,0.867272052631579,5.0,Taipei Main Warm Cozy 2B1b
+case_17,tfidf,2,1466687615711464846,0.8661603684210526,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_17,tfidf,3,9686963,0.861298052631579,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_17,tfidf,4,1324623588271554802,0.8530407368421052,4.82,MUJI Loft 無印頂級家庭房 3Mins XimenMRT 西門町簡約自然 大片採光
+case_17,tfidf,5,53266572,0.8529386315789473,4.98,西門 Ximen 捷運步行4分鐘，高樓層好安靜- Ur home away from home
+case_18,tfidf,1,1466687615711464846,0.8028231363636364,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_18,tfidf,2,9686963,0.8002847727272727,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_18,tfidf,3,1305414523783704994,0.8001464545454545,5.0,Taipei Main Warm Cozy 2B1b
+case_18,tfidf,4,1383166539850383952,0.7884704545454546,4.83,Cozy Place @ Ximen MRT
+case_18,tfidf,5,693846133972752412,0.7849771818181818,4.95,走路2mins永春MRT饒河夜市Taipei 101大廚房大多人空間
+case_19,tfidf,1,1305414523783704994,0.813389,5.0,Taipei Main Warm Cozy 2B1b
+case_19,tfidf,2,1383166539850383952,0.8126226666666665,4.83,Cozy Place @ Ximen MRT
+case_19,tfidf,3,9686963,0.8119257777777777,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_19,tfidf,4,1466687615711464846,0.8110934444444445,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_19,tfidf,5,990565569140981821,0.8069605,4.84,TPEHS  HK401/午後空間/西門町/夜市/台北車站/捷運西門町站走路6分鐘/電梯/住1-6人
+case_20,tfidf,1,1466687615711464846,0.8204179523809524,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_20,tfidf,2,9686963,0.817229619047619,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_20,tfidf,3,1383166539850383952,0.8128194285714285,4.83,Cozy Place @ Ximen MRT
+case_20,tfidf,4,1305414523783704994,0.8076364285714286,5.0,Taipei Main Warm Cozy 2B1b
+case_20,tfidf,5,990565569140981821,0.7962664761904763,4.84,TPEHS  HK401/午後空間/西門町/夜市/台北車站/捷運西門町站走路6分鐘/電梯/住1-6人
+case_01,bert,1,632364417150708971,0.7505227368421052,4.84,Spacious 2-Bed Home in Shida Market great location
+case_01,bert,2,1305414523783704994,0.7406833157894737,5.0,Taipei Main Warm Cozy 2B1b
+case_01,bert,3,1578775250809521393,0.7292682631578947,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_01,bert,4,33006645,0.7257775789473685,4.8,H&K 3/2 New Deco Taipei 101/WTC MRT 1 minute TICC
+case_01,bert,5,1383166539850383952,0.7230314210526316,4.83,Cozy Place @ Ximen MRT
+case_02,bert,1,632364417150708971,0.8315317999999999,4.84,Spacious 2-Bed Home in Shida Market great location
+case_02,bert,2,1305414523783704994,0.8176533333333332,5.0,Taipei Main Warm Cozy 2B1b
+case_02,bert,3,19170812,0.8118459333333334,4.71,【北車暖暖4人房A】※ 北車1分鐘※洗烘衣機※24小時櫃台※高樓景觀
+case_02,bert,4,1578775250809521393,0.8001233333333333,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_02,bert,5,27450963,0.7947658666666667,4.82,"River View, New, Modern, Footstep to Night Market"
+case_03,bert,1,632364417150708971,0.7599936818181817,4.84,Spacious 2-Bed Home in Shida Market great location
+case_03,bert,2,1383166539850383952,0.7410800909090909,4.83,Cozy Place @ Ximen MRT
+case_03,bert,3,1305414523783704994,0.7384861818181818,5.0,Taipei Main Warm Cozy 2B1b
+case_03,bert,4,1292408143687836594,0.7358557727272728,4.95,Stylish 1B1b Taipei Main Station
+case_03,bert,5,1578775250809521393,0.7281251363636364,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_04,bert,1,632364417150708971,0.8182839411764706,4.84,Spacious 2-Bed Home in Shida Market great location
+case_04,bert,2,1292408143687836594,0.7950548823529412,4.95,Stylish 1B1b Taipei Main Station
+case_04,bert,3,19170812,0.7913972941176469,4.71,【北車暖暖4人房A】※ 北車1分鐘※洗烘衣機※24小時櫃台※高樓景觀
+case_04,bert,4,1305414523783704994,0.788761705882353,5.0,Taipei Main Warm Cozy 2B1b
+case_04,bert,5,1272810062209649155,0.7872888235294117,4.96,H&K 4/2 Sheraton NTU Hospital Shandao Temple MRT
+case_05,bert,1,1305414523783704994,0.8022841666666666,5.0,Taipei Main Warm Cozy 2B1b
+case_05,bert,2,1578775250809521393,0.7901181111111112,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_05,bert,3,632364417150708971,0.7811073333333334,4.84,Spacious 2-Bed Home in Shida Market great location
+case_05,bert,4,33006645,0.7727273333333334,4.8,H&K 3/2 New Deco Taipei 101/WTC MRT 1 minute TICC
+case_05,bert,5,27450963,0.7631081666666666,4.82,"River View, New, Modern, Footstep to Night Market"
+case_06,bert,1,1305414523783704994,0.81670335,5.0,Taipei Main Warm Cozy 2B1b
+case_06,bert,2,632364417150708971,0.8023298999999999,4.84,Spacious 2-Bed Home in Shida Market great location
+case_06,bert,3,1272810062209649155,0.8018471,4.96,H&K 4/2 Sheraton NTU Hospital Shandao Temple MRT
+case_06,bert,4,1578775250809521393,0.8011225,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_06,bert,5,53266572,0.7905756000000002,4.98,西門 Ximen 捷運步行4分鐘，高樓層好安靜- Ur home away from home
+case_07,bert,1,1305414523783704994,0.8245518333333334,5.0,Taipei Main Warm Cozy 2B1b
+case_07,bert,2,632364417150708971,0.8190045555555555,4.84,Spacious 2-Bed Home in Shida Market great location
+case_07,bert,3,1272810062209649155,0.8143618888888889,4.96,H&K 4/2 Sheraton NTU Hospital Shandao Temple MRT
+case_07,bert,4,53266572,0.8117595555555556,4.98,西門 Ximen 捷運步行4分鐘，高樓層好安靜- Ur home away from home
+case_07,bert,5,1578775250809521393,0.8096605555555556,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_08,bert,1,632364417150708971,0.7939467777777778,4.84,Spacious 2-Bed Home in Shida Market great location
+case_08,bert,2,1272810062209649155,0.7868045555555555,4.96,H&K 4/2 Sheraton NTU Hospital Shandao Temple MRT
+case_08,bert,3,1292408143687836594,0.7791818333333332,4.95,Stylish 1B1b Taipei Main Station
+case_08,bert,4,1305414523783704994,0.7711030555555556,5.0,Taipei Main Warm Cozy 2B1b
+case_08,bert,5,1383166539850383952,0.7709378333333333,4.83,Cozy Place @ Ximen MRT
+case_09,bert,1,1305414523783704994,0.8058708333333333,5.0,Taipei Main Warm Cozy 2B1b
+case_09,bert,2,632364417150708971,0.8001037222222221,4.84,Spacious 2-Bed Home in Shida Market great location
+case_09,bert,3,1578775250809521393,0.7916191666666665,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_09,bert,4,27450963,0.7892889999999999,4.82,"River View, New, Modern, Footstep to Night Market"
+case_09,bert,5,1383166539850383952,0.7826651666666666,4.83,Cozy Place @ Ximen MRT
+case_10,bert,1,632364417150708971,0.7901605263157895,4.84,Spacious 2-Bed Home in Shida Market great location
+case_10,bert,2,1292408143687836594,0.7679228947368422,4.95,Stylish 1B1b Taipei Main Station
+case_10,bert,3,1383166539850383952,0.7624258947368421,4.83,Cozy Place @ Ximen MRT
+case_10,bert,4,1305414523783704994,0.7580798421052632,5.0,Taipei Main Warm Cozy 2B1b
+case_10,bert,5,990565569140981821,0.7549708947368421,4.84,TPEHS  HK401/午後空間/西門町/夜市/台北車站/捷運西門町站走路6分鐘/電梯/住1-6人
+case_11,bert,1,1305414523783704994,0.7784287333333333,5.0,Taipei Main Warm Cozy 2B1b
+case_11,bert,2,1578775250809521393,0.7654064666666667,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_11,bert,3,33006645,0.7647728,4.8,H&K 3/2 New Deco Taipei 101/WTC MRT 1 minute TICC
+case_11,bert,4,27450963,0.7618835999999999,4.82,"River View, New, Modern, Footstep to Night Market"
+case_11,bert,5,632364417150708971,0.7613287333333333,4.84,Spacious 2-Bed Home in Shida Market great location
+case_12,bert,1,1305414523783704994,0.8418194705882353,5.0,Taipei Main Warm Cozy 2B1b
+case_12,bert,2,632364417150708971,0.8368460588235295,4.84,Spacious 2-Bed Home in Shida Market great location
+case_12,bert,3,1578775250809521393,0.8253987058823529,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_12,bert,4,9686963,0.8232411764705883,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_12,bert,5,1270851241063358413,0.8191036470588235,4.87,H42｜3-6Pax・Bidet・500mToXimenMRT・Microwave・Lift
+case_13,bert,1,632364417150708971,0.8304740555555555,4.84,Spacious 2-Bed Home in Shida Market great location
+case_13,bert,2,1292408143687836594,0.8211266111111111,4.95,Stylish 1B1b Taipei Main Station
+case_13,bert,3,19170812,0.8131424444444444,4.71,【北車暖暖4人房A】※ 北車1分鐘※洗烘衣機※24小時櫃台※高樓景觀
+case_13,bert,4,1305414523783704994,0.810860111111111,5.0,Taipei Main Warm Cozy 2B1b
+case_13,bert,5,1383166539850383952,0.8064746111111112,4.83,Cozy Place @ Ximen MRT
+case_14,bert,1,632364417150708971,0.7677719999999999,4.84,Spacious 2-Bed Home in Shida Market great location
+case_14,bert,2,1305414523783704994,0.7520004166666667,5.0,Taipei Main Warm Cozy 2B1b
+case_14,bert,3,1383166539850383952,0.7491150833333333,4.83,Cozy Place @ Ximen MRT
+case_14,bert,4,1292408143687836594,0.7485015416666666,4.95,Stylish 1B1b Taipei Main Station
+case_14,bert,5,1578775250809521393,0.7411870833333335,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_15,bert,1,1305414523783704994,0.8480912105263158,5.0,Taipei Main Warm Cozy 2B1b
+case_15,bert,2,632364417150708971,0.8422035263157893,4.84,Spacious 2-Bed Home in Shida Market great location
+case_15,bert,3,9686963,0.8328174736842106,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_15,bert,4,1578775250809521393,0.8310068947368421,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_15,bert,5,53266572,0.828892052631579,4.98,西門 Ximen 捷運步行4分鐘，高樓層好安靜- Ur home away from home
+case_16,bert,1,632364417150708971,0.76855215,4.84,Spacious 2-Bed Home in Shida Market great location
+case_16,bert,2,1305414523783704994,0.7619825499999999,5.0,Taipei Main Warm Cozy 2B1b
+case_16,bert,3,27450963,0.7542698999999999,4.82,"River View, New, Modern, Footstep to Night Market"
+case_16,bert,4,1578775250809521393,0.75113825,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_16,bert,5,33006645,0.7478221,4.8,H&K 3/2 New Deco Taipei 101/WTC MRT 1 minute TICC
+case_17,bert,1,1305414523783704994,0.8437102631578947,5.0,Taipei Main Warm Cozy 2B1b
+case_17,bert,2,632364417150708971,0.8344841578947368,4.84,Spacious 2-Bed Home in Shida Market great location
+case_17,bert,3,19170812,0.8335337368421053,4.71,【北車暖暖4人房A】※ 北車1分鐘※洗烘衣機※24小時櫃台※高樓景觀
+case_17,bert,4,9686963,0.8276574736842106,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_17,bert,5,1578775250809521393,0.8238613157894736,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_18,bert,1,632364417150708971,0.7912090454545454,4.84,Spacious 2-Bed Home in Shida Market great location
+case_18,bert,2,1305414523783704994,0.7882853181818181,5.0,Taipei Main Warm Cozy 2B1b
+case_18,bert,3,1272810062209649155,0.7833169999999999,4.96,H&K 4/2 Sheraton NTU Hospital Shandao Temple MRT
+case_18,bert,4,1578775250809521393,0.7746448636363635,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_18,bert,5,9686963,0.7642603181818182,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_19,bert,1,632364417150708971,0.8247950555555555,4.84,Spacious 2-Bed Home in Shida Market great location
+case_19,bert,2,1292408143687836594,0.8021672222222223,4.95,Stylish 1B1b Taipei Main Station
+case_19,bert,3,19170812,0.799514111111111,4.71,【北車暖暖4人房A】※ 北車1分鐘※洗烘衣機※24小時櫃台※高樓景觀
+case_19,bert,4,1305414523783704994,0.7952888333333333,5.0,Taipei Main Warm Cozy 2B1b
+case_19,bert,5,1383166539850383952,0.7906016111111112,4.83,Cozy Place @ Ximen MRT
+case_20,bert,1,1305414523783704994,0.8133510952380951,5.0,Taipei Main Warm Cozy 2B1b
+case_20,bert,2,1578775250809521393,0.7995384761904761,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_20,bert,3,632364417150708971,0.7876158095238095,4.84,Spacious 2-Bed Home in Shida Market great location
+case_20,bert,4,33006645,0.7792208571428573,4.8,H&K 3/2 New Deco Taipei 101/WTC MRT 1 minute TICC
+case_20,bert,5,1272810062209649155,0.7742081904761905,4.96,H&K 4/2 Sheraton NTU Hospital Shandao Temple MRT

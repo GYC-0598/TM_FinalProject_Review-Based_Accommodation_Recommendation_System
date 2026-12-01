@@ -1,0 +1,42 @@
+{
+  "source_listings": 6367,
+  "source_reviews": 242159,
+  "english_reviews_after_filter_exclusion": 114596,
+  "eligible_listing_count": 2366,
+  "selected_listing_count": 100,
+  "selected_review_count": 1200,
+  "cases": 20,
+  "candidates_per_case": 10,
+  "human_pairs": 200,
+  "human_A_rows": 120,
+  "human_B_rows": 120,
+  "overlap_cases": [
+    "case_01",
+    "case_02",
+    "case_11",
+    "case_12"
+  ],
+  "seed": 20261201,
+  "rating_band_counts": {
+    "high": 50,
+    "mid": 35,
+    "low": 15
+  },
+  "district_counts": {
+    "萬華區": 34,
+    "中正區": 19,
+    "大安區": 14,
+    "信義區": 13,
+    "中山區": 9,
+    "大同區": 7,
+    "松山區": 3,
+    "士林區": 1
+  },
+  "source_price_note": "Inside Airbnb price unit not independently verified; use supplied numeric listing price only as contextual display.",
+  "sampling_note": "Deterministic heuristic English filter, not a validated language detector. All selected reviews and candidate pools fixed without model predictions.",
+  "source_scrape_ids": [
+    "20260928021031"
+  ],
+  "review_date_max": "2026-09-27",
+  "review_date_min": "2014-09-01"
+}

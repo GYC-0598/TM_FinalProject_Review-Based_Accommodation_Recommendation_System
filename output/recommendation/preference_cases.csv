@@ -1,0 +1,21 @@
+﻿case_id,title,preference_text,weight_cleanliness,weight_location,weight_quietness,weight_service,weight_facilities,weight_value,weight_wi_fi
+case_01,Quiet business trip,Quiet and clean accommodation to work and rest; location is less important.,5,1,5,1,2,1,4
+case_02,Metro access,Easy public transport access and a clean room; noise matters less.,4,5,1,1,1,2,1
+case_03,Remote work,"Reliable Wi-Fi, quiet rooms, and a comfortable workspace.",3,2,5,1,4,2,5
+case_04,Budget traveler,"Good value and convenient transport, while keeping cleanliness acceptable.",3,4,1,1,2,5,1
+case_05,Light sleeper,Very quiet room with good cleanliness and service.,4,1,5,4,2,1,1
+case_06,Comfort first,A clean comfortable room with facilities and good service.,5,1,2,4,5,1,2
+case_07,Host support,Responsive helpful host and an easy stay with good amenities.,3,2,1,5,4,1,2
+case_08,Affordable amenities,"Good value and strong facilities, with basic cleanliness.",3,1,1,1,5,5,2
+case_09,Quiet city stay,Quiet environment despite being close to city attractions and transport.,3,5,5,1,2,1,1
+case_10,Internet priority,Fast reliable Wi-Fi with practical facilities and convenient location.,2,4,2,1,4,1,5
+case_11,Careful cleanliness,Excellent cleanliness and a quiet environment; other factors are secondary.,5,1,5,1,1,1,1
+case_12,Helpful stay,"Friendly service, a clean room, and good location.",4,4,1,5,1,1,1
+case_13,Easy commute,"Easy access to metro or transport, strong value and useful facilities.",2,5,1,1,4,4,1
+case_14,Long work visit,"Comfortable facilities, reliable Wi-Fi and a quiet room.",3,2,5,2,5,2,5
+case_15,First-time visitor,"Safe convenient location and helpful hosts, with a clean room.",4,5,1,5,2,1,1
+case_16,Affordable quiet room,"Quiet, clean accommodation offering good value.",5,1,5,1,2,5,1
+case_17,Convenience and comfort,Convenient location with comfortable facilities and cleanliness.,5,5,1,1,5,1,1
+case_18,Reliable accommodation,"Clean stay and strong service, Wi-Fi and facilities.",5,1,2,5,4,1,4
+case_19,Value near attractions,"Good value near restaurants and transit, with acceptable cleanliness.",3,5,1,1,2,5,1
+case_20,Relaxed stay,"Quiet place, helpful service and clean comfortable facilities.",5,1,5,4,4,1,1
