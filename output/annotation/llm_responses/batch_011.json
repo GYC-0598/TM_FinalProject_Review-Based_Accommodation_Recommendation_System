@@ -1,0 +1,212 @@
+[
+  {
+    "sentence_id": "se099772401d0",
+    "labels": {
+      "Cleanliness": "Positive",
+      "Location": "Not Mentioned",
+      "Quietness": "Positive",
+      "Service": "Positive",
+      "Facilities": "Positive",
+      "Value": "Not Mentioned",
+      "Wi-Fi": "Not Mentioned"
+    },
+    "needs_review": false,
+    "reason": ""
+  },
+  {
+    "sentence_id": "s05ed52795ca7",
+    "labels": {
+      "Cleanliness": "Not Mentioned",
+      "Location": "Not Mentioned",
+      "Quietness": "Not Mentioned",
+      "Service": "Not Mentioned",
+      "Facilities": "Not Mentioned",
+      "Value": "Not Mentioned",
+      "Wi-Fi": "Not Mentioned"
+    },
+    "needs_review": true,
+    "reason": "\"convenient to find this stay\" 可能指好找（Location）或預訂方便，語意不明"
+  },
+  {
+    "sentence_id": "s92c12a73d4d2",
+    "labels": {
+      "Cleanliness": "Not Mentioned",
+      "Location": "Not Mentioned",
+      "Quietness": "Not Mentioned",
+      "Service": "Not Mentioned",
+      "Facilities": "Not Mentioned",
+      "Value": "Not Mentioned",
+      "Wi-Fi": "Not Mentioned"
+    },
+    "needs_review": false,
+    "reason": ""
+  },
+  {
+    "sentence_id": "sab4f67dbc8b0",
+    "labels": {
+      "Cleanliness": "Not Mentioned",
+      "Location": "Not Mentioned",
+      "Quietness": "Not Mentioned",
+      "Service": "Not Mentioned",
+      "Facilities": "Not Mentioned",
+      "Value": "Positive",
+      "Wi-Fi": "Not Mentioned"
+    },
+    "needs_review": true,
+    "reason": "句子語法不完整（very and cozy comfortable value）；cozy/comfortable 與窗外景觀是否算 Facilities 有疑義"
+  },
+  {
+    "sentence_id": "s5fe69a0d4424",
+    "labels": {
+      "Cleanliness": "Not Mentioned",
+      "Location": "Positive",
+      "Quietness": "Not Mentioned",
+      "Service": "Not Mentioned",
+      "Facilities": "Not Mentioned",
+      "Value": "Not Mentioned",
+      "Wi-Fi": "Not Mentioned"
+    },
+    "needs_review": false,
+    "reason": ""
+  },
+  {
+    "sentence_id": "sa40cefd99331",
+    "labels": {
+      "Cleanliness": "Not Mentioned",
+      "Location": "Not Mentioned",
+      "Quietness": "Not Mentioned",
+      "Service": "Not Mentioned",
+      "Facilities": "Not Mentioned",
+      "Value": "Not Mentioned",
+      "Wi-Fi": "Not Mentioned"
+    },
+    "needs_review": false,
+    "reason": ""
+  },
+  {
+    "sentence_id": "s77b7cd41d1eb",
+    "labels": {
+      "Cleanliness": "Not Mentioned",
+      "Location": "Not Mentioned",
+      "Quietness": "Not Mentioned",
+      "Service": "Positive",
+      "Facilities": "Negative",
+      "Value": "Not Mentioned",
+      "Wi-Fi": "Not Mentioned"
+    },
+    "needs_review": false,
+    "reason": ""
+  },
+  {
+    "sentence_id": "sf8efcb11e2f3",
+    "labels": {
+      "Cleanliness": "Not Mentioned",
+      "Location": "Not Mentioned",
+      "Quietness": "Not Mentioned",
+      "Service": "Positive",
+      "Facilities": "Not Mentioned",
+      "Value": "Not Mentioned",
+      "Wi-Fi": "Not Mentioned"
+    },
+    "needs_review": false,
+    "reason": ""
+  },
+  {
+    "sentence_id": "s0187ade32c9e",
+    "labels": {
+      "Cleanliness": "Not Mentioned",
+      "Location": "Not Mentioned",
+      "Quietness": "Positive",
+      "Service": "Not Mentioned",
+      "Facilities": "Not Mentioned",
+      "Value": "Not Mentioned",
+      "Wi-Fi": "Not Mentioned"
+    },
+    "needs_review": false,
+    "reason": ""
+  },
+  {
+    "sentence_id": "sc4d85d2cc138",
+    "labels": {
+      "Cleanliness": "Not Mentioned",
+      "Location": "Not Mentioned",
+      "Quietness": "Not Mentioned",
+      "Service": "Positive",
+      "Facilities": "Not Mentioned",
+      "Value": "Not Mentioned",
+      "Wi-Fi": "Not Mentioned"
+    },
+    "needs_review": false,
+    "reason": ""
+  },
+  {
+    "sentence_id": "s368b118217a3",
+    "labels": {
+      "Cleanliness": "Not Mentioned",
+      "Location": "Positive",
+      "Quietness": "Not Mentioned",
+      "Service": "Not Mentioned",
+      "Facilities": "Not Mentioned",
+      "Value": "Not Mentioned",
+      "Wi-Fi": "Not Mentioned"
+    },
+    "needs_review": false,
+    "reason": ""
+  },
+  {
+    "sentence_id": "s60e525576fc1",
+    "labels": {
+      "Cleanliness": "Not Mentioned",
+      "Location": "Not Mentioned",
+      "Quietness": "Not Mentioned",
+      "Service": "Positive",
+      "Facilities": "Not Mentioned",
+      "Value": "Not Mentioned",
+      "Wi-Fi": "Not Mentioned"
+    },
+    "needs_review": false,
+    "reason": ""
+  },
+  {
+    "sentence_id": "s4f5d5d52766e",
+    "labels": {
+      "Cleanliness": "Not Mentioned",
+      "Location": "Not Mentioned",
+      "Quietness": "Not Mentioned",
+      "Service": "Positive",
+      "Facilities": "Not Mentioned",
+      "Value": "Not Mentioned",
+      "Wi-Fi": "Not Mentioned"
+    },
+    "needs_review": false,
+    "reason": ""
+  },
+  {
+    "sentence_id": "sa3e30a40a53c",
+    "labels": {
+      "Cleanliness": "Not Mentioned",
+      "Location": "Not Mentioned",
+      "Quietness": "Not Mentioned",
+      "Service": "Not Mentioned",
+      "Facilities": "Not Mentioned",
+      "Value": "Not Mentioned",
+      "Wi-Fi": "Not Mentioned"
+    },
+    "needs_review": false,
+    "reason": ""
+  },
+  {
+    "sentence_id": "s692a8bf61b6f",
+    "labels": {
+      "Cleanliness": "Not Mentioned",
+      "Location": "Not Mentioned",
+      "Quietness": "Not Mentioned",
+      "Service": "Positive",
+      "Facilities": "Not Mentioned",
+      "Value": "Not Mentioned",
+      "Wi-Fi": "Not Mentioned"
+    },
+    "needs_review": false,
+    "reason": ""
+  }
+]
