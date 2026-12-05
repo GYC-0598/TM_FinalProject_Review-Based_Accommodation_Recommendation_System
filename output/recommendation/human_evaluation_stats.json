@@ -1,0 +1,9 @@
+{
+  "unique_case_listing_pairs": 200,
+  "total_ratings": 240,
+  "double_annotated_pairs": 40,
+  "double_annotated_exact_agreement": 0.675,
+  "double_annotated_mean_absolute_difference": 0.325,
+  "ground_truth_method": "mean of independent 0..3 human judgments for overlapping pairs; single human label otherwise",
+  "major_disagreements_resolved": true
+}
