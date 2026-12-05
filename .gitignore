@@ -10,5 +10,6 @@ output/checkpoints/
 # Some README files
 airbnb_dataset_README_zh.md
 annotation_guidelines_zh.md
+msg.md
 
 # Keep evaluation results and demo examples

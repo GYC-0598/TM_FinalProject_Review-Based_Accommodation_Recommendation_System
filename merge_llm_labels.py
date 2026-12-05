@@ -16,7 +16,7 @@ LABELS = {"Positive", "Negative", "Neutral", "Not Mentioned"}
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("--template", default="./output/annotation/airbnb_annotation_template.csv")
+    p.add_argument("--template", default="./samples/airbnb_annotation_template.csv")
     p.add_argument("--labels", nargs="*", default=[], help="One or more LLM JSON output files")
     p.add_argument("--labels-dir", default=None, help="Directory containing batch*.json LLM results")
     p.add_argument("--out", default="./output/annotation/airbnb_for_review.csv")
