@@ -1,0 +1,2 @@
+﻿analysis,model,aspects,threshold,n,r_squared,adjusted_r_squared,hc3_joint_f,hc3_joint_p,df_num,df_denom,sse,outside_rating_range_fitted
+main,bert,"cleanliness,location,service,facilities",1,98,0.48257369006982564,0.4603187950190655,22.541586620901565,4.90179003606805e-13,4.0,93.0,1.7771186129802232,0

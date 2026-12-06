@@ -1,0 +1,2 @@
+﻿analysis,model,aspects,threshold,n,r_squared,adjusted_r_squared,hc3_joint_f,hc3_joint_p,df_num,df_denom,sse,outside_rating_range_fitted
+tfidf_common_bert,tfidf,"cleanliness,location,service,facilities",1,98,0.4304082247950223,0.4059096538184641,11.619540151738333,1.0771456759021632e-07,4.0,93.0,1.9562827132888,0

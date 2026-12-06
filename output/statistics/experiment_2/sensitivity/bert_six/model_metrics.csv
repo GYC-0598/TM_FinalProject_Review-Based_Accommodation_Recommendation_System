@@ -1,0 +1,2 @@
+﻿analysis,model,aspects,threshold,n,r_squared,adjusted_r_squared,hc3_joint_f,hc3_joint_p,df_num,df_denom,sse,outside_rating_range_fitted
+bert_six,bert,"cleanliness,location,service,facilities,quietness,value",1,68,0.5879610613306041,0.5474326411336143,16.739415185446187,2.6435345800972176e-11,6.0,61.0,0.817819732987943,0

@@ -1,0 +1,8 @@
+﻿stage,n
+matched_listings,100
+valid_rating,100
+valid_cleanliness_count_and_score,98
+valid_location_count_and_score,98
+valid_service_count_and_score,98
+valid_facilities_count_and_score,98
+final_common_sample,68

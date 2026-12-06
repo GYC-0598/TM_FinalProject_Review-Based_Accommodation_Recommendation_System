@@ -1,0 +1,30 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                 rating   R-squared:                       0.483
+Model:                            OLS   Adj. R-squared:                  0.460
+Method:                 Least Squares   F-statistic:                     22.54
+Date:                Sun, 06 Dec 2026   Prob (F-statistic):           4.90e-13
+Time:                        19:14:04   Log-Likelihood:                 57.433
+No. Observations:                  98   AIC:                            -104.9
+Df Residuals:                      93   BIC:                            -91.94
+Df Model:                           4                                         
+Covariance Type:                  HC3                                         
+=================================================================================
+                    coef    std err          t      P>|t|      [0.025      0.975]
+---------------------------------------------------------------------------------
+const             4.7608      0.015    327.177      0.000       4.732       4.790
+z_cleanliness     0.0264      0.024      1.081      0.283      -0.022       0.075
+z_location        0.0236      0.016      1.493      0.139      -0.008       0.055
+z_service         0.0121      0.020      0.601      0.549      -0.028       0.052
+z_facilities      0.0985      0.026      3.847      0.000       0.048       0.149
+==============================================================================
+Omnibus:                       17.751   Durbin-Watson:                   1.808
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               24.233
+Skew:                          -0.866   Prob(JB):                     5.47e-06
+Kurtosis:                       4.713   Cond. No.                         2.39
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+
+HC3 joint F test: <F test: F=22.541586620901565, p=4.90179003606805e-13, df_denom=93, df_num=4>

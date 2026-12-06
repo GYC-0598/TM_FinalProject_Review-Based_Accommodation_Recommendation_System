@@ -1,0 +1,6 @@
+﻿analysis,status,n_eligible
+bert_common_tfidf,ok,98
+tfidf_common_bert,ok,98
+bert_threshold_3,ok,90
+bert_four_on_six_sample,ok,68
+bert_six,ok,68

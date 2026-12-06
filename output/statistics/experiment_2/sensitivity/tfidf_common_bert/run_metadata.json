@@ -1,0 +1,43 @@
+{
+  "python": "3.13.14",
+  "packages": {
+    "numpy": "2.5.3",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.11.2"
+  },
+  "input_sha256": {
+    "C:\\TextMining\\TextMining_FinalProject\\output\\recommendation\\selected_listings.csv": "2dbb65e89539dd2b7cd10a534a0e11c0c082f58ba8cf3558b0803b61e27df249",
+    "C:\\TextMining\\TextMining_FinalProject\\output\\recommendation\\profiles_tfidf.csv": "9bc9c45d9034e489ee9e65de4eb6b4279ddcddd06ea4fe10ea9e03e3e1238455",
+    "C:\\TextMining\\TextMining_FinalProject\\output\\recommendation\\profiles_bert.csv": "9511e15a8627224dd8a030e7ca6b44d6edfbdcaa658484bbdbf0a035c4595a70"
+  },
+  "seed": 20261201,
+  "bootstrap": 5000,
+  "alpha": 0.05,
+  "analysis": "tfidf_common_bert",
+  "model": "tfidf",
+  "aspects": [
+    "cleanliness",
+    "location",
+    "service",
+    "facilities"
+  ],
+  "threshold": 1,
+  "n": 98,
+  "r_squared": 0.4304082247950223,
+  "adjusted_r_squared": 0.4059096538184641,
+  "hc3_joint_f": 11.619540151738333,
+  "hc3_joint_p": 1.0771456759021632e-07,
+  "df_num": 4.0,
+  "df_denom": 93.0,
+  "sse": 1.9562827132888,
+  "outside_rating_range_fitted": 0,
+  "notes": [
+    "Spearman and HC3 coefficient Holm families are separate; individual 95% CIs are not adjusted.",
+    "Z scores use sample SD (ddof=1); rating stays in stars.",
+    "Missing or zero evidence scores are NA, not 0.5.",
+    "Bootstrap resamples listing rows; stratified selection and model error limit inference.",
+    "Association, not causation."
+  ]
+}

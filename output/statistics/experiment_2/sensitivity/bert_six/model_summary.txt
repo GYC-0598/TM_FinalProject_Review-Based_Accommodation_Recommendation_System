@@ -1,0 +1,32 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                 rating   R-squared:                       0.588
+Model:                            OLS   Adj. R-squared:                  0.547
+Method:                 Least Squares   F-statistic:                     16.74
+Date:                Sun, 06 Dec 2026   Prob (F-statistic):           2.64e-11
+Time:                        19:14:05   Log-Likelihood:                 53.813
+No. Observations:                  68   AIC:                            -93.63
+Df Residuals:                      61   BIC:                            -78.09
+Df Model:                           6                                         
+Covariance Type:                  HC3                                         
+=================================================================================
+                    coef    std err          t      P>|t|      [0.025      0.975]
+---------------------------------------------------------------------------------
+const             4.7729      0.015    316.454      0.000       4.743       4.803
+z_cleanliness     0.0321      0.021      1.560      0.124      -0.009       0.073
+z_location        0.0371      0.021      1.775      0.081      -0.005       0.079
+z_service         0.0143      0.022      0.640      0.525      -0.030       0.059
+z_facilities      0.0748      0.027      2.780      0.007       0.021       0.129
+z_quietness       0.0371      0.019      1.933      0.058      -0.001       0.076
+z_value          -0.0187      0.014     -1.314      0.194      -0.047       0.010
+==============================================================================
+Omnibus:                        3.315   Durbin-Watson:                   1.760
+Prob(Omnibus):                  0.191   Jarque-Bera (JB):                2.489
+Skew:                          -0.426   Prob(JB):                        0.288
+Kurtosis:                       3.390   Cond. No.                         2.82
+==============================================================================
+
+Notes:
+[1] Standard Errors are heteroscedasticity robust (HC3)
+
+HC3 joint F test: <F test: F=16.739415185446187, p=2.6435345800972176e-11, df_denom=61, df_num=6>

@@ -1,0 +1,28 @@
+{
+  "python": "3.13.14",
+  "packages": {
+    "numpy": "2.5.3",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "statsmodels": "0.15.0",
+    "matplotlib": "3.11.2"
+  },
+  "input_sha256": {
+    "C:\\TextMining\\TextMining_FinalProject\\output\\recommendation\\evaluation_candidates.csv": "22145526f16a3d8a45e3ef7538ddd8a3d1ab8e365faf93d7528c3dd5f9a08feb",
+    "C:\\TextMining\\TextMining_FinalProject\\output\\recommendation\\relevance_labels.csv": "ed1b813fc1b73984086683c8c42498aa8d9d73b0d13e042f906a4cbc7fb617ac",
+    "C:\\TextMining\\TextMining_FinalProject\\output\\recommendation\\recommendation_rankings.csv": "d534f8349572200c18a3280fa969800716dd3ff2ab791907f8ae000dbdf5c262",
+    "C:\\TextMining\\TextMining_FinalProject\\output\\recommendation\\ndcg_by_case.csv": "364cc555859a89da7e90a309950f95e59977bc1d7e658217c6f74546c6150ec9"
+  },
+  "seed": 20261201,
+  "bootstrap": 5000,
+  "alpha": 0.05,
+  "n_cases": 20,
+  "all_zero_cases": [],
+  "sensitivity_status": "not needed: no all-zero cases",
+  "notes": [
+    "Primary: one-sided paired t tests at k=5; Holm over two p values.",
+    "Secondary: two-sided t tests; no confirmatory correction.",
+    "Wilcoxon is two-sided, exploratory; CI is two-sided percentile bootstrap, not multiplicity-adjusted.",
+    "Repeated listings and designed cases limit generalization and independence."
+  ]
+}
