@@ -1,0 +1,14 @@
+{
+  "methods": [
+    "bert",
+    "bert_frozen"
+  ],
+  "k_values": [
+    5,
+    10
+  ],
+  "cases": 20,
+  "pooling": "Same pre-fixed 10 candidates per case, all manually judged; no unlabeled candidate treated as relevance=0.",
+  "statistics": "Paired-case bootstrap 95% CI and exploratory Wilcoxon; candidate reuse across cases may violate independence.",
+  "caution": "Offline judged preference relevance is NOT verified customer satisfaction or booking performance."
+}

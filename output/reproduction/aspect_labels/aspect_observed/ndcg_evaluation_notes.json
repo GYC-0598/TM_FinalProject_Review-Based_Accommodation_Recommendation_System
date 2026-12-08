@@ -1,0 +1,16 @@
+{
+  "methods": [
+    "bert",
+    "bert_frozen",
+    "tfidf"
+  ],
+  "k_values": [
+    5,
+    10
+  ],
+  "cases": 20,
+  "pooling": "Same pre-fixed 10 candidates per case, with complete relevance labels.",
+  "label_source": "rule-based aspect labels; renormalize over observed aspects",
+  "statistics": "Paired-case bootstrap 95% CI and exploratory Wilcoxon; candidate reuse across cases may violate independence.",
+  "caution": "Offline judged preference relevance is NOT verified customer satisfaction or booking performance."
+}

@@ -1,287 +1,79 @@
-# TRABL Hotel ABSA: BERT Fine-Tuning, TF-IDF Baseline, and Demo JSON Interface
+# 台北 Airbnb 評論分析與住宿推薦
 
-An **Aspect Category Sentiment Analysis (ACSA)** pipeline trained on the Hotel subset of the **TRABL** dataset. Given an English accommodation-review snippet and an aspect category, the model predicts one of four labels:
+專案用 TRABL 飯店評論訓練面向情緒分類（ACSA），再分析台北 Airbnb 的英文評論，將房源的七個面向分數用於住宿排序。
 
-- `Not Mentioned`
-- `Negative`
-- `Neutral`
-- `Positive`
+1. 從 TRABL 三個切分挑出 Hotel 評論，將細項映射到 Cleanliness、Location、Quietness、Service、Facilities、Value、Wi-Fi。模型輸入是「文字、面向」配對，輸出為 `Positive`、`Negative`、`Neutral`、`Not Mentioned`。最後一類主要由缺少面向標註的配對產生，屬於弱監督標籤。
+2. 使用 TF-IDF + Logistic Regression 或微調後的 `bert-base-uncased` 推論 Airbnb 評論。推薦特徵以各房源各面向的正負句數計算 `(P+2)/(P+N+4)`，零正負證據時分數為 0.5。
+3. 推薦程式依權重加總各面向分數並除以總權重，並以房源整體星等作為第三種排序基準。現有 20 個需求案例各有手工指定權重。固定候選排序供 NDCG 使用，`*_all.csv` 供展示。
 
-The project includes a **TF-IDF + Logistic Regression baseline**, a **fine-tunable BERT classifier**, evaluation reports, and a JSON inference interface for future FastAPI or recommendation-system integration.
+## 檔案地圖
 
-> **Scope:** This project trains an **ABSA/ACSA classifier**, **not a recommendation-ranking model**. Its `listing_profiles` output can later be combined with user preferences, accommodation metadata, filters, and a separate ranking algorithm to build an accommodation recommender.
-
-## 1. Project Structure
-
-```text
-project/
-├── README.md                     # English documentation
-├── README_zh.md                  # Traditional Chinese documentation
-├── train_absa.py                 # Train and evaluate TF-IDF or BERT
-├── predict_absa.py               # Review-level and listing-level inference
-├── absa_common.py                # Data parsing, aspect mapping, evaluation
-├── requirements.txt
-├── data/
-│   ├── train.jsonl               # train.json is also supported
-│   ├── val.jsonl                 # val.json is also supported
-│   └── test.jsonl                # test.json is also supported
-└── output/
-    ├── examples/
-    │   ├── demo_input.json
-    │   ├── demo_output_tfidf.json
-    │   └── demo_contract.md
-    ├── dataset_summary.json
-    ├── models/
-    │   ├── tfidf/
-    │   │   ├── model.joblib
-    │   │   └── model_meta.json
-    │   └── bert/                 # Created after BERT training
-    │       ├── config.json
-    │       ├── model.safetensors
-    │       └── tokenizer files ...
-    ├── metrics_tfidf.json
-    ├── metrics_bert.json          # Created after BERT training
-    ├── confusion_matrix_tfidf.csv
-    ├── confusion_matrix_bert.csv
-    ├── train_history_bert.json
-    └── predictions.json
-```
-
-Training data is read from `./data/` by default. Models, metrics, and prediction artifacts are written to `./output/` by default. Both line-delimited JSON (`.jsonl`) and supported JSON representations (`.json`) are accepted for the dataset splits.
-
-## 2. Environment Setup
-
-**Requirements:** Python 3.10+ is recommended, with a compatible PyTorch and Transformers installation.
-
-```bash
-python -m pip install -r requirements.txt
-```
-
-For **GPU training**, install a CUDA-enabled build of PyTorch compatible with your NVIDIA driver, following the [official PyTorch installation instructions](https://pytorch.org/get-started/locally/). A CPU build can also run the code, but BERT fine-tuning is considerably slower.
-
-Verify CUDA availability:
-
-```bash
-python -c "import torch; print('PyTorch:', torch.__version__); print('CUDA available:', torch.cuda.is_available()); print('GPU:', torch.cuda.get_device_name(0) if torch.cuda.is_available() else 'CPU')"
-```
-
-The first BERT run downloads the `bert-base-uncased` checkpoint from Hugging Face unless it is already cached. You may supply a local or alternative compatible checkpoint with `--model-name`.
-
-## 3. Training
-
-Run these commands **from the project root**.
-
-### 3.1 TF-IDF + Logistic Regression baseline
-
-```bash
-python train_absa.py --backend tfidf
-```
-
-This trains a CPU-friendly reference model and writes, among other files:
-
-- `output/models/tfidf/model.joblib`
-- `output/metrics_tfidf.json`
-- `output/confusion_matrix_tfidf.csv`
-
-### 3.2 BERT fine-tuning
-
-```bash
-python train_absa.py --backend bert --model-name bert-base-uncased --epochs 3 --batch-size 16
-```
-
-For a GPU with limited VRAM, reduce the batch size and use gradient accumulation:
-
-```bash
-python train_absa.py --backend bert --epochs 3 --batch-size 8 --grad-accum 2 --max-length 128
-```
-
-BERT training automatically selects `cuda` if CUDA is available, otherwise `mps` if available, otherwise `cpu`. Look for `Training device: cuda` in the console output to confirm CUDA use. The best checkpoint is selected using **validation four-class Macro-F1**, then evaluated on the test split.
-
-Other useful options (see `python train_absa.py --help`):
-
-| Argument | Default | Purpose |
-| --- | --- | --- |
-| `--data-dir` | `./data` | Directory containing the three dataset splits |
-| `--output-dir` | `./output` | Model and metrics directory |
-| `--backend` | `bert` | `bert` or `tfidf` |
-| `--epochs` | `3` | Number of BERT training epochs |
-| `--batch-size` | `16` | Batch size |
-| `--grad-accum` | `1` | Gradient accumulation steps |
-| `--learning-rate` | `2e-5` | BERT learning rate |
-| `--max-length` | `192` | Maximum tokenized sequence length |
-| `--train-neg-per-snippet` | `2` | Synthetic `Not Mentioned` samples per training snippet |
-| `--annotator` | `1` | TRABL annotator (1 or 2) |
-| `--seed` | `42` | Random seed |
-
-## 4. How the TRABL Data Is Prepared
-
-1. **Hotel-only filtering:** Keep source IDs whose `id_source` starts with `hotels:`; exclude Attractions and Destinations.
-2. **Annotator selection:** TRABL may provide annotations from two annotators for a review. By default, use **annotator 1** instead of counting both as independent reviews.
-3. **Label parsing:** The original `label` field contains a Python-style serialized list. Parse it with `ast.literal_eval`, **not** `eval`.
-4. **Snippet-level training:** Use annotated `snippet` text rather than assigning a snippet's sentiment to an entire multi-sentence review.
-5. **Aspect normalization:** Map fine-grained source categories to seven accommodation aspects:
-
-   `Cleanliness`, `Location`, `Quietness`, `Service`, `Facilities`, `Value`, `Wi-Fi`.
-
-   The mapping is defined in `absa_common.py`. Source categories that are not mapped are not used to create positive aspect labels.
-6. **Conflict handling:** When a snippet has conflicting positive and negative annotations for the same normalized aspect, omit that pair; the current four-class target cannot encode mixed sentiment.
-7. **Weak negative generation:** For aspects not annotated in a snippet, synthesize `Not Mentioned` labels. This assumes source annotations cover the relevant aspect mentions and **may introduce label noise**.
-8. **Class balance and splits:** Training uses at most two synthetic negatives per snippet by default. Validation and test use all eligible aspects. The original TRABL split boundaries are preserved and overlapping Hotel source review IDs across splits are checked.
-
-The model is **category-conditioned sentiment classification**. It does **not** extract arbitrary aspect terms or opinion spans from free text. To recognize an aspect, inference tests each of the requested predefined categories.
-
-## 5. Evaluation Outputs
-
-Training writes `metrics_<backend>.json` and `confusion_matrix_<backend>.csv` under `output/`.
-
-The metrics include:
-
-- Four-class Macro-F1 and Accuracy;
-- Mention detection (mentioned vs. `Not Mentioned`) Precision, Recall, and F1;
-- Three-class sentiment Macro-F1 for mentioned aspects;
-- Per-aspect performance;
-- Confusion matrices.
-
-Pay special attention to class imbalance, rare aspects such as `Wi-Fi`, and the difference between **weakly synthesized `Not Mentioned` labels** and manually verified gold labels. Strong Hotel-domain scores do not automatically establish performance on Airbnb reviews. A separate, human-verified Airbnb test set is recommended for cross-domain evaluation.
-
-## 6. JSON Inference Interface (for a FastAPI Demo)
-
-### 6.1 Input
-
-Example file: `output/examples/demo_input.json`.
-
-```json
-{
-  "aspects": ["Cleanliness", "Quietness", "Service"],
-  "reviews": [
-    {
-      "review_id": "r001",
-      "listing_id": "A101",
-      "text": "The room was clean but noisy at night."
-    },
-    {
-      "review_id": "r002",
-      "listing_id": "B202",
-      "text": "The host was friendly."
-    }
-  ]
-}
-```
-
-- `reviews` is required and can contain multiple reviews.
-- `aspects` is optional. When omitted, all seven predefined aspects are evaluated.
-- `review_id` is optional; an identifier will be generated if absent.
-- `listing_id` is optional and can be a string or integer. Listing-level aggregation is generated only for reviews that have a `listing_id`.
-- The input must contain **English review text** for the intended training domain.
-
-### 6.2 Run inference
-
-Use the bundled TF-IDF baseline:
-
-```bash
-python predict_absa.py --backend tfidf --input ./output/examples/demo_input.json --output ./output/predictions_tfidf.json
-```
-
-After completing BERT training:
-
-```bash
-python predict_absa.py --backend bert --input ./output/examples/demo_input.json --output ./output/predictions_bert.json
-```
-
-Run `python predict_absa.py --help` for `--model-dir`, `--batch-size`, `--max-length`, and `--no-sentence-split` options.
-
-### 6.3 Output structure
-
-The output JSON contains:
-
-| Field | Meaning |
+| 目錄 | 內容 |
 | --- | --- |
-| `model` | Backend and model directory |
-| `aspects` | Requested aspect categories |
-| `class_labels` | The four trained labels |
-| `reviews[].sentences[].aspects[aspect]` | Per-sentence predicted `label`, `confidence`, and `probabilities` |
-| `reviews[].aspects[aspect]` | Review-level aggregated label and counts |
-| `listing_profiles[].aspects[aspect]` | Per-listing sentiment counts and a smoothed positive rate |
+| [absa/](absa/) | TRABL 前處理、兩種模型訓練、評論推論 |
+| [annotation/](annotation/) | Airbnb 抽樣、分工、LLM 批次及預標註合併 |
+| [recommendation/](recommendation/) | 台北房源取樣、房源特徵彙整、離線排序 |
+| [evaluation/](evaluation/) | Airbnb 人工 Gold 分類評估、推薦盲評合併、NDCG、統計比較與繪圖 |
+| [data/](data/) | TRABL 的 train、val、test；重抽 Airbnb 時另需原始 `listings.csv.gz` 和 `reviews.csv` |
+| [samples/](samples/) | Airbnb 250 句標註模板、分工及 LLM 請求範例與批次 |
+| [output/](output/) | 根目錄保存 TRABL 指標、混淆矩陣、訓練歷史與推論產物；`annotation/` 保存 LLM 回覆；`examples/` 保存 JSON 範例；`recommendation/` 保存已整理的資料、人工評分表、房源特徵和排名 |
+| [docs/](docs/) | 歷史操作指南、統計設計、進度、標註指令與介面檢查 |
 
-Example of an **illustrative excerpt** (not an actual model prediction):
+## 目前成果與重現條件
 
-```json
-{
-  "reviews": [
-    {
-      "review_id": "r001",
-      "listing_id": "A101",
-      "aspects": {
-        "Cleanliness": {
-          "label": "Positive",
-          "sentence_counts": {"Positive": 1},
-          "smoothed_positive_rate": 0.6667
-        }
-      }
-    }
-  ],
-  "listing_profiles": [
-    {
-      "listing_id": "A101",
-      "review_count": 1,
-      "aspects": {
-        "Cleanliness": {
-          "positive": 1,
-          "negative": 0,
-          "neutral": 0,
-          "not_mentioned": 0,
-          "opinion_count": 1,
-          "smoothed_positive_rate": 0.6667
-        }
-      }
-    }
-  ]
-}
+- 保存的 TRABL Test 四分類 Macro-F1 為 TF-IDF **0.4398**、微調 BERT **0.6556**。這組數字衡量 TRABL 分類。
+- 保存的 Airbnb 產物涵蓋 **100 間房源、1,200 則評論、20 個偏好案例**。固定候選有 200 組需求／房源配對，兩份人工評分 CSV 各有 120 筆，包含重疊評分。正式 Airbnb 句子級 `airbnb_gold.csv` 仍未出現在工作區。
+- 由專案的 [Google Drive 權重資料夾](https://drive.google.com/drive/folders/1Aoicd_9P-HV_cYf9FRpjK9K3yp9PZl8X) 還原 TF-IDF 至 `output/models/tfidf/`，並還原 BERT 權重及 tokenizer 至 `output/models/bert/`。權重由 Git 忽略。這份 TF-IDF 權重使用 scikit-learn 1.9.1，請從專案的 `.venv` 執行。離線排序也可直接用已保存的 profiles。
+
+用 Drive 權重重跑兩套模型，針對 1,200 則評論各推論 35,609 組文字／面向配對。100 間房源的兩份特徵表與 600 筆固定候選排名都與原檔一致。重新合併人工評分後，200 組配對全數通過檢查。推論範例、房源特徵、排名及 NDCG 結果見 [重跑輸出](output/reproduction/drive_models/)。
+
+| 方法 | NDCG@5 | NDCG@10 |
+| --- | ---: | ---: |
+| 整體星等 | 0.8841 | 0.9455 |
+| TF-IDF | 0.8894 | 0.9400 |
+| 微調 BERT | 0.9033 | 0.9515 |
+
+三組方法在兩個 K 的成對差值，其 95% Bootstrap 信賴區間皆包含 0。兩位評分者合計 240 筆判斷中，有 214 筆落在 2 或 3 分。較細尺度能否提高辨識力，仍需以重新盲評驗證。
+
+## 常用指令
+
+### 啟動七滑桿 Demo
+
+從 repo 根目錄執行。若環境尚未安裝 Web 依賴，先執行第一行。
+
+```powershell
+& .venv/Scripts/python.exe -m pip install -r requirements_web.txt
+& .venv/Scripts/python.exe -m uvicorn webapp.main:app --host 127.0.0.1 --port 8000
 ```
 
-The snippet omits other output fields and aspects. The complete output schema is documented in `output/examples/demo_contract.md`; `output/examples/demo_output_tfidf.json` is a **real inference result from the bundled TF-IDF model**.
+開啟 [本機 Demo](http://127.0.0.1:8000) 或 [API 文件](http://127.0.0.1:8000/docs)。Demo 提供七面向權重的 Top 5、三套模型的英文評論情緒推論，以及分類與 NDCG 結果。第一次分析評論時，服務會從本機載入所選模型；已算好的房源排行可直接查詢。詳見 [前後端介面](docs/api-readiness.md)。
 
-**Aggregation rules and cautions:**
+### 離線模型與評估
 
-- Per-sentence predictions have four labels. Review-level aggregation can additionally return `Mixed` when the same aspect receives both positive and negative sentence-level predictions. `Mixed` is **not** a fifth training class.
-- Listing profiles count sentence-level predictions per aspect, not necessarily unique reviews mentioning each aspect.
-- `smoothed_positive_rate = (positive + 1) / (positive + negative + 2)` if there is at least one positive or negative opinion; otherwise it is `null`. This is a heuristic, **not** a calibrated accommodation quality score.
-- `confidence` is the model's output score, not necessarily a calibrated probability.
-- `Not Mentioned` or missing evidence must **not** be interpreted as a negative review.
-- The default sentence splitter uses simple English punctuation. Very long inputs are truncated according to `--max-length`.
+從 repo 根目錄執行。依工作安裝 `requirements.txt`（訓練與推論）或 `requirements_recommendation.txt`（推薦與評估）；BERT 使用符合環境的 PyTorch。輸出預設指向 `output/`，重跑前可用 `--output-dir` 或 `--output` 指定實驗輸出。
 
-## 7. Integration with an Accommodation Recommendation System
+本機還原 Drive 模型時使用的環境為 Python 3.13、scikit-learn 1.9.1、PyTorch 2.15.0 CPU 與 Transformers 4.57.6。在 PowerShell 中可先執行 `& .venv/Scripts/Activate.ps1`，或將以下指令中的 `python` 換為 `& .venv/Scripts/python.exe`。
 
-A practical downstream pipeline is:
-
-```text
-TRABL Hotel annotations
-        |
-Train ABSA / ACSA classifier
-        |
-Run inference on accommodation reviews
-        |
-Aggregate predictions by listing_id
-        |
-Build accommodation feature profiles
-        |
-Extract user preferences + filter candidates
-        |
-Rank accommodations (a separate component)
-        |
-Evaluate ranking with human relevance labels (e.g., NDCG@5)
+```powershell
+python -m absa.train_absa --backend tfidf
+python -m absa.train_absa --backend bert
+python -m absa.predict_absa --backend tfidf --input output/examples/demo_input.json --output output/demo_predictions.json
+python -m annotation.merge_llm_labels --template samples/airbnb_annotation_template.csv --labels-dir output/annotation/llm_responses
+python -m evaluation.evaluate_airbnb_gold --backend tfidf
+python -m recommendation.build_absa_profiles --backend bert
+python -m recommendation.rank_recommendations --methods rating tfidf bert
+python -m evaluation.merge_human_evaluations
+python -m evaluation.evaluate_ndcg --k 5 10
+python -m evaluation.plot_ndcg --k 5
 ```
 
-For a FastAPI application, **load the predictor once** at service startup and reuse it for inference. For large collections of accommodation reviews, run batch inference offline and cache `listing_profiles` rather than processing thousands of reviews on every user query.
+## 專案文件
 
-For recommendation evaluation, compare the proposed feature-based ranking with baselines such as **Overall Rating** and **TF-IDF similarity** on the same candidate set, using independently assigned relevance judgments. **ABSA F1 evaluates the classifier; NDCG@5 evaluates the recommender.** These are different tasks and should be reported separately.
-
-## 8. Limitations and Troubleshooting
-
-- **CPU-only PyTorch:** If the console says `Training device: cpu`, check `torch.cuda.is_available()` and install a CUDA-compatible PyTorch build for your GPU.
-- **Tokenizer Unicode errors:** Certain serialized TRABL annotations may contain UTF-16 surrogate pairs (for example, escaped emoji). If a fast tokenizer raises `TypeError: TextInputSequence must be str` despite string input, check whether your `absa_common.py` has a surrogate-pair normalization step. Such errors must be fixed in the text preparation pipeline rather than by blindly converting every value with `str()`.
-- **Not Mentioned is weak supervision:** The label is inferred from missing annotations rather than manually confirmed absence. It can bias training and evaluation.
-- **Coarse aspect categories:** Broad categories such as `Facilities` cannot reliably answer highly specific preferences (e.g., floor number or the availability of a washing machine) without additional attributes.
-- **Model availability:** The bundled TF-IDF example output comes from actual CPU inference. BERT checkpoints and scores only become available **after you successfully run BERT fine-tuning** on your machine or another suitable environment.
-
-For the Chinese version, see [`README_zh.md`](README_zh.md).
+- [前後端介面檢查](docs/api-readiness.md)
+- [原始 BERT 凍結對照與重跑方式](docs/absa/frozen-bert-experiment.md)
+- [NDCG 與人工評分分析](docs/ndcg-labeling-zh.md)
+- [後續待辦](TODO.md)與[協作規則](AGENTS.md)
+- [統計分析規格](docs/statistics_plan_zh.md)與[先前進度盤點](docs/PROJECT_PROGRESS_zh.md)
+- ABSA 操作指南 [中文](docs/absa/guide_zh.md)／[英文](docs/absa/guide_en.md)
+- 推薦操作指南 [中文](docs/recommendation/guide_zh.md)／[英文](docs/recommendation/guide_en.md)
+- [Airbnb 預標註指令](docs/annotation/llm_prompt_zh.md)

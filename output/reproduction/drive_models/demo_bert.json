@@ -1,0 +1,632 @@
+{
+  "model": {
+    "backend": "bert",
+    "model_dir": "output\\models\\bert"
+  },
+  "aspects": [
+    "Cleanliness",
+    "Location",
+    "Quietness",
+    "Service",
+    "Facilities",
+    "Value",
+    "Wi-Fi"
+  ],
+  "class_labels": [
+    "Not Mentioned",
+    "Negative",
+    "Neutral",
+    "Positive"
+  ],
+  "notes": [
+    "Confidence is a model score, not necessarily calibrated.",
+    "Not Mentioned training labels are derived from absent annotations.",
+    "Smoothed positive rate=(positive+1)/(positive+negative+2); null means no opinions.",
+    "This is ABSA inference, NOT an evaluated recommendation ranking."
+  ],
+  "reviews": [
+    {
+      "review_id": "r001",
+      "listing_id": "A101",
+      "text": "The apartment was very clean. The location was close to the subway, but the room was noisy at night.",
+      "sentences": [
+        {
+          "text": "The apartment was very clean.",
+          "aspects": {
+            "Cleanliness": {
+              "label": "Positive",
+              "confidence": 0.9944,
+              "probabilities": {
+                "Not Mentioned": 0.0049,
+                "Negative": 0.0001,
+                "Neutral": 0.0007,
+                "Positive": 0.9944
+              }
+            },
+            "Location": {
+              "label": "Not Mentioned",
+              "confidence": 0.9994,
+              "probabilities": {
+                "Not Mentioned": 0.9994,
+                "Negative": 0.0,
+                "Neutral": 0.0,
+                "Positive": 0.0006
+              }
+            },
+            "Quietness": {
+              "label": "Not Mentioned",
+              "confidence": 0.9996,
+              "probabilities": {
+                "Not Mentioned": 0.9996,
+                "Negative": 0.0,
+                "Neutral": 0.0,
+                "Positive": 0.0003
+              }
+            },
+            "Service": {
+              "label": "Not Mentioned",
+              "confidence": 0.9995,
+              "probabilities": {
+                "Not Mentioned": 0.9995,
+                "Negative": 0.0,
+                "Neutral": 0.0,
+                "Positive": 0.0004
+              }
+            },
+            "Facilities": {
+              "label": "Not Mentioned",
+              "confidence": 0.9162,
+              "probabilities": {
+                "Not Mentioned": 0.9162,
+                "Negative": 0.0001,
+                "Neutral": 0.001,
+                "Positive": 0.0828
+              }
+            },
+            "Value": {
+              "label": "Not Mentioned",
+              "confidence": 0.9996,
+              "probabilities": {
+                "Not Mentioned": 0.9996,
+                "Negative": 0.0,
+                "Neutral": 0.0,
+                "Positive": 0.0003
+              }
+            },
+            "Wi-Fi": {
+              "label": "Not Mentioned",
+              "confidence": 0.9998,
+              "probabilities": {
+                "Not Mentioned": 0.9998,
+                "Negative": 0.0001,
+                "Neutral": 0.0,
+                "Positive": 0.0001
+              }
+            }
+          }
+        },
+        {
+          "text": "The location was close to the subway, but the room was noisy at night.",
+          "aspects": {
+            "Cleanliness": {
+              "label": "Not Mentioned",
+              "confidence": 0.9997,
+              "probabilities": {
+                "Not Mentioned": 0.9997,
+                "Negative": 0.0002,
+                "Neutral": 0.0,
+                "Positive": 0.0001
+              }
+            },
+            "Location": {
+              "label": "Positive",
+              "confidence": 0.8555,
+              "probabilities": {
+                "Not Mentioned": 0.1084,
+                "Negative": 0.0259,
+                "Neutral": 0.0103,
+                "Positive": 0.8555
+              }
+            },
+            "Quietness": {
+              "label": "Negative",
+              "confidence": 0.9756,
+              "probabilities": {
+                "Not Mentioned": 0.014,
+                "Negative": 0.9756,
+                "Neutral": 0.0078,
+                "Positive": 0.0026
+              }
+            },
+            "Service": {
+              "label": "Not Mentioned",
+              "confidence": 0.9996,
+              "probabilities": {
+                "Not Mentioned": 0.9996,
+                "Negative": 0.0003,
+                "Neutral": 0.0,
+                "Positive": 0.0001
+              }
+            },
+            "Facilities": {
+              "label": "Not Mentioned",
+              "confidence": 0.6342,
+              "probabilities": {
+                "Not Mentioned": 0.6342,
+                "Negative": 0.3363,
+                "Neutral": 0.0191,
+                "Positive": 0.0104
+              }
+            },
+            "Value": {
+              "label": "Not Mentioned",
+              "confidence": 0.9998,
+              "probabilities": {
+                "Not Mentioned": 0.9998,
+                "Negative": 0.0001,
+                "Neutral": 0.0,
+                "Positive": 0.0001
+              }
+            },
+            "Wi-Fi": {
+              "label": "Not Mentioned",
+              "confidence": 0.9998,
+              "probabilities": {
+                "Not Mentioned": 0.9998,
+                "Negative": 0.0001,
+                "Neutral": 0.0,
+                "Positive": 0.0001
+              }
+            }
+          }
+        }
+      ],
+      "aspects": {
+        "Cleanliness": {
+          "label": "Positive",
+          "sentence_counts": {
+            "Positive": 1,
+            "Not Mentioned": 1
+          },
+          "smoothed_positive_rate": 0.6667
+        },
+        "Location": {
+          "label": "Positive",
+          "sentence_counts": {
+            "Not Mentioned": 1,
+            "Positive": 1
+          },
+          "smoothed_positive_rate": 0.6667
+        },
+        "Quietness": {
+          "label": "Negative",
+          "sentence_counts": {
+            "Not Mentioned": 1,
+            "Negative": 1
+          },
+          "smoothed_positive_rate": 0.3333
+        },
+        "Service": {
+          "label": "Not Mentioned",
+          "sentence_counts": {
+            "Not Mentioned": 2
+          },
+          "smoothed_positive_rate": null
+        },
+        "Facilities": {
+          "label": "Not Mentioned",
+          "sentence_counts": {
+            "Not Mentioned": 2
+          },
+          "smoothed_positive_rate": null
+        },
+        "Value": {
+          "label": "Not Mentioned",
+          "sentence_counts": {
+            "Not Mentioned": 2
+          },
+          "smoothed_positive_rate": null
+        },
+        "Wi-Fi": {
+          "label": "Not Mentioned",
+          "sentence_counts": {
+            "Not Mentioned": 2
+          },
+          "smoothed_positive_rate": null
+        }
+      }
+    },
+    {
+      "review_id": "r002",
+      "listing_id": "A101",
+      "text": "The host was helpful and the Wi-Fi connection was reliable.",
+      "sentences": [
+        {
+          "text": "The host was helpful and the Wi-Fi connection was reliable.",
+          "aspects": {
+            "Cleanliness": {
+              "label": "Not Mentioned",
+              "confidence": 0.9998,
+              "probabilities": {
+                "Not Mentioned": 0.9998,
+                "Negative": 0.0001,
+                "Neutral": 0.0,
+                "Positive": 0.0001
+              }
+            },
+            "Location": {
+              "label": "Not Mentioned",
+              "confidence": 0.9991,
+              "probabilities": {
+                "Not Mentioned": 0.9991,
+                "Negative": 0.0001,
+                "Neutral": 0.0,
+                "Positive": 0.0008
+              }
+            },
+            "Quietness": {
+              "label": "Not Mentioned",
+              "confidence": 0.9998,
+              "probabilities": {
+                "Not Mentioned": 0.9998,
+                "Negative": 0.0001,
+                "Neutral": 0.0,
+                "Positive": 0.0002
+              }
+            },
+            "Service": {
+              "label": "Positive",
+              "confidence": 0.9961,
+              "probabilities": {
+                "Not Mentioned": 0.0032,
+                "Negative": 0.0001,
+                "Neutral": 0.0006,
+                "Positive": 0.9961
+              }
+            },
+            "Facilities": {
+              "label": "Not Mentioned",
+              "confidence": 0.7096,
+              "probabilities": {
+                "Not Mentioned": 0.7096,
+                "Negative": 0.0001,
+                "Neutral": 0.0012,
+                "Positive": 0.2891
+              }
+            },
+            "Value": {
+              "label": "Not Mentioned",
+              "confidence": 0.9997,
+              "probabilities": {
+                "Not Mentioned": 0.9997,
+                "Negative": 0.0001,
+                "Neutral": 0.0,
+                "Positive": 0.0002
+              }
+            },
+            "Wi-Fi": {
+              "label": "Positive",
+              "confidence": 0.9943,
+              "probabilities": {
+                "Not Mentioned": 0.0048,
+                "Negative": 0.0001,
+                "Neutral": 0.0008,
+                "Positive": 0.9943
+              }
+            }
+          }
+        }
+      ],
+      "aspects": {
+        "Cleanliness": {
+          "label": "Not Mentioned",
+          "sentence_counts": {
+            "Not Mentioned": 1
+          },
+          "smoothed_positive_rate": null
+        },
+        "Location": {
+          "label": "Not Mentioned",
+          "sentence_counts": {
+            "Not Mentioned": 1
+          },
+          "smoothed_positive_rate": null
+        },
+        "Quietness": {
+          "label": "Not Mentioned",
+          "sentence_counts": {
+            "Not Mentioned": 1
+          },
+          "smoothed_positive_rate": null
+        },
+        "Service": {
+          "label": "Positive",
+          "sentence_counts": {
+            "Positive": 1
+          },
+          "smoothed_positive_rate": 0.6667
+        },
+        "Facilities": {
+          "label": "Not Mentioned",
+          "sentence_counts": {
+            "Not Mentioned": 1
+          },
+          "smoothed_positive_rate": null
+        },
+        "Value": {
+          "label": "Not Mentioned",
+          "sentence_counts": {
+            "Not Mentioned": 1
+          },
+          "smoothed_positive_rate": null
+        },
+        "Wi-Fi": {
+          "label": "Positive",
+          "sentence_counts": {
+            "Positive": 1
+          },
+          "smoothed_positive_rate": 0.6667
+        }
+      }
+    },
+    {
+      "review_id": "r003",
+      "listing_id": "B202",
+      "text": "The room was quiet and comfortable, but the price was too high.",
+      "sentences": [
+        {
+          "text": "The room was quiet and comfortable, but the price was too high.",
+          "aspects": {
+            "Cleanliness": {
+              "label": "Not Mentioned",
+              "confidence": 0.9996,
+              "probabilities": {
+                "Not Mentioned": 0.9996,
+                "Negative": 0.0002,
+                "Neutral": 0.0,
+                "Positive": 0.0001
+              }
+            },
+            "Location": {
+              "label": "Not Mentioned",
+              "confidence": 0.9996,
+              "probabilities": {
+                "Not Mentioned": 0.9996,
+                "Negative": 0.0001,
+                "Neutral": 0.0,
+                "Positive": 0.0002
+              }
+            },
+            "Quietness": {
+              "label": "Positive",
+              "confidence": 0.9851,
+              "probabilities": {
+                "Not Mentioned": 0.0125,
+                "Negative": 0.0006,
+                "Neutral": 0.0018,
+                "Positive": 0.9851
+              }
+            },
+            "Service": {
+              "label": "Not Mentioned",
+              "confidence": 0.9997,
+              "probabilities": {
+                "Not Mentioned": 0.9997,
+                "Negative": 0.0001,
+                "Neutral": 0.0,
+                "Positive": 0.0001
+              }
+            },
+            "Facilities": {
+              "label": "Positive",
+              "confidence": 0.9919,
+              "probabilities": {
+                "Not Mentioned": 0.0034,
+                "Negative": 0.001,
+                "Neutral": 0.0036,
+                "Positive": 0.9919
+              }
+            },
+            "Value": {
+              "label": "Negative",
+              "confidence": 0.9818,
+              "probabilities": {
+                "Not Mentioned": 0.01,
+                "Negative": 0.9818,
+                "Neutral": 0.006,
+                "Positive": 0.0022
+              }
+            },
+            "Wi-Fi": {
+              "label": "Not Mentioned",
+              "confidence": 0.9998,
+              "probabilities": {
+                "Not Mentioned": 0.9998,
+                "Negative": 0.0001,
+                "Neutral": 0.0,
+                "Positive": 0.0001
+              }
+            }
+          }
+        }
+      ],
+      "aspects": {
+        "Cleanliness": {
+          "label": "Not Mentioned",
+          "sentence_counts": {
+            "Not Mentioned": 1
+          },
+          "smoothed_positive_rate": null
+        },
+        "Location": {
+          "label": "Not Mentioned",
+          "sentence_counts": {
+            "Not Mentioned": 1
+          },
+          "smoothed_positive_rate": null
+        },
+        "Quietness": {
+          "label": "Positive",
+          "sentence_counts": {
+            "Positive": 1
+          },
+          "smoothed_positive_rate": 0.6667
+        },
+        "Service": {
+          "label": "Not Mentioned",
+          "sentence_counts": {
+            "Not Mentioned": 1
+          },
+          "smoothed_positive_rate": null
+        },
+        "Facilities": {
+          "label": "Positive",
+          "sentence_counts": {
+            "Positive": 1
+          },
+          "smoothed_positive_rate": 0.6667
+        },
+        "Value": {
+          "label": "Negative",
+          "sentence_counts": {
+            "Negative": 1
+          },
+          "smoothed_positive_rate": 0.3333
+        },
+        "Wi-Fi": {
+          "label": "Not Mentioned",
+          "sentence_counts": {
+            "Not Mentioned": 1
+          },
+          "smoothed_positive_rate": null
+        }
+      }
+    }
+  ],
+  "listing_profiles": [
+    {
+      "listing_id": "A101",
+      "review_count": 2,
+      "aspects": {
+        "Cleanliness": {
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "not_mentioned": 2,
+          "opinion_count": 1,
+          "smoothed_positive_rate": 0.6667
+        },
+        "Location": {
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "not_mentioned": 2,
+          "opinion_count": 1,
+          "smoothed_positive_rate": 0.6667
+        },
+        "Quietness": {
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "not_mentioned": 2,
+          "opinion_count": 1,
+          "smoothed_positive_rate": 0.3333
+        },
+        "Service": {
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "not_mentioned": 2,
+          "opinion_count": 1,
+          "smoothed_positive_rate": 0.6667
+        },
+        "Facilities": {
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0,
+          "not_mentioned": 3,
+          "opinion_count": 0,
+          "smoothed_positive_rate": null
+        },
+        "Value": {
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0,
+          "not_mentioned": 3,
+          "opinion_count": 0,
+          "smoothed_positive_rate": null
+        },
+        "Wi-Fi": {
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "not_mentioned": 2,
+          "opinion_count": 1,
+          "smoothed_positive_rate": 0.6667
+        }
+      }
+    },
+    {
+      "listing_id": "B202",
+      "review_count": 1,
+      "aspects": {
+        "Cleanliness": {
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0,
+          "not_mentioned": 1,
+          "opinion_count": 0,
+          "smoothed_positive_rate": null
+        },
+        "Location": {
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0,
+          "not_mentioned": 1,
+          "opinion_count": 0,
+          "smoothed_positive_rate": null
+        },
+        "Quietness": {
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "not_mentioned": 0,
+          "opinion_count": 1,
+          "smoothed_positive_rate": 0.6667
+        },
+        "Service": {
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0,
+          "not_mentioned": 1,
+          "opinion_count": 0,
+          "smoothed_positive_rate": null
+        },
+        "Facilities": {
+          "positive": 1,
+          "negative": 0,
+          "neutral": 0,
+          "not_mentioned": 0,
+          "opinion_count": 1,
+          "smoothed_positive_rate": 0.6667
+        },
+        "Value": {
+          "positive": 0,
+          "negative": 1,
+          "neutral": 0,
+          "not_mentioned": 0,
+          "opinion_count": 1,
+          "smoothed_positive_rate": 0.3333
+        },
+        "Wi-Fi": {
+          "positive": 0,
+          "negative": 0,
+          "neutral": 0,
+          "not_mentioned": 1,
+          "opinion_count": 0,
+          "smoothed_positive_rate": null
+        }
+      }
+    }
+  ]
+}

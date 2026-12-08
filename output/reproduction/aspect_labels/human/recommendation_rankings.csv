@@ -1,0 +1,601 @@
+﻿case_id,method,rank,listing_id,score,rating,name
+case_01,tfidf,1,1466687615711464846,0.7404374736842105,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_01,tfidf,2,24534421,0.7130065789473684,4.85,1111/bidet/wifi/lift/Microwave/3min Airport MRT
+case_01,tfidf,3,35776223,0.6847290526315789,4.87,2BR Cozy Loft/Heart of downtown/近行天宮MRT/中山區/附近超商多
+case_01,tfidf,4,10150804,0.6829743684210525,4.86,Sunny Patio Rm | NTU · MRT · Quiet City Oasis
+case_01,tfidf,5,1389080480468898606,0.6495403157894737,4.47,Comfy Studio Apt 2-4 ppl Taipei 101 City Hall MRT
+case_01,tfidf,6,1505551941770178517,0.6493258947368421,4.98,9.6台北西門町/三床露臺房
+case_01,tfidf,7,45336547,0.6462095263157895,4.88,Taipei 101 +1 min to MRT｜2 Bathrooms｜Elevator｜ZX17
+case_01,tfidf,8,9535176,0.6113574210526316,4.88,Tesla Shida MTC Monthly 月租套房私人浴室
+case_01,tfidf,9,918563163592475882,0.5356025789473684,4.69,B0/北歐溫馨8人房/中山國中5分鐘/錦州街夜市/上引水產
+case_01,tfidf,10,1101305086767519210,0.5209306315789474,4.45,西門町寬敞三房｜近捷運｜電梯大樓｜最多入住8人
+case_02,tfidf,1,1383166539850383952,0.8367275999999999,4.83,Cozy Place @ Ximen MRT
+case_02,tfidf,2,2632210,0.8184848666666666,4.82,"3 rooms APT with lift in CBD, 2 mins to MRT"
+case_02,tfidf,3,21133929,0.8035446666666666,4.98,E&C  The penthouse  One minute MRT to Taipei 101
+case_02,tfidf,4,875603954548240363,0.7985601333333333,4.48,工業風  Q55經典四人房型  西門站 近台北車站 迪化街 101商圈 九份 十分（四樓 無電梯）
+case_02,tfidf,5,875355910782035906,0.7873558,4.8,July discount QM302/西門町/夜市/台北車站/捷運西門站走路3分鐘/電梯住1-6人
+case_02,tfidf,6,44201965,0.7724311333333332,4.8,STØN Dusk 暖色靜謐宅 / 溫馨聚會首選 / 近捷運 / 2床2衛 / 3F
+case_02,tfidf,7,1052912958271383612,0.7623015333333334,4.69,T50#Taipower Building MRT#Ximen#NTNU#1-10pax#Promo
+case_02,tfidf,8,46828091,0.7247981333333333,4.88,月租3mins六張犁站/遠企商圈一房二廳3人房/電磁爐/水槽陽台/洗脫烘
+case_02,tfidf,9,1041675522590314537,0.7233619333333333,4.54,秘密私宅-獨棟/Villa/景觀天窗/中山商圈/寧夏夜市/4房4衛/16人
+case_02,tfidf,10,1187598202898480161,0.6538596666666667,4.78,Magical Hut - My Home in Taipei
+case_03,tfidf,1,1036808450747332298,0.714457590909091,4.94,H21｜500mToXimenMRT・2-4Pax・2F・Bidet・Heater・Netflix
+case_03,tfidf,2,894643008754362134,0.6853912727272727,4.67,Metropolitan｜電梯公寓｜台北車站商圈｜機場捷運A1｜MRT台大醫院｜台灣博物館
+case_03,tfidf,3,38118051,0.6821845909090909,4.91,Moose Forest麋鹿森林*台北車站5分鐘可到-適合家庭-雙衛浴 廚房 洗烘一體
+case_03,tfidf,4,19170812,0.6810533636363636,4.71,【北車暖暖4人房A】※ 北車1分鐘※洗烘衣機※24小時櫃台※高樓景觀
+case_03,tfidf,5,1578775250809521393,0.6731148181818182,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_03,tfidf,6,1477455801801249551,0.6550516363636363,4.91,NY-eight西門町商圈/全新裝潢2-8人
+case_03,tfidf,7,33006645,0.6406095,4.8,H&K 3/2 New Deco Taipei 101/WTC MRT 1 minute TICC
+case_03,tfidf,8,1094652589357103412,0.6238500909090908,4.35,都市小宅K、R /MRT西門3分鐘/2房2衛0廳/5人.
+case_03,tfidf,9,10578817,0.6041586818181819,4.25,台北車站正對面Alan的電梯大樓樂活風2~4人房
+case_03,tfidf,10,37976781,0.593935,4.6,"《MRT南京復興》Taipei Arena, Entire Studio, Private Bath"
+case_04,tfidf,1,39758627,0.7561736470588235,4.96,3 mins to MRT｜Dbl Bed｜Own Bathroom｜Elevator｜K23
+case_04,tfidf,2,751874717462268115,0.7533064705882353,4.79,5 捷運走路一分鐘 安靜方便的套房
+case_04,tfidf,3,1324623588271554802,0.7472998823529412,4.82,MUJI Loft 無印頂級家庭房 3Mins XimenMRT 西門町簡約自然 大片採光
+case_04,tfidf,4,35584078,0.7174441176470588,4.83,@Ximen(A)2F/西門站650m/有陽台/24hr家樂福超商/限月租
+case_04,tfidf,5,1429475586223026462,0.7142844705882353,4.8,Chifeng | 7mins walk-Zhongshan Station R9 | 2R1B
+case_04,tfidf,6,40788129,0.6986536470588236,4.33,"台北西門町MRT-旅人,西門站2分鐘,獨立套房,（早餐免費供應）"
+case_04,tfidf,7,46702492,0.6957048235294118,4.75,E2/8-9人房/電梯/寬敞三房兩廳二衛/MRT南京松江3min/小巨蛋.東區5min
+case_04,tfidf,8,1239476855350044951,0.6816909411764707,4.52,Free airport transfer#Taipower MRT#Ntu/Ntnu
+case_04,tfidf,9,1050356446213317733,0.6721517647058823,4.51,The attic 小閣樓 /時尚更衣間 / 捷運中山站/中山商圈/電影院
+case_04,tfidf,10,1529551514658055894,0.6720464705882354,4.52,[有窗]Cozy Double Stay｜West Taipei  | Near MRT Ximen
+case_05,tfidf,1,1305414523783704994,0.7917736666666667,5.0,Taipei Main Warm Cozy 2B1b
+case_05,tfidf,2,1249281897429432511,0.7752473333333333,4.85,Moti's house-A
+case_05,tfidf,3,848746377117630450,0.750618,4.88,Ximen Station 5分鐘、獨立門戶、洗衣機、對外窗、電梯～B
+case_05,tfidf,4,1498270759104675795,0.7453574444444444,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_05,tfidf,5,918399349266578632,0.7430728333333333,4.6,光之白(4-6人)
+case_05,tfidf,6,18219195,0.7240388888888889,4.82,台北西門町Ximen Luxury輕鬆旅A+新大樓電梯陽台 洗衣機獨立門戶 MRT西門站步行 3分鐘
+case_05,tfidf,7,1272810062209649155,0.7207632222222222,4.96,H&K 4/2 Sheraton NTU Hospital Shandao Temple MRT
+case_05,tfidf,8,985107062884252717,0.6768881666666666,4.91,Low budget old backpacker room in Ximen（請讀房源敘述）
+case_05,tfidf,9,15934211,0.6678294444444445,4.42,台北車站對面Allen度假2~6人房
+case_05,tfidf,10,765686828534709613,0.6309287222222223,4.78,3 Near NTU.NTNU捷運站旁走路一分鐘的公寓套房perfect studio
+case_06,tfidf,1,10150463,0.7995456,4.96,H Oasis nxt NTU / NTNU Single Room
+case_06,tfidf,2,1491249209370879427,0.796057,4.95,a 城市舒眠提案｜像家一樣溫暖的靜謐空間｜3 mins to blue n brown lines
+case_06,tfidf,3,902602739482681065,0.79101885,4.75,［月租］6 mins to MRT Aprt. 2-4ppl 台北京站中山雙捷運/兩房一廳/寧夏夜市
+case_06,tfidf,4,27450963,0.7805715000000001,4.82,"River View, New, Modern, Footstep to Night Market"
+case_06,tfidf,5,632364417150708971,0.76914925,4.84,Spacious 2-Bed Home in Shida Market great location
+case_06,tfidf,6,1488289428814168989,0.76041965,4.73,台北設計風宅｜三房六床雙衛浴・核心地段・舒適又便利
+case_06,tfidf,7,1089809633688989134,0.76020825,4.79,SUO-2頂級套房 3Mins Ximen MRT 西門町時尚房
+case_06,tfidf,8,922453021380974840,0.7561027,4.8,TPEHS XN916/黃色繽紛/夜市/西門町/台北車站/捷運西門站走路6分鐘/電梯/住1-6人
+case_06,tfidf,9,1911361,0.71375005,4.47,Taipei 101 Wu's Casita
+case_06,tfidf,10,1125060161086772702,0.6332402,4.68,1793完美地點靠近雙連捷運站、寧夏夜市、赤峰街，文創商店、美食餐廳林立
+case_07,tfidf,1,37694427,0.8177346666666667,4.88,Love.好窩(B)電梯管理大樓/MRT六張犁7 min/專人收垃圾
+case_07,tfidf,2,19980159,0.8101601111111112,4.88,"A.K Easy Stay捷運西門站6號口,5分鐘2人房Mrt Ximen exit6.5min月租"
+case_07,tfidf,3,1486740654831419843,0.7931528333333333,4.72,Compact Single Room｜Taipei Main STA.
+case_07,tfidf,4,30826623,0.7691947222222222,4.48,全新裝潢41捷運步行只要3分鐘/臨江夜市/101信義商圈/松菸文創誠品/木柵動物園貓空纜車
+case_07,tfidf,5,911315797800647176,0.7659798333333333,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_07,tfidf,6,1410135879240014588,0.7554722777777778,4.68,(秋)西門町/Ximen MRT7分鐘/電梯/2-6人/獨立門戶/陽台
+case_07,tfidf,7,1070913429574021660,0.7387781666666666,4.76,Longshan Temple MRT
+case_07,tfidf,8,1440318427192611603,0.7298477222222223,4.49,[有窗]Family Friendly Wooden Stay Sleeps | Near MRT
+case_07,tfidf,9,42144624,0.7024173333333332,4.5,"Taipei NTNU/NTU ( 1min Taipower MRT, Shida market)"
+case_07,tfidf,10,46701535,0.6483485555555556,4.36,L4/文旅6人房/二房一廳一衛/雙線MRT南京復興5min/小巨蛋/松山機場/東區
+case_08,tfidf,1,990565569140981821,0.780241,4.84,TPEHS  HK401/午後空間/西門町/夜市/台北車站/捷運西門町站走路6分鐘/電梯/住1-6人
+case_08,tfidf,2,941769468734169853,0.7238213333333333,4.79,W49N【西門電梯大樓 2房1衛】定期清潔與消毒/捷運西門站10分鐘/包裹代收／免追垃圾車 長租～
+case_08,tfidf,3,24091419,0.7094204444444444,4.57,台北西門町 ~  青綠色 ~ (電梯/獨立衛浴間~禁菸)
+case_08,tfidf,4,914874460132082126,0.7088977777777777,4.9,旅家雅舍11EF＠5B3B/電梯/10~14人古亭MRT 師大永康商圈
+case_08,tfidf,5,1211903908874462211,0.704132,4.87,Da'an 2BR • MRT at Door • 2 Baths + Workspace
+case_08,tfidf,6,944490798474124575,0.7028966666666666,4.88,3/6minWalkXimenMRT/Lift/AC+H/WiFi/Washer/Microwave
+case_08,tfidf,7,932530025864330666,0.6971384444444444,4.86,H9｜ 2-4Pax・Bidet・500mToXimenMRT・Lift・Heater
+case_08,tfidf,8,45151585,0.6772428888888888,4.67,"Sleep Inn R4, 2-4人房, 101景 高樓層"
+case_08,tfidf,9,690955889699049256,0.6600020555555557,4.46,J3/靜謐裸色11人房/四房二衛/101跨年煙火/通化夜市/捷運101站、六張犁站8分鐘/信義商圈
+case_08,tfidf,10,775597173120420984,0.6292245,4.8,SC Apt w/ lift near Ximen MRT 西門町Loft 近西門地鐵站 獨立浴室
+case_09,tfidf,1,9686963,0.8119257777777777,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_09,tfidf,2,1270851241063358413,0.7852667777777778,4.87,H42｜3-6Pax・Bidet・500mToXimenMRT・Microwave・Lift
+case_09,tfidf,3,693846133972752412,0.78184,4.95,走路2mins永春MRT饒河夜市Taipei 101大廚房大多人空間
+case_09,tfidf,4,34829989,0.7693001111111111,4.68,Taipei LUXURY/JIANTAN MRT 6 MIN/TAIPEI 101/XIMEN.
+case_09,tfidf,5,53266572,0.7588505,4.98,西門 Ximen 捷運步行4分鐘，高樓層好安靜- Ur home away from home
+case_09,tfidf,6,753222264412770539,0.733429611111111,4.84,SKY101景觀房2～6人房1分鐘到捷運M6出口 有陽台
+case_09,tfidf,7,957416316141090596,0.7157943888888889,4.96,Luxury Family Size Home｜5-min 101/MRT｜Sleeps 8
+case_09,tfidf,8,1128108931742706459,0.6909061666666667,4.74,"台北 Ximen-夢想莊園,西門町站2分鐘,一大獨立套房4-10人（早餐免費供應）"
+case_09,tfidf,9,648931913187650395,0.6449765555555556,4.39,[Loft Taipei] 3 mins to MRT｜高樓層景觀窗｜舒適設計
+case_09,tfidf,10,885918476168948005,0.6213863333333333,4.54,通化夜市5分/近101/2bed/MRT8分/4人/市中心/大廚房/柚木大理石/電梯/Loft/月租
+case_10,tfidf,1,23681472,0.7419442631578947,4.88,台北101附近地鐵市政府站3分鐘美食逛街全都有月租優惠20%
+case_10,tfidf,2,1292408143687836594,0.7415049473684211,4.95,Stylish 1B1b Taipei Main Station
+case_10,tfidf,3,34244190,0.732552105263158,4.87,【微笑的家 Smile】2~4人房  優質房源/有陽台/洗衣機/WIFI/西門站步行5分鐘
+case_10,tfidf,4,39737113,0.7122636315789473,4.97,3 mins to MRT｜Sunlight Park View｜Own Bathroom｜K22
+case_10,tfidf,5,1051057647509200277,0.7086834736842105,4.7,台北101discountD702黑色琴鍵/夜市台北車站西門町/捷運西門站走路5分鐘/電梯1-6人
+case_10,tfidf,6,1257670172496754537,0.6944647894736842,4.92,Family-friendly｜30s 夜市｜Near Taipei 101｜10mins MRT
+case_10,tfidf,7,1491298342803152663,0.6928306842105263,4.92,3 private rooms(same floor)
+case_10,tfidf,8,1320760102931608987,0.6805928421052632,4.75,Taipei Dome#Taipei 101#MRT 3 min#Ximen#1-10 pax
+case_10,tfidf,9,52800836,0.6735597368421052,4.81,Cosy Apt in front of Park; 3 minutes to MRT
+case_10,tfidf,10,37977824,0.6409401052631578,4.1,Taipei Stn  Single Rm經典單人房(shared bath) SL
+case_11,tfidf,1,1466687615711464846,0.7758719333333333,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_11,tfidf,2,24534421,0.7431416666666666,4.85,1111/bidet/wifi/lift/Microwave/3min Airport MRT
+case_11,tfidf,3,35776223,0.7092037999999999,4.87,2BR Cozy Loft/Heart of downtown/近行天宮MRT/中山區/附近超商多
+case_11,tfidf,4,10150804,0.7058416,4.86,Sunny Patio Rm | NTU · MRT · Quiet City Oasis
+case_11,tfidf,5,1389080480468898606,0.6777898,4.47,Comfy Studio Apt 2-4 ppl Taipei 101 City Hall MRT
+case_11,tfidf,6,1505551941770178517,0.6776076666666666,4.98,9.6台北西門町/三床露臺房
+case_11,tfidf,7,45336547,0.6665320666666666,4.88,Taipei 101 +1 min to MRT｜2 Bathrooms｜Elevator｜ZX17
+case_11,tfidf,8,9535176,0.6219270666666666,4.88,Tesla Shida MTC Monthly 月租套房私人浴室
+case_11,tfidf,9,918563163592475882,0.5365694666666666,4.69,B0/北歐溫馨8人房/中山國中5分鐘/錦州街夜市/上引水產
+case_11,tfidf,10,1101305086767519210,0.5149179333333334,4.45,西門町寬敞三房｜近捷運｜電梯大樓｜最多入住8人
+case_12,tfidf,1,1383166539850383952,0.8581209999999999,4.83,Cozy Place @ Ximen MRT
+case_12,tfidf,2,2632210,0.8520499411764705,4.82,"3 rooms APT with lift in CBD, 2 mins to MRT"
+case_12,tfidf,3,21133929,0.8402038823529411,4.98,E&C  The penthouse  One minute MRT to Taipei 101
+case_12,tfidf,4,875603954548240363,0.8273740588235293,4.48,工業風  Q55經典四人房型  西門站 近台北車站 迪化街 101商圈 九份 十分（四樓 無電梯）
+case_12,tfidf,5,875355910782035906,0.8231859411764706,4.8,July discount QM302/西門町/夜市/台北車站/捷運西門站走路3分鐘/電梯住1-6人
+case_12,tfidf,6,44201965,0.8133652352941176,4.8,STØN Dusk 暖色靜謐宅 / 溫馨聚會首選 / 近捷運 / 2床2衛 / 3F
+case_12,tfidf,7,1052912958271383612,0.797053294117647,4.69,T50#Taipower Building MRT#Ximen#NTNU#1-10pax#Promo
+case_12,tfidf,8,46828091,0.7505252352941176,4.88,月租3mins六張犁站/遠企商圈一房二廳3人房/電磁爐/水槽陽台/洗脫烘
+case_12,tfidf,9,1041675522590314537,0.7377377058823529,4.54,秘密私宅-獨棟/Villa/景觀天窗/中山商圈/寧夏夜市/4房4衛/16人
+case_12,tfidf,10,1187598202898480161,0.673191705882353,4.78,Magical Hut - My Home in Taipei
+case_13,tfidf,1,1036808450747332298,0.8128890555555555,4.94,H21｜500mToXimenMRT・2-4Pax・2F・Bidet・Heater・Netflix
+case_13,tfidf,2,894643008754362134,0.7746533888888889,4.67,Metropolitan｜電梯公寓｜台北車站商圈｜機場捷運A1｜MRT台大醫院｜台灣博物館
+case_13,tfidf,3,19170812,0.7741975,4.71,【北車暖暖4人房A】※ 北車1分鐘※洗烘衣機※24小時櫃台※高樓景觀
+case_13,tfidf,4,38118051,0.7728125,4.91,Moose Forest麋鹿森林*台北車站5分鐘可到-適合家庭-雙衛浴 廚房 洗烘一體
+case_13,tfidf,5,1578775250809521393,0.7639656666666667,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_13,tfidf,6,1477455801801249551,0.7489120555555556,4.91,NY-eight西門町商圈/全新裝潢2-8人
+case_13,tfidf,7,33006645,0.7336387222222222,4.8,H&K 3/2 New Deco Taipei 101/WTC MRT 1 minute TICC
+case_13,tfidf,8,1094652589357103412,0.7015259444444444,4.35,都市小宅K、R /MRT西門3分鐘/2房2衛0廳/5人.
+case_13,tfidf,9,37976781,0.6831515,4.6,"《MRT南京復興》Taipei Arena, Entire Studio, Private Bath"
+case_13,tfidf,10,10578817,0.6817712777777777,4.25,台北車站正對面Alan的電梯大樓樂活風2~4人房
+case_14,tfidf,1,1324623588271554802,0.7114016666666666,4.82,MUJI Loft 無印頂級家庭房 3Mins XimenMRT 西門町簡約自然 大片採光
+case_14,tfidf,2,39758627,0.7064278333333333,4.96,3 mins to MRT｜Dbl Bed｜Own Bathroom｜Elevator｜K23
+case_14,tfidf,3,35584078,0.6761014583333335,4.83,@Ximen(A)2F/西門站650m/有陽台/24hr家樂福超商/限月租
+case_14,tfidf,4,751874717462268115,0.6736733333333333,4.79,5 捷運走路一分鐘 安靜方便的套房
+case_14,tfidf,5,1429475586223026462,0.672580625,4.8,Chifeng | 7mins walk-Zhongshan Station R9 | 2R1B
+case_14,tfidf,6,40788129,0.65472025,4.33,"台北西門町MRT-旅人,西門站2分鐘,獨立套房,（早餐免費供應）"
+case_14,tfidf,7,46702492,0.6525132083333333,4.75,E2/8-9人房/電梯/寬敞三房兩廳二衛/MRT南京松江3min/小巨蛋.東區5min
+case_14,tfidf,8,1239476855350044951,0.6387536666666667,4.52,Free airport transfer#Taipower MRT#Ntu/Ntnu
+case_14,tfidf,9,1050356446213317733,0.6294099583333334,4.51,The attic 小閣樓 /時尚更衣間 / 捷運中山站/中山商圈/電影院
+case_14,tfidf,10,1529551514658055894,0.6103892916666667,4.52,[有窗]Cozy Double Stay｜West Taipei  | Near MRT Ximen
+case_15,tfidf,1,1305414523783704994,0.8751639473684211,5.0,Taipei Main Warm Cozy 2B1b
+case_15,tfidf,2,1249281897429432511,0.855806947368421,4.85,Moti's house-A
+case_15,tfidf,3,848746377117630450,0.8526175789473683,4.88,Ximen Station 5分鐘、獨立門戶、洗衣機、對外窗、電梯～B
+case_15,tfidf,4,1498270759104675795,0.8466811052631577,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_15,tfidf,5,918399349266578632,0.8439246842105262,4.6,光之白(4-6人)
+case_15,tfidf,6,1272810062209649155,0.8138224736842105,4.96,H&K 4/2 Sheraton NTU Hospital Shandao Temple MRT
+case_15,tfidf,7,18219195,0.8032233684210526,4.82,台北西門町Ximen Luxury輕鬆旅A+新大樓電梯陽台 洗衣機獨立門戶 MRT西門站步行 3分鐘
+case_15,tfidf,8,985107062884252717,0.795786105263158,4.91,Low budget old backpacker room in Ximen（請讀房源敘述）
+case_15,tfidf,9,15934211,0.7597223157894737,4.42,台北車站對面Allen度假2~6人房
+case_15,tfidf,10,765686828534709613,0.7166693157894737,4.78,3 Near NTU.NTNU捷運站旁走路一分鐘的公寓套房perfect studio
+case_16,tfidf,1,1491249209370879427,0.74565875,4.95,a 城市舒眠提案｜像家一樣溫暖的靜謐空間｜3 mins to blue n brown lines
+case_16,tfidf,2,10150463,0.7412123500000001,4.96,H Oasis nxt NTU / NTNU Single Room
+case_16,tfidf,3,27450963,0.72194845,4.82,"River View, New, Modern, Footstep to Night Market"
+case_16,tfidf,4,902602739482681065,0.7168283000000001,4.75,［月租］6 mins to MRT Aprt. 2-4ppl 台北京站中山雙捷運/兩房一廳/寧夏夜市
+case_16,tfidf,5,1488289428814168989,0.71348775,4.73,台北設計風宅｜三房六床雙衛浴・核心地段・舒適又便利
+case_16,tfidf,6,922453021380974840,0.6708735,4.8,TPEHS XN916/黃色繽紛/夜市/西門町/台北車站/捷運西門站走路6分鐘/電梯/住1-6人
+case_16,tfidf,7,1089809633688989134,0.6502083,4.79,SUO-2頂級套房 3Mins Ximen MRT 西門町時尚房
+case_16,tfidf,8,632364417150708971,0.6370566999999999,4.84,Spacious 2-Bed Home in Shida Market great location
+case_16,tfidf,9,1911361,0.5872343,4.47,Taipei 101 Wu's Casita
+case_16,tfidf,10,1125060161086772702,0.5523311,4.68,1793完美地點靠近雙連捷運站、寧夏夜市、赤峰街，文創商店、美食餐廳林立
+case_17,tfidf,1,37694427,0.8380737368421053,4.88,Love.好窩(B)電梯管理大樓/MRT六張犁7 min/專人收垃圾
+case_17,tfidf,2,19980159,0.8314854210526316,4.88,"A.K Easy Stay捷運西門站6號口,5分鐘2人房Mrt Ximen exit6.5min月租"
+case_17,tfidf,3,1486740654831419843,0.8057261578947368,4.72,Compact Single Room｜Taipei Main STA.
+case_17,tfidf,4,911315797800647176,0.7892356315789474,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_17,tfidf,5,30826623,0.7801058947368421,4.48,全新裝潢41捷運步行只要3分鐘/臨江夜市/101信義商圈/松菸文創誠品/木柵動物園貓空纜車
+case_17,tfidf,6,1410135879240014588,0.7773766842105264,4.68,(秋)西門町/Ximen MRT7分鐘/電梯/2-6人/獨立門戶/陽台
+case_17,tfidf,7,1070913429574021660,0.7554188947368422,4.76,Longshan Temple MRT
+case_17,tfidf,8,1440318427192611603,0.7394566842105262,4.49,[有窗]Family Friendly Wooden Stay Sleeps | Near MRT
+case_17,tfidf,9,42144624,0.7163111578947369,4.5,"Taipei NTNU/NTU ( 1min Taipower MRT, Shida market)"
+case_17,tfidf,10,46701535,0.642752105263158,4.36,L4/文旅6人房/二房一廳一衛/雙線MRT南京復興5min/小巨蛋/松山機場/東區
+case_18,tfidf,1,990565569140981821,0.7775549999999999,4.84,TPEHS  HK401/午後空間/西門町/夜市/台北車站/捷運西門町站走路6分鐘/電梯/住1-6人
+case_18,tfidf,2,941769468734169853,0.7679000454545455,4.79,W49N【西門電梯大樓 2房1衛】定期清潔與消毒/捷運西門站10分鐘/包裹代收／免追垃圾車 長租～
+case_18,tfidf,3,914874460132082126,0.7589518181818181,4.9,旅家雅舍11EF＠5B3B/電梯/10~14人古亭MRT 師大永康商圈
+case_18,tfidf,4,944490798474124575,0.7588882272727272,4.88,3/6minWalkXimenMRT/Lift/AC+H/WiFi/Washer/Microwave
+case_18,tfidf,5,932530025864330666,0.7564233181818182,4.86,H9｜ 2-4Pax・Bidet・500mToXimenMRT・Lift・Heater
+case_18,tfidf,6,45151585,0.7396224545454545,4.67,"Sleep Inn R4, 2-4人房, 101景 高樓層"
+case_18,tfidf,7,1211903908874462211,0.7354514545454546,4.87,Da'an 2BR • MRT at Door • 2 Baths + Workspace
+case_18,tfidf,8,24091419,0.7249843181818182,4.57,台北西門町 ~  青綠色 ~ (電梯/獨立衛浴間~禁菸)
+case_18,tfidf,9,690955889699049256,0.6892765454545455,4.46,J3/靜謐裸色11人房/四房二衛/101跨年煙火/通化夜市/捷運101站、六張犁站8分鐘/信義商圈
+case_18,tfidf,10,775597173120420984,0.6838177272727273,4.8,SC Apt w/ lift near Ximen MRT 西門町Loft 近西門地鐵站 獨立浴室
+case_19,tfidf,1,9686963,0.8119257777777777,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_19,tfidf,2,1270851241063358413,0.8000816666666667,4.87,H42｜3-6Pax・Bidet・500mToXimenMRT・Microwave・Lift
+case_19,tfidf,3,693846133972752412,0.78184,4.95,走路2mins永春MRT饒河夜市Taipei 101大廚房大多人空間
+case_19,tfidf,4,34829989,0.7693001111111111,4.68,Taipei LUXURY/JIANTAN MRT 6 MIN/TAIPEI 101/XIMEN.
+case_19,tfidf,5,53266572,0.7588505,4.98,西門 Ximen 捷運步行4分鐘，高樓層好安靜- Ur home away from home
+case_19,tfidf,6,753222264412770539,0.7556518333333333,4.84,SKY101景觀房2～6人房1分鐘到捷運M6出口 有陽台
+case_19,tfidf,7,957416316141090596,0.7316674999999999,4.96,Luxury Family Size Home｜5-min 101/MRT｜Sleeps 8
+case_19,tfidf,8,1128108931742706459,0.6909061666666667,4.74,"台北 Ximen-夢想莊園,西門町站2分鐘,一大獨立套房4-10人（早餐免費供應）"
+case_19,tfidf,9,885918476168948005,0.6584234444444443,4.54,通化夜市5分/近101/2bed/MRT8分/4人/市中心/大廚房/柚木大理石/電梯/Loft/月租
+case_19,tfidf,10,648931913187650395,0.6449765555555556,4.39,[Loft Taipei] 3 mins to MRT｜高樓層景觀窗｜舒適設計
+case_20,tfidf,1,23681472,0.7851056666666667,4.88,台北101附近地鐵市政府站3分鐘美食逛街全都有月租優惠20%
+case_20,tfidf,2,1292408143687836594,0.7706270476190478,4.95,Stylish 1B1b Taipei Main Station
+case_20,tfidf,3,34244190,0.7645278571428571,4.87,【微笑的家 Smile】2~4人房  優質房源/有陽台/洗衣機/WIFI/西門站步行5分鐘
+case_20,tfidf,4,1491298342803152663,0.7463763333333334,4.92,3 private rooms(same floor)
+case_20,tfidf,5,39737113,0.7451943333333334,4.97,3 mins to MRT｜Sunlight Park View｜Own Bathroom｜K22
+case_20,tfidf,6,1051057647509200277,0.7432305714285715,4.7,台北101discountD702黑色琴鍵/夜市台北車站西門町/捷運西門站走路5分鐘/電梯1-6人
+case_20,tfidf,7,1257670172496754537,0.696401619047619,4.92,Family-friendly｜30s 夜市｜Near Taipei 101｜10mins MRT
+case_20,tfidf,8,52800836,0.6861612380952381,4.81,Cosy Apt in front of Park; 3 minutes to MRT
+case_20,tfidf,9,1320760102931608987,0.6800446666666667,4.75,Taipei Dome#Taipei 101#MRT 3 min#Ximen#1-10 pax
+case_20,tfidf,10,37977824,0.642820238095238,4.1,Taipei Stn  Single Rm經典單人房(shared bath) SL
+case_01,bert,1,9535176,0.693376,4.88,Tesla Shida MTC Monthly 月租套房私人浴室
+case_01,bert,2,35776223,0.6876565263157894,4.87,2BR Cozy Loft/Heart of downtown/近行天宮MRT/中山區/附近超商多
+case_01,bert,3,1466687615711464846,0.6691647894736841,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_01,bert,4,45336547,0.6670496315789474,4.88,Taipei 101 +1 min to MRT｜2 Bathrooms｜Elevator｜ZX17
+case_01,bert,5,24534421,0.6559011578947368,4.85,1111/bidet/wifi/lift/Microwave/3min Airport MRT
+case_01,bert,6,10150804,0.6539219473684211,4.86,Sunny Patio Rm | NTU · MRT · Quiet City Oasis
+case_01,bert,7,1505551941770178517,0.6534928421052631,4.98,9.6台北西門町/三床露臺房
+case_01,bert,8,1389080480468898606,0.5770356842105263,4.47,Comfy Studio Apt 2-4 ppl Taipei 101 City Hall MRT
+case_01,bert,9,918563163592475882,0.4905443157894737,4.69,B0/北歐溫馨8人房/中山國中5分鐘/錦州街夜市/上引水產
+case_01,bert,10,1101305086767519210,0.4617925789473684,4.45,西門町寬敞三房｜近捷運｜電梯大樓｜最多入住8人
+case_02,bert,1,1383166539850383952,0.7880076666666667,4.83,Cozy Place @ Ximen MRT
+case_02,bert,2,21133929,0.7765636666666667,4.98,E&C  The penthouse  One minute MRT to Taipei 101
+case_02,bert,3,875603954548240363,0.7726332,4.48,工業風  Q55經典四人房型  西門站 近台北車站 迪化街 101商圈 九份 十分（四樓 無電梯）
+case_02,bert,4,2632210,0.7609200666666667,4.82,"3 rooms APT with lift in CBD, 2 mins to MRT"
+case_02,bert,5,875355910782035906,0.7454210666666667,4.8,July discount QM302/西門町/夜市/台北車站/捷運西門站走路3分鐘/電梯住1-6人
+case_02,bert,6,44201965,0.7339682,4.8,STØN Dusk 暖色靜謐宅 / 溫馨聚會首選 / 近捷運 / 2床2衛 / 3F
+case_02,bert,7,1041675522590314537,0.7056328000000001,4.54,秘密私宅-獨棟/Villa/景觀天窗/中山商圈/寧夏夜市/4房4衛/16人
+case_02,bert,8,1052912958271383612,0.6944185333333334,4.69,T50#Taipower Building MRT#Ximen#NTNU#1-10pax#Promo
+case_02,bert,9,46828091,0.6551587333333333,4.88,月租3mins六張犁站/遠企商圈一房二廳3人房/電磁爐/水槽陽台/洗脫烘
+case_02,bert,10,1187598202898480161,0.6405967999999999,4.78,Magical Hut - My Home in Taipei
+case_03,bert,1,1578775250809521393,0.7281251363636364,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_03,bert,2,33006645,0.717717,4.8,H&K 3/2 New Deco Taipei 101/WTC MRT 1 minute TICC
+case_03,bert,3,19170812,0.7097124545454545,4.71,【北車暖暖4人房A】※ 北車1分鐘※洗烘衣機※24小時櫃台※高樓景觀
+case_03,bert,4,38118051,0.7032977272727273,4.91,Moose Forest麋鹿森林*台北車站5分鐘可到-適合家庭-雙衛浴 廚房 洗烘一體
+case_03,bert,5,1036808450747332298,0.6384902272727273,4.94,H21｜500mToXimenMRT・2-4Pax・2F・Bidet・Heater・Netflix
+case_03,bert,6,894643008754362134,0.6382948636363636,4.67,Metropolitan｜電梯公寓｜台北車站商圈｜機場捷運A1｜MRT台大醫院｜台灣博物館
+case_03,bert,7,1477455801801249551,0.633781090909091,4.91,NY-eight西門町商圈/全新裝潢2-8人
+case_03,bert,8,37976781,0.5807652272727273,4.6,"《MRT南京復興》Taipei Arena, Entire Studio, Private Bath"
+case_03,bert,9,1094652589357103412,0.5553415454545454,4.35,都市小宅K、R /MRT西門3分鐘/2房2衛0廳/5人.
+case_03,bert,10,10578817,0.5313852272727272,4.25,台北車站正對面Alan的電梯大樓樂活風2~4人房
+case_04,bert,1,1324623588271554802,0.7772091176470588,4.82,MUJI Loft 無印頂級家庭房 3Mins XimenMRT 西門町簡約自然 大片採光
+case_04,bert,2,39758627,0.734804,4.96,3 mins to MRT｜Dbl Bed｜Own Bathroom｜Elevator｜K23
+case_04,bert,3,35584078,0.7173344705882353,4.83,@Ximen(A)2F/西門站650m/有陽台/24hr家樂福超商/限月租
+case_04,bert,4,1529551514658055894,0.6938417647058824,4.52,[有窗]Cozy Double Stay｜West Taipei  | Near MRT Ximen
+case_04,bert,5,46702492,0.6768682941176472,4.75,E2/8-9人房/電梯/寬敞三房兩廳二衛/MRT南京松江3min/小巨蛋.東區5min
+case_04,bert,6,1429475586223026462,0.666214294117647,4.8,Chifeng | 7mins walk-Zhongshan Station R9 | 2R1B
+case_04,bert,7,1050356446213317733,0.651864,4.51,The attic 小閣樓 /時尚更衣間 / 捷運中山站/中山商圈/電影院
+case_04,bert,8,40788129,0.6410451176470588,4.33,"台北西門町MRT-旅人,西門站2分鐘,獨立套房,（早餐免費供應）"
+case_04,bert,9,751874717462268115,0.6395669411764705,4.79,5 捷運走路一分鐘 安靜方便的套房
+case_04,bert,10,1239476855350044951,0.5196517647058824,4.52,Free airport transfer#Taipower MRT#Ntu/Ntnu
+case_05,bert,1,1305414523783704994,0.8022841666666666,5.0,Taipei Main Warm Cozy 2B1b
+case_05,bert,2,1272810062209649155,0.758582,4.96,H&K 4/2 Sheraton NTU Hospital Shandao Temple MRT
+case_05,bert,3,848746377117630450,0.7492829999999999,4.88,Ximen Station 5分鐘、獨立門戶、洗衣機、對外窗、電梯～B
+case_05,bert,4,18219195,0.7473243333333333,4.82,台北西門町Ximen Luxury輕鬆旅A+新大樓電梯陽台 洗衣機獨立門戶 MRT西門站步行 3分鐘
+case_05,bert,5,1249281897429432511,0.7228396111111111,4.85,Moti's house-A
+case_05,bert,6,985107062884252717,0.7219332222222222,4.91,Low budget old backpacker room in Ximen（請讀房源敘述）
+case_05,bert,7,1498270759104675795,0.7192833333333333,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_05,bert,8,918399349266578632,0.7152938888888889,4.6,光之白(4-6人)
+case_05,bert,9,15934211,0.5854497777777778,4.42,台北車站對面Allen度假2~6人房
+case_05,bert,10,765686828534709613,0.5629264444444445,4.78,3 Near NTU.NTNU捷運站旁走路一分鐘的公寓套房perfect studio
+case_06,bert,1,632364417150708971,0.8023298999999999,4.84,Spacious 2-Bed Home in Shida Market great location
+case_06,bert,2,10150463,0.75980395,4.96,H Oasis nxt NTU / NTNU Single Room
+case_06,bert,3,27450963,0.75929735,4.82,"River View, New, Modern, Footstep to Night Market"
+case_06,bert,4,1491249209370879427,0.7293174499999999,4.95,a 城市舒眠提案｜像家一樣溫暖的靜謐空間｜3 mins to blue n brown lines
+case_06,bert,5,1911361,0.70761915,4.47,Taipei 101 Wu's Casita
+case_06,bert,6,902602739482681065,0.6926732999999999,4.75,［月租］6 mins to MRT Aprt. 2-4ppl 台北京站中山雙捷運/兩房一廳/寧夏夜市
+case_06,bert,7,1488289428814168989,0.68061785,4.73,台北設計風宅｜三房六床雙衛浴・核心地段・舒適又便利
+case_06,bert,8,922453021380974840,0.6577858,4.8,TPEHS XN916/黃色繽紛/夜市/西門町/台北車站/捷運西門站走路6分鐘/電梯/住1-6人
+case_06,bert,9,1089809633688989134,0.6425095,4.79,SUO-2頂級套房 3Mins Ximen MRT 西門町時尚房
+case_06,bert,10,1125060161086772702,0.50379,4.68,1793完美地點靠近雙連捷運站、寧夏夜市、赤峰街，文創商店、美食餐廳林立
+case_07,bert,1,37694427,0.7734070000000001,4.88,Love.好窩(B)電梯管理大樓/MRT六張犁7 min/專人收垃圾
+case_07,bert,2,19980159,0.7674333333333333,4.88,"A.K Easy Stay捷運西門站6號口,5分鐘2人房Mrt Ximen exit6.5min月租"
+case_07,bert,3,911315797800647176,0.7633228333333334,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_07,bert,4,1070913429574021660,0.7328641111111112,4.76,Longshan Temple MRT
+case_07,bert,5,1410135879240014588,0.6736812222222223,4.68,(秋)西門町/Ximen MRT7分鐘/電梯/2-6人/獨立門戶/陽台
+case_07,bert,6,1486740654831419843,0.6688598333333333,4.72,Compact Single Room｜Taipei Main STA.
+case_07,bert,7,30826623,0.6608817777777777,4.48,全新裝潢41捷運步行只要3分鐘/臨江夜市/101信義商圈/松菸文創誠品/木柵動物園貓空纜車
+case_07,bert,8,42144624,0.6581053333333333,4.5,"Taipei NTNU/NTU ( 1min Taipower MRT, Shida market)"
+case_07,bert,9,46701535,0.5439558888888888,4.36,L4/文旅6人房/二房一廳一衛/雙線MRT南京復興5min/小巨蛋/松山機場/東區
+case_07,bert,10,1440318427192611603,0.5296778333333334,4.49,[有窗]Family Friendly Wooden Stay Sleeps | Near MRT
+case_08,bert,1,990565569140981821,0.7515433888888888,4.84,TPEHS  HK401/午後空間/西門町/夜市/台北車站/捷運西門町站走路6分鐘/電梯/住1-6人
+case_08,bert,2,1211903908874462211,0.7515078888888889,4.87,Da'an 2BR • MRT at Door • 2 Baths + Workspace
+case_08,bert,3,24091419,0.7284272777777778,4.57,台北西門町 ~  青綠色 ~ (電梯/獨立衛浴間~禁菸)
+case_08,bert,4,932530025864330666,0.7274854444444444,4.86,H9｜ 2-4Pax・Bidet・500mToXimenMRT・Lift・Heater
+case_08,bert,5,914874460132082126,0.7200001666666667,4.9,旅家雅舍11EF＠5B3B/電梯/10~14人古亭MRT 師大永康商圈
+case_08,bert,6,941769468734169853,0.6970458888888889,4.79,W49N【西門電梯大樓 2房1衛】定期清潔與消毒/捷運西門站10分鐘/包裹代收／免追垃圾車 長租～
+case_08,bert,7,944490798474124575,0.6701387777777777,4.88,3/6minWalkXimenMRT/Lift/AC+H/WiFi/Washer/Microwave
+case_08,bert,8,775597173120420984,0.6285765555555556,4.8,SC Apt w/ lift near Ximen MRT 西門町Loft 近西門地鐵站 獨立浴室
+case_08,bert,9,690955889699049256,0.573106,4.46,J3/靜謐裸色11人房/四房二衛/101跨年煙火/通化夜市/捷運101站、六張犁站8分鐘/信義商圈
+case_08,bert,10,45151585,0.5668497777777778,4.67,"Sleep Inn R4, 2-4人房, 101景 高樓層"
+case_09,bert,1,53266572,0.7637098333333334,4.98,西門 Ximen 捷運步行4分鐘，高樓層好安靜- Ur home away from home
+case_09,bert,2,693846133972752412,0.7545001111111111,4.95,走路2mins永春MRT饒河夜市Taipei 101大廚房大多人空間
+case_09,bert,3,1270851241063358413,0.7536043333333333,4.87,H42｜3-6Pax・Bidet・500mToXimenMRT・Microwave・Lift
+case_09,bert,4,9686963,0.7401961666666668,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_09,bert,5,34829989,0.7216421666666667,4.68,Taipei LUXURY/JIANTAN MRT 6 MIN/TAIPEI 101/XIMEN.
+case_09,bert,6,753222264412770539,0.7044351666666667,4.84,SKY101景觀房2～6人房1分鐘到捷運M6出口 有陽台
+case_09,bert,7,957416316141090596,0.675272388888889,4.96,Luxury Family Size Home｜5-min 101/MRT｜Sleeps 8
+case_09,bert,8,1128108931742706459,0.6432155555555555,4.74,"台北 Ximen-夢想莊園,西門町站2分鐘,一大獨立套房4-10人（早餐免費供應）"
+case_09,bert,9,885918476168948005,0.5883159444444445,4.54,通化夜市5分/近101/2bed/MRT8分/4人/市中心/大廚房/柚木大理石/電梯/Loft/月租
+case_09,bert,10,648931913187650395,0.5479616666666666,4.39,[Loft Taipei] 3 mins to MRT｜高樓層景觀窗｜舒適設計
+case_10,bert,1,1292408143687836594,0.7679228947368422,4.95,Stylish 1B1b Taipei Main Station
+case_10,bert,2,39737113,0.7354968947368421,4.97,3 mins to MRT｜Sunlight Park View｜Own Bathroom｜K22
+case_10,bert,3,34244190,0.7212695789473684,4.87,【微笑的家 Smile】2~4人房  優質房源/有陽台/洗衣機/WIFI/西門站步行5分鐘
+case_10,bert,4,1491298342803152663,0.6899750526315789,4.92,3 private rooms(same floor)
+case_10,bert,5,1257670172496754537,0.679305947368421,4.92,Family-friendly｜30s 夜市｜Near Taipei 101｜10mins MRT
+case_10,bert,6,23681472,0.6691882105263158,4.88,台北101附近地鐵市政府站3分鐘美食逛街全都有月租優惠20%
+case_10,bert,7,52800836,0.6282164736842105,4.81,Cosy Apt in front of Park; 3 minutes to MRT
+case_10,bert,8,37977824,0.6232088421052632,4.1,Taipei Stn  Single Rm經典單人房(shared bath) SL
+case_10,bert,9,1051057647509200277,0.621632947368421,4.7,台北101discountD702黑色琴鍵/夜市台北車站西門町/捷運西門站走路5分鐘/電梯1-6人
+case_10,bert,10,1320760102931608987,0.6174772631578948,4.75,Taipei Dome#Taipei 101#MRT 3 min#Ximen#1-10 pax
+case_11,bert,1,35776223,0.7154760666666667,4.87,2BR Cozy Loft/Heart of downtown/近行天宮MRT/中山區/附近超商多
+case_11,bert,2,9535176,0.7145262666666666,4.88,Tesla Shida MTC Monthly 月租套房私人浴室
+case_11,bert,3,45336547,0.6955468,4.88,Taipei 101 +1 min to MRT｜2 Bathrooms｜Elevator｜ZX17
+case_11,bert,4,1466687615711464846,0.6896377333333332,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_11,bert,5,1505551941770178517,0.6816037333333334,4.98,9.6台北西門町/三床露臺房
+case_11,bert,6,24534421,0.6792929999999999,4.85,1111/bidet/wifi/lift/Microwave/3min Airport MRT
+case_11,bert,7,10150804,0.668652,4.86,Sunny Patio Rm | NTU · MRT · Quiet City Oasis
+case_11,bert,8,1389080480468898606,0.5738748,4.47,Comfy Studio Apt 2-4 ppl Taipei 101 City Hall MRT
+case_11,bert,9,918563163592475882,0.5008799333333334,4.69,B0/北歐溫馨8人房/中山國中5分鐘/錦州街夜市/上引水產
+case_11,bert,10,1101305086767519210,0.4748297333333333,4.45,西門町寬敞三房｜近捷運｜電梯大樓｜最多入住8人
+case_12,bert,1,2632210,0.7945714117647059,4.82,"3 rooms APT with lift in CBD, 2 mins to MRT"
+case_12,bert,2,21133929,0.7890411764705881,4.98,E&C  The penthouse  One minute MRT to Taipei 101
+case_12,bert,3,1383166539850383952,0.7867869411764705,4.83,Cozy Place @ Ximen MRT
+case_12,bert,4,875603954548240363,0.7848094705882352,4.48,工業風  Q55經典四人房型  西門站 近台北車站 迪化街 101商圈 九份 十分（四樓 無電梯）
+case_12,bert,5,875355910782035906,0.7691950588235295,4.8,July discount QM302/西門町/夜市/台北車站/捷運西門站走路3分鐘/電梯住1-6人
+case_12,bert,6,44201965,0.7414565294117647,4.8,STØN Dusk 暖色靜謐宅 / 溫馨聚會首選 / 近捷運 / 2床2衛 / 3F
+case_12,bert,7,1052912958271383612,0.7306788823529412,4.69,T50#Taipower Building MRT#Ximen#NTNU#1-10pax#Promo
+case_12,bert,8,1041675522590314537,0.7017300588235296,4.54,秘密私宅-獨棟/Villa/景觀天窗/中山商圈/寧夏夜市/4房4衛/16人
+case_12,bert,9,46828091,0.6943276470588235,4.88,月租3mins六張犁站/遠企商圈一房二廳3人房/電磁爐/水槽陽台/洗脫烘
+case_12,bert,10,1187598202898480161,0.672678,4.78,Magical Hut - My Home in Taipei
+case_13,bert,1,19170812,0.8131424444444444,4.71,【北車暖暖4人房A】※ 北車1分鐘※洗烘衣機※24小時櫃台※高樓景觀
+case_13,bert,2,1578775250809521393,0.7957677777777777,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_13,bert,3,38118051,0.7691098333333334,4.91,Moose Forest麋鹿森林*台北車站5分鐘可到-適合家庭-雙衛浴 廚房 洗烘一體
+case_13,bert,4,33006645,0.7669402777777777,4.8,H&K 3/2 New Deco Taipei 101/WTC MRT 1 minute TICC
+case_13,bert,5,894643008754362134,0.730371611111111,4.67,Metropolitan｜電梯公寓｜台北車站商圈｜機場捷運A1｜MRT台大醫院｜台灣博物館
+case_13,bert,6,1477455801801249551,0.715362111111111,4.91,NY-eight西門町商圈/全新裝潢2-8人
+case_13,bert,7,1036808450747332298,0.7025991666666667,4.94,H21｜500mToXimenMRT・2-4Pax・2F・Bidet・Heater・Netflix
+case_13,bert,8,37976781,0.6721447222222222,4.6,"《MRT南京復興》Taipei Arena, Entire Studio, Private Bath"
+case_13,bert,9,1094652589357103412,0.6525603333333333,4.35,都市小宅K、R /MRT西門3分鐘/2房2衛0廳/5人.
+case_13,bert,10,10578817,0.6161375,4.25,台北車站正對面Alan的電梯大樓樂活風2~4人房
+case_14,bert,1,35584078,0.7094001666666667,4.83,@Ximen(A)2F/西門站650m/有陽台/24hr家樂福超商/限月租
+case_14,bert,2,1324623588271554802,0.7066649166666666,4.82,MUJI Loft 無印頂級家庭房 3Mins XimenMRT 西門町簡約自然 大片採光
+case_14,bert,3,39758627,0.6975199583333334,4.96,3 mins to MRT｜Dbl Bed｜Own Bathroom｜Elevator｜K23
+case_14,bert,4,1529551514658055894,0.6350922916666666,4.52,[有窗]Cozy Double Stay｜West Taipei  | Near MRT Ximen
+case_14,bert,5,1429475586223026462,0.6321582499999999,4.8,Chifeng | 7mins walk-Zhongshan Station R9 | 2R1B
+case_14,bert,6,46702492,0.6222805833333334,4.75,E2/8-9人房/電梯/寬敞三房兩廳二衛/MRT南京松江3min/小巨蛋.東區5min
+case_14,bert,7,1050356446213317733,0.6071582916666666,4.51,The attic 小閣樓 /時尚更衣間 / 捷運中山站/中山商圈/電影院
+case_14,bert,8,40788129,0.5799355,4.33,"台北西門町MRT-旅人,西門站2分鐘,獨立套房,（早餐免費供應）"
+case_14,bert,9,751874717462268115,0.5745520833333333,4.79,5 捷運走路一分鐘 安靜方便的套房
+case_14,bert,10,1239476855350044951,0.5341153333333334,4.52,Free airport transfer#Taipower MRT#Ntu/Ntnu
+case_15,bert,1,1305414523783704994,0.8480912105263158,5.0,Taipei Main Warm Cozy 2B1b
+case_15,bert,2,1272810062209649155,0.820577947368421,4.96,H&K 4/2 Sheraton NTU Hospital Shandao Temple MRT
+case_15,bert,3,848746377117630450,0.8120373157894737,4.88,Ximen Station 5分鐘、獨立門戶、洗衣機、對外窗、電梯～B
+case_15,bert,4,18219195,0.8054677368421052,4.82,台北西門町Ximen Luxury輕鬆旅A+新大樓電梯陽台 洗衣機獨立門戶 MRT西門站步行 3分鐘
+case_15,bert,5,918399349266578632,0.783866947368421,4.6,光之白(4-6人)
+case_15,bert,6,1498270759104675795,0.7834696842105263,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_15,bert,7,985107062884252717,0.7692948421052632,4.91,Low budget old backpacker room in Ximen（請讀房源敘述）
+case_15,bert,8,1249281897429432511,0.7567251578947368,4.85,Moti's house-A
+case_15,bert,9,15934211,0.6642856842105264,4.42,台北車站對面Allen度假2~6人房
+case_15,bert,10,765686828534709613,0.6523905789473684,4.78,3 Near NTU.NTNU捷運站旁走路一分鐘的公寓套房perfect studio
+case_16,bert,1,632364417150708971,0.76855215,4.84,Spacious 2-Bed Home in Shida Market great location
+case_16,bert,2,27450963,0.7542698999999999,4.82,"River View, New, Modern, Footstep to Night Market"
+case_16,bert,3,10150463,0.71792735,4.96,H Oasis nxt NTU / NTNU Single Room
+case_16,bert,4,1491249209370879427,0.68315885,4.95,a 城市舒眠提案｜像家一樣溫暖的靜謐空間｜3 mins to blue n brown lines
+case_16,bert,5,1488289428814168989,0.66720555,4.73,台北設計風宅｜三房六床雙衛浴・核心地段・舒適又便利
+case_16,bert,6,902602739482681065,0.66001465,4.75,［月租］6 mins to MRT Aprt. 2-4ppl 台北京站中山雙捷運/兩房一廳/寧夏夜市
+case_16,bert,7,1911361,0.64666685,4.47,Taipei 101 Wu's Casita
+case_16,bert,8,922453021380974840,0.6379518500000001,4.8,TPEHS XN916/黃色繽紛/夜市/西門町/台北車站/捷運西門站走路6分鐘/電梯/住1-6人
+case_16,bert,9,1089809633688989134,0.58329895,4.79,SUO-2頂級套房 3Mins Ximen MRT 西門町時尚房
+case_16,bert,10,1125060161086772702,0.5187305,4.68,1793完美地點靠近雙連捷運站、寧夏夜市、赤峰街，文創商店、美食餐廳林立
+case_17,bert,1,19980159,0.782661947368421,4.88,"A.K Easy Stay捷運西門站6號口,5分鐘2人房Mrt Ximen exit6.5min月租"
+case_17,bert,2,911315797800647176,0.7787348421052631,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_17,bert,3,37694427,0.7763648421052632,4.88,Love.好窩(B)電梯管理大樓/MRT六張犁7 min/專人收垃圾
+case_17,bert,4,1070913429574021660,0.7217790000000001,4.76,Longshan Temple MRT
+case_17,bert,5,42144624,0.6848908421052632,4.5,"Taipei NTNU/NTU ( 1min Taipower MRT, Shida market)"
+case_17,bert,6,1486740654831419843,0.6842877368421053,4.72,Compact Single Room｜Taipei Main STA.
+case_17,bert,7,30826623,0.676848947368421,4.48,全新裝潢41捷運步行只要3分鐘/臨江夜市/101信義商圈/松菸文創誠品/木柵動物園貓空纜車
+case_17,bert,8,1410135879240014588,0.6546298421052632,4.68,(秋)西門町/Ximen MRT7分鐘/電梯/2-6人/獨立門戶/陽台
+case_17,bert,9,1440318427192611603,0.5676846842105263,4.49,[有窗]Family Friendly Wooden Stay Sleeps | Near MRT
+case_17,bert,10,46701535,0.5185325263157894,4.36,L4/文旅6人房/二房一廳一衛/雙線MRT南京復興5min/小巨蛋/松山機場/東區
+case_18,bert,1,1211903908874462211,0.7353607727272727,4.87,Da'an 2BR • MRT at Door • 2 Baths + Workspace
+case_18,bert,2,990565569140981821,0.733080909090909,4.84,TPEHS  HK401/午後空間/西門町/夜市/台北車站/捷運西門町站走路6分鐘/電梯/住1-6人
+case_18,bert,3,932530025864330666,0.7225412727272726,4.86,H9｜ 2-4Pax・Bidet・500mToXimenMRT・Lift・Heater
+case_18,bert,4,914874460132082126,0.7012250000000001,4.9,旅家雅舍11EF＠5B3B/電梯/10~14人古亭MRT 師大永康商圈
+case_18,bert,5,941769468734169853,0.6934415454545455,4.79,W49N【西門電梯大樓 2房1衛】定期清潔與消毒/捷運西門站10分鐘/包裹代收／免追垃圾車 長租～
+case_18,bert,6,24091419,0.6905358636363637,4.57,台北西門町 ~  青綠色 ~ (電梯/獨立衛浴間~禁菸)
+case_18,bert,7,45151585,0.6686425454545455,4.67,"Sleep Inn R4, 2-4人房, 101景 高樓層"
+case_18,bert,8,944490798474124575,0.6517713181818182,4.88,3/6minWalkXimenMRT/Lift/AC+H/WiFi/Washer/Microwave
+case_18,bert,9,775597173120420984,0.6398448636363637,4.8,SC Apt w/ lift near Ximen MRT 西門町Loft 近西門地鐵站 獨立浴室
+case_18,bert,10,690955889699049256,0.551933,4.46,J3/靜謐裸色11人房/四房二衛/101跨年煙火/通化夜市/捷運101站、六張犁站8分鐘/信義商圈
+case_19,bert,1,53266572,0.7785247222222221,4.98,西門 Ximen 捷運步行4分鐘，高樓層好安靜- Ur home away from home
+case_19,bert,2,1270851241063358413,0.7684192222222221,4.87,H42｜3-6Pax・Bidet・500mToXimenMRT・Microwave・Lift
+case_19,bert,3,34829989,0.7470390555555555,4.68,Taipei LUXURY/JIANTAN MRT 6 MIN/TAIPEI 101/XIMEN.
+case_19,bert,4,753222264412770539,0.7414722777777778,4.84,SKY101景觀房2～6人房1分鐘到捷運M6出口 有陽台
+case_19,bert,5,9686963,0.7401961666666667,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_19,bert,6,957416316141090596,0.7345317222222222,4.96,Luxury Family Size Home｜5-min 101/MRT｜Sleeps 8
+case_19,bert,7,693846133972752412,0.7291032222222222,4.95,走路2mins永春MRT饒河夜市Taipei 101大廚房大多人空間
+case_19,bert,8,1128108931742706459,0.7271662222222223,4.74,"台北 Ximen-夢想莊園,西門町站2分鐘,一大獨立套房4-10人（早餐免費供應）"
+case_19,bert,9,885918476168948005,0.6359350555555555,4.54,通化夜市5分/近101/2bed/MRT8分/4人/市中心/大廚房/柚木大理石/電梯/Loft/月租
+case_19,bert,10,648931913187650395,0.6008718888888888,4.39,[Loft Taipei] 3 mins to MRT｜高樓層景觀窗｜舒適設計
+case_20,bert,1,1292408143687836594,0.7651602380952381,4.95,Stylish 1B1b Taipei Main Station
+case_20,bert,2,34244190,0.7145978095238095,4.87,【微笑的家 Smile】2~4人房  優質房源/有陽台/洗衣機/WIFI/西門站步行5分鐘
+case_20,bert,3,23681472,0.7131773333333333,4.88,台北101附近地鐵市政府站3分鐘美食逛街全都有月租優惠20%
+case_20,bert,4,1491298342803152663,0.7113380476190476,4.92,3 private rooms(same floor)
+case_20,bert,5,1257670172496754537,0.7071793333333334,4.92,Family-friendly｜30s 夜市｜Near Taipei 101｜10mins MRT
+case_20,bert,6,39737113,0.6943232380952382,4.97,3 mins to MRT｜Sunlight Park View｜Own Bathroom｜K22
+case_20,bert,7,1051057647509200277,0.6231441428571428,4.7,台北101discountD702黑色琴鍵/夜市台北車站西門町/捷運西門站走路5分鐘/電梯1-6人
+case_20,bert,8,52800836,0.6217593809523809,4.81,Cosy Apt in front of Park; 3 minutes to MRT
+case_20,bert,9,37977824,0.6166203809523809,4.1,Taipei Stn  Single Rm經典單人房(shared bath) SL
+case_20,bert,10,1320760102931608987,0.5716950952380953,4.75,Taipei Dome#Taipei 101#MRT 3 min#Ximen#1-10 pax
+case_01,bert_frozen,1,1505551941770178517,0.6855841578947369,4.98,9.6台北西門町/三床露臺房
+case_01,bert_frozen,2,10150804,0.6821284210526316,4.86,Sunny Patio Rm | NTU · MRT · Quiet City Oasis
+case_01,bert_frozen,3,35776223,0.6742163157894737,4.87,2BR Cozy Loft/Heart of downtown/近行天宮MRT/中山區/附近超商多
+case_01,bert_frozen,4,1466687615711464846,0.6539487368421053,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_01,bert_frozen,5,24534421,0.6517620526315789,4.85,1111/bidet/wifi/lift/Microwave/3min Airport MRT
+case_01,bert_frozen,6,9535176,0.6463302631578948,4.88,Tesla Shida MTC Monthly 月租套房私人浴室
+case_01,bert_frozen,7,45336547,0.6453270526315789,4.88,Taipei 101 +1 min to MRT｜2 Bathrooms｜Elevator｜ZX17
+case_01,bert_frozen,8,918563163592475882,0.5719394210526315,4.69,B0/北歐溫馨8人房/中山國中5分鐘/錦州街夜市/上引水產
+case_01,bert_frozen,9,1389080480468898606,0.5430098421052632,4.47,Comfy Studio Apt 2-4 ppl Taipei 101 City Hall MRT
+case_01,bert_frozen,10,1101305086767519210,0.4810722631578947,4.45,西門町寬敞三房｜近捷運｜電梯大樓｜最多入住8人
+case_02,bert_frozen,1,44201965,0.7584615333333333,4.8,STØN Dusk 暖色靜謐宅 / 溫馨聚會首選 / 近捷運 / 2床2衛 / 3F
+case_02,bert_frozen,2,1383166539850383952,0.7578836666666667,4.83,Cozy Place @ Ximen MRT
+case_02,bert_frozen,3,2632210,0.7449484666666667,4.82,"3 rooms APT with lift in CBD, 2 mins to MRT"
+case_02,bert_frozen,4,875603954548240363,0.7366109333333334,4.48,工業風  Q55經典四人房型  西門站 近台北車站 迪化街 101商圈 九份 十分（四樓 無電梯）
+case_02,bert_frozen,5,21133929,0.7314825999999999,4.98,E&C  The penthouse  One minute MRT to Taipei 101
+case_02,bert_frozen,6,1052912958271383612,0.7036863333333334,4.69,T50#Taipower Building MRT#Ximen#NTNU#1-10pax#Promo
+case_02,bert_frozen,7,1041675522590314537,0.6980355333333333,4.54,秘密私宅-獨棟/Villa/景觀天窗/中山商圈/寧夏夜市/4房4衛/16人
+case_02,bert_frozen,8,875355910782035906,0.6975709999999999,4.8,July discount QM302/西門町/夜市/台北車站/捷運西門站走路3分鐘/電梯住1-6人
+case_02,bert_frozen,9,46828091,0.6832020666666667,4.88,月租3mins六張犁站/遠企商圈一房二廳3人房/電磁爐/水槽陽台/洗脫烘
+case_02,bert_frozen,10,1187598202898480161,0.5940645333333333,4.78,Magical Hut - My Home in Taipei
+case_03,bert_frozen,1,19170812,0.7385766363636364,4.71,【北車暖暖4人房A】※ 北車1分鐘※洗烘衣機※24小時櫃台※高樓景觀
+case_03,bert_frozen,2,33006645,0.6983908636363636,4.8,H&K 3/2 New Deco Taipei 101/WTC MRT 1 minute TICC
+case_03,bert_frozen,3,1578775250809521393,0.6904480454545454,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_03,bert_frozen,4,1036808450747332298,0.6448052727272727,4.94,H21｜500mToXimenMRT・2-4Pax・2F・Bidet・Heater・Netflix
+case_03,bert_frozen,5,38118051,0.6301415909090908,4.91,Moose Forest麋鹿森林*台北車站5分鐘可到-適合家庭-雙衛浴 廚房 洗烘一體
+case_03,bert_frozen,6,1094652589357103412,0.621596,4.35,都市小宅K、R /MRT西門3分鐘/2房2衛0廳/5人.
+case_03,bert_frozen,7,1477455801801249551,0.6040044545454546,4.91,NY-eight西門町商圈/全新裝潢2-8人
+case_03,bert_frozen,8,894643008754362134,0.6005738181818182,4.67,Metropolitan｜電梯公寓｜台北車站商圈｜機場捷運A1｜MRT台大醫院｜台灣博物館
+case_03,bert_frozen,9,10578817,0.5658009545454545,4.25,台北車站正對面Alan的電梯大樓樂活風2~4人房
+case_03,bert_frozen,10,37976781,0.5555062727272727,4.6,"《MRT南京復興》Taipei Arena, Entire Studio, Private Bath"
+case_04,bert_frozen,1,46702492,0.7271063529411765,4.75,E2/8-9人房/電梯/寬敞三房兩廳二衛/MRT南京松江3min/小巨蛋.東區5min
+case_04,bert_frozen,2,35584078,0.7215902352941176,4.83,@Ximen(A)2F/西門站650m/有陽台/24hr家樂福超商/限月租
+case_04,bert_frozen,3,39758627,0.7115342352941179,4.96,3 mins to MRT｜Dbl Bed｜Own Bathroom｜Elevator｜K23
+case_04,bert_frozen,4,1239476855350044951,0.6793198823529413,4.52,Free airport transfer#Taipower MRT#Ntu/Ntnu
+case_04,bert_frozen,5,1324623588271554802,0.6740821176470587,4.82,MUJI Loft 無印頂級家庭房 3Mins XimenMRT 西門町簡約自然 大片採光
+case_04,bert_frozen,6,1429475586223026462,0.6506858235294118,4.8,Chifeng | 7mins walk-Zhongshan Station R9 | 2R1B
+case_04,bert_frozen,7,1529551514658055894,0.6437118823529412,4.52,[有窗]Cozy Double Stay｜West Taipei  | Near MRT Ximen
+case_04,bert_frozen,8,40788129,0.6386114117647059,4.33,"台北西門町MRT-旅人,西門站2分鐘,獨立套房,（早餐免費供應）"
+case_04,bert_frozen,9,751874717462268115,0.6294712941176471,4.79,5 捷運走路一分鐘 安靜方便的套房
+case_04,bert_frozen,10,1050356446213317733,0.5585435294117647,4.51,The attic 小閣樓 /時尚更衣間 / 捷運中山站/中山商圈/電影院
+case_05,bert_frozen,1,1249281897429432511,0.7699156666666666,4.85,Moti's house-A
+case_05,bert_frozen,2,848746377117630450,0.7488889444444444,4.88,Ximen Station 5分鐘、獨立門戶、洗衣機、對外窗、電梯～B
+case_05,bert_frozen,3,1272810062209649155,0.7453465,4.96,H&K 4/2 Sheraton NTU Hospital Shandao Temple MRT
+case_05,bert_frozen,4,918399349266578632,0.7391615555555555,4.6,光之白(4-6人)
+case_05,bert_frozen,5,985107062884252717,0.7362567777777778,4.91,Low budget old backpacker room in Ximen（請讀房源敘述）
+case_05,bert_frozen,6,1305414523783704994,0.733590388888889,5.0,Taipei Main Warm Cozy 2B1b
+case_05,bert_frozen,7,18219195,0.7098508888888888,4.82,台北西門町Ximen Luxury輕鬆旅A+新大樓電梯陽台 洗衣機獨立門戶 MRT西門站步行 3分鐘
+case_05,bert_frozen,8,1498270759104675795,0.7021672222222223,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_05,bert_frozen,9,765686828534709613,0.6404895,4.78,3 Near NTU.NTNU捷運站旁走路一分鐘的公寓套房perfect studio
+case_05,bert_frozen,10,15934211,0.6095048333333334,4.42,台北車站對面Allen度假2~6人房
+case_06,bert_frozen,1,632364417150708971,0.8001229499999999,4.84,Spacious 2-Bed Home in Shida Market great location
+case_06,bert_frozen,2,27450963,0.7592565,4.82,"River View, New, Modern, Footstep to Night Market"
+case_06,bert_frozen,3,10150463,0.7176155,4.96,H Oasis nxt NTU / NTNU Single Room
+case_06,bert_frozen,4,1491249209370879427,0.70398365,4.95,a 城市舒眠提案｜像家一樣溫暖的靜謐空間｜3 mins to blue n brown lines
+case_06,bert_frozen,5,1911361,0.68078775,4.47,Taipei 101 Wu's Casita
+case_06,bert_frozen,6,1488289428814168989,0.6746236999999999,4.73,台北設計風宅｜三房六床雙衛浴・核心地段・舒適又便利
+case_06,bert_frozen,7,902602739482681065,0.6637153,4.75,［月租］6 mins to MRT Aprt. 2-4ppl 台北京站中山雙捷運/兩房一廳/寧夏夜市
+case_06,bert_frozen,8,1089809633688989134,0.6618277499999999,4.79,SUO-2頂級套房 3Mins Ximen MRT 西門町時尚房
+case_06,bert_frozen,9,922453021380974840,0.6547664999999999,4.8,TPEHS XN916/黃色繽紛/夜市/西門町/台北車站/捷運西門站走路6分鐘/電梯/住1-6人
+case_06,bert_frozen,10,1125060161086772702,0.6036867499999999,4.68,1793完美地點靠近雙連捷運站、寧夏夜市、赤峰街，文創商店、美食餐廳林立
+case_07,bert_frozen,1,19980159,0.7843838333333333,4.88,"A.K Easy Stay捷運西門站6號口,5分鐘2人房Mrt Ximen exit6.5min月租"
+case_07,bert_frozen,2,911315797800647176,0.7567052777777779,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_07,bert_frozen,3,30826623,0.7492829444444444,4.48,全新裝潢41捷運步行只要3分鐘/臨江夜市/101信義商圈/松菸文創誠品/木柵動物園貓空纜車
+case_07,bert_frozen,4,37694427,0.725503,4.88,Love.好窩(B)電梯管理大樓/MRT六張犁7 min/專人收垃圾
+case_07,bert_frozen,5,1410135879240014588,0.6860991111111111,4.68,(秋)西門町/Ximen MRT7分鐘/電梯/2-6人/獨立門戶/陽台
+case_07,bert_frozen,6,1070913429574021660,0.6727793888888889,4.76,Longshan Temple MRT
+case_07,bert_frozen,7,42144624,0.6525879444444445,4.5,"Taipei NTNU/NTU ( 1min Taipower MRT, Shida market)"
+case_07,bert_frozen,8,1486740654831419843,0.6507936111111111,4.72,Compact Single Room｜Taipei Main STA.
+case_07,bert_frozen,9,46701535,0.6249158888888888,4.36,L4/文旅6人房/二房一廳一衛/雙線MRT南京復興5min/小巨蛋/松山機場/東區
+case_07,bert_frozen,10,1440318427192611603,0.5463856666666668,4.49,[有窗]Family Friendly Wooden Stay Sleeps | Near MRT
+case_08,bert_frozen,1,990565569140981821,0.7350528888888889,4.84,TPEHS  HK401/午後空間/西門町/夜市/台北車站/捷運西門町站走路6分鐘/電梯/住1-6人
+case_08,bert_frozen,2,1211903908874462211,0.7322090555555555,4.87,Da'an 2BR • MRT at Door • 2 Baths + Workspace
+case_08,bert_frozen,3,941769468734169853,0.7114301111111111,4.79,W49N【西門電梯大樓 2房1衛】定期清潔與消毒/捷運西門站10分鐘/包裹代收／免追垃圾車 長租～
+case_08,bert_frozen,4,914874460132082126,0.6997653888888888,4.9,旅家雅舍11EF＠5B3B/電梯/10~14人古亭MRT 師大永康商圈
+case_08,bert_frozen,5,24091419,0.6986772777777777,4.57,台北西門町 ~  青綠色 ~ (電梯/獨立衛浴間~禁菸)
+case_08,bert_frozen,6,944490798474124575,0.6452614444444443,4.88,3/6minWalkXimenMRT/Lift/AC+H/WiFi/Washer/Microwave
+case_08,bert_frozen,7,45151585,0.6355367777777777,4.67,"Sleep Inn R4, 2-4人房, 101景 高樓層"
+case_08,bert_frozen,8,932530025864330666,0.6184372777777778,4.86,H9｜ 2-4Pax・Bidet・500mToXimenMRT・Lift・Heater
+case_08,bert_frozen,9,690955889699049256,0.6102529444444444,4.46,J3/靜謐裸色11人房/四房二衛/101跨年煙火/通化夜市/捷運101站、六張犁站8分鐘/信義商圈
+case_08,bert_frozen,10,775597173120420984,0.6055717777777778,4.8,SC Apt w/ lift near Ximen MRT 西門町Loft 近西門地鐵站 獨立浴室
+case_09,bert_frozen,1,34829989,0.7423915555555557,4.68,Taipei LUXURY/JIANTAN MRT 6 MIN/TAIPEI 101/XIMEN.
+case_09,bert_frozen,2,693846133972752412,0.7346562777777778,4.95,走路2mins永春MRT饒河夜市Taipei 101大廚房大多人空間
+case_09,bert_frozen,3,9686963,0.7269380555555556,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_09,bert_frozen,4,1270851241063358413,0.7205762222222222,4.87,H42｜3-6Pax・Bidet・500mToXimenMRT・Microwave・Lift
+case_09,bert_frozen,5,53266572,0.7184016666666667,4.98,西門 Ximen 捷運步行4分鐘，高樓層好安靜- Ur home away from home
+case_09,bert_frozen,6,957416316141090596,0.717195888888889,4.96,Luxury Family Size Home｜5-min 101/MRT｜Sleeps 8
+case_09,bert_frozen,7,753222264412770539,0.6908769444444444,4.84,SKY101景觀房2～6人房1分鐘到捷運M6出口 有陽台
+case_09,bert_frozen,8,1128108931742706459,0.6143761666666666,4.74,"台北 Ximen-夢想莊園,西門町站2分鐘,一大獨立套房4-10人（早餐免費供應）"
+case_09,bert_frozen,9,648931913187650395,0.5610011111111112,4.39,[Loft Taipei] 3 mins to MRT｜高樓層景觀窗｜舒適設計
+case_09,bert_frozen,10,885918476168948005,0.5459102777777778,4.54,通化夜市5分/近101/2bed/MRT8分/4人/市中心/大廚房/柚木大理石/電梯/Loft/月租
+case_10,bert_frozen,1,39737113,0.7650126842105264,4.97,3 mins to MRT｜Sunlight Park View｜Own Bathroom｜K22
+case_10,bert_frozen,2,1491298342803152663,0.7075228947368422,4.92,3 private rooms(same floor)
+case_10,bert_frozen,3,23681472,0.7009446842105264,4.88,台北101附近地鐵市政府站3分鐘美食逛街全都有月租優惠20%
+case_10,bert_frozen,4,34244190,0.6962448421052632,4.87,【微笑的家 Smile】2~4人房  優質房源/有陽台/洗衣機/WIFI/西門站步行5分鐘
+case_10,bert_frozen,5,1257670172496754537,0.6901002631578947,4.92,Family-friendly｜30s 夜市｜Near Taipei 101｜10mins MRT
+case_10,bert_frozen,6,52800836,0.6893233684210527,4.81,Cosy Apt in front of Park; 3 minutes to MRT
+case_10,bert_frozen,7,1292408143687836594,0.6856354736842105,4.95,Stylish 1B1b Taipei Main Station
+case_10,bert_frozen,8,1320760102931608987,0.642626,4.75,Taipei Dome#Taipei 101#MRT 3 min#Ximen#1-10 pax
+case_10,bert_frozen,9,37977824,0.6261881052631579,4.1,Taipei Stn  Single Rm經典單人房(shared bath) SL
+case_10,bert_frozen,10,1051057647509200277,0.6173844210526316,4.7,台北101discountD702黑色琴鍵/夜市台北車站西門町/捷運西門站走路5分鐘/電梯1-6人
+case_11,bert_frozen,1,1505551941770178517,0.7196886666666668,4.98,9.6台北西門町/三床露臺房
+case_11,bert_frozen,2,10150804,0.7068864666666668,4.86,Sunny Patio Rm | NTU · MRT · Quiet City Oasis
+case_11,bert_frozen,3,35776223,0.6943581999999999,4.87,2BR Cozy Loft/Heart of downtown/近行天宮MRT/中山區/附近超商多
+case_11,bert_frozen,4,1466687615711464846,0.6740140666666666,4.93,FangHouse西門町 Loft 2~5人兩房兩廁.7min Ximen MRT .家樂福.紅樓
+case_11,bert_frozen,5,24534421,0.6727874666666666,4.85,1111/bidet/wifi/lift/Microwave/3min Airport MRT
+case_11,bert_frozen,6,45336547,0.6723161999999998,4.88,Taipei 101 +1 min to MRT｜2 Bathrooms｜Elevator｜ZX17
+case_11,bert_frozen,7,9535176,0.6472564,4.88,Tesla Shida MTC Monthly 月租套房私人浴室
+case_11,bert_frozen,8,918563163592475882,0.6006470666666667,4.69,B0/北歐溫馨8人房/中山國中5分鐘/錦州街夜市/上引水產
+case_11,bert_frozen,9,1389080480468898606,0.5588269333333334,4.47,Comfy Studio Apt 2-4 ppl Taipei 101 City Hall MRT
+case_11,bert_frozen,10,1101305086767519210,0.4594731333333333,4.45,西門町寬敞三房｜近捷運｜電梯大樓｜最多入住8人
+case_12,bert_frozen,1,44201965,0.789140294117647,4.8,STØN Dusk 暖色靜謐宅 / 溫馨聚會首選 / 近捷運 / 2床2衛 / 3F
+case_12,bert_frozen,2,2632210,0.7767371176470588,4.82,"3 rooms APT with lift in CBD, 2 mins to MRT"
+case_12,bert_frozen,3,1383166539850383952,0.7701914705882353,4.83,Cozy Place @ Ximen MRT
+case_12,bert_frozen,4,21133929,0.7628321176470587,4.98,E&C  The penthouse  One minute MRT to Taipei 101
+case_12,bert_frozen,5,875603954548240363,0.7566088823529412,4.48,工業風  Q55經典四人房型  西門站 近台北車站 迪化街 101商圈 九份 十分（四樓 無電梯）
+case_12,bert_frozen,6,875355910782035906,0.7432563529411764,4.8,July discount QM302/西門町/夜市/台北車站/捷運西門站走路3分鐘/電梯住1-6人
+case_12,bert_frozen,7,1041675522590314537,0.7363375294117647,4.54,秘密私宅-獨棟/Villa/景觀天窗/中山商圈/寧夏夜市/4房4衛/16人
+case_12,bert_frozen,8,1052912958271383612,0.7348169411764707,4.69,T50#Taipower Building MRT#Ximen#NTNU#1-10pax#Promo
+case_12,bert_frozen,9,46828091,0.7092678823529412,4.88,月租3mins六張犁站/遠企商圈一房二廳3人房/電磁爐/水槽陽台/洗脫烘
+case_12,bert_frozen,10,1187598202898480161,0.6338850588235294,4.78,Magical Hut - My Home in Taipei
+case_13,bert_frozen,1,19170812,0.7952131666666667,4.71,【北車暖暖4人房A】※ 北車1分鐘※洗烘衣機※24小時櫃台※高樓景觀
+case_13,bert_frozen,2,1578775250809521393,0.7740565555555556,5.0,"Spacious, Newly reno 3BR Apt Near Huashan Park"
+case_13,bert_frozen,3,33006645,0.7451713333333334,4.8,H&K 3/2 New Deco Taipei 101/WTC MRT 1 minute TICC
+case_13,bert_frozen,4,1036808450747332298,0.7210759444444444,4.94,H21｜500mToXimenMRT・2-4Pax・2F・Bidet・Heater・Netflix
+case_13,bert_frozen,5,1094652589357103412,0.7000698333333333,4.35,都市小宅K、R /MRT西門3分鐘/2房2衛0廳/5人.
+case_13,bert_frozen,6,38118051,0.6852727777777777,4.91,Moose Forest麋鹿森林*台北車站5分鐘可到-適合家庭-雙衛浴 廚房 洗烘一體
+case_13,bert_frozen,7,894643008754362134,0.6770902777777779,4.67,Metropolitan｜電梯公寓｜台北車站商圈｜機場捷運A1｜MRT台大醫院｜台灣博物館
+case_13,bert_frozen,8,1477455801801249551,0.6523149444444445,4.91,NY-eight西門町商圈/全新裝潢2-8人
+case_13,bert_frozen,9,10578817,0.6322752777777778,4.25,台北車站正對面Alan的電梯大樓樂活風2~4人房
+case_13,bert_frozen,10,37976781,0.5956187777777777,4.6,"《MRT南京復興》Taipei Arena, Entire Studio, Private Bath"
+case_14,bert_frozen,1,39758627,0.6871908750000001,4.96,3 mins to MRT｜Dbl Bed｜Own Bathroom｜Elevator｜K23
+case_14,bert_frozen,2,35584078,0.677518375,4.83,@Ximen(A)2F/西門站650m/有陽台/24hr家樂福超商/限月租
+case_14,bert_frozen,3,1324623588271554802,0.6636977916666668,4.82,MUJI Loft 無印頂級家庭房 3Mins XimenMRT 西門町簡約自然 大片採光
+case_14,bert_frozen,4,46702492,0.6584630833333334,4.75,E2/8-9人房/電梯/寬敞三房兩廳二衛/MRT南京松江3min/小巨蛋.東區5min
+case_14,bert_frozen,5,1429475586223026462,0.652452125,4.8,Chifeng | 7mins walk-Zhongshan Station R9 | 2R1B
+case_14,bert_frozen,6,1239476855350044951,0.6376510416666666,4.52,Free airport transfer#Taipower MRT#Ntu/Ntnu
+case_14,bert_frozen,7,1529551514658055894,0.6226204166666667,4.52,[有窗]Cozy Double Stay｜West Taipei  | Near MRT Ximen
+case_14,bert_frozen,8,40788129,0.60271525,4.33,"台北西門町MRT-旅人,西門站2分鐘,獨立套房,（早餐免費供應）"
+case_14,bert_frozen,9,751874717462268115,0.5803872916666667,4.79,5 捷運走路一分鐘 安靜方便的套房
+case_14,bert_frozen,10,1050356446213317733,0.5333334583333333,4.51,The attic 小閣樓 /時尚更衣間 / 捷運中山站/中山商圈/電影院
+case_15,bert_frozen,1,1305414523783704994,0.8296922105263158,5.0,Taipei Main Warm Cozy 2B1b
+case_15,bert_frozen,2,848746377117630450,0.812030157894737,4.88,Ximen Station 5分鐘、獨立門戶、洗衣機、對外窗、電梯～B
+case_15,bert_frozen,3,1272810062209649155,0.8091023157894736,4.96,H&K 4/2 Sheraton NTU Hospital Shandao Temple MRT
+case_15,bert_frozen,4,1249281897429432511,0.8047745263157895,4.85,Moti's house-A
+case_15,bert_frozen,5,18219195,0.8001282631578948,4.82,台北西門町Ximen Luxury輕鬆旅A+新大樓電梯陽台 洗衣機獨立門戶 MRT西門站步行 3分鐘
+case_15,bert_frozen,6,918399349266578632,0.7948433684210525,4.6,光之白(4-6人)
+case_15,bert_frozen,7,1498270759104675795,0.7847021052631579,5.0,New 2BR | 2 Toilets | Elevator | Near 101 & Dome
+case_15,bert_frozen,8,985107062884252717,0.7667292105263158,4.91,Low budget old backpacker room in Ximen（請讀房源敘述）
+case_15,bert_frozen,9,765686828534709613,0.6907394736842105,4.78,3 Near NTU.NTNU捷運站旁走路一分鐘的公寓套房perfect studio
+case_15,bert_frozen,10,15934211,0.6886744210526317,4.42,台北車站對面Allen度假2~6人房
+case_16,bert_frozen,1,632364417150708971,0.72235215,4.84,Spacious 2-Bed Home in Shida Market great location
+case_16,bert_frozen,2,1491249209370879427,0.69261,4.95,a 城市舒眠提案｜像家一樣溫暖的靜謐空間｜3 mins to blue n brown lines
+case_16,bert_frozen,3,27450963,0.6893693,4.82,"River View, New, Modern, Footstep to Night Market"
+case_16,bert_frozen,4,10150463,0.66892505,4.96,H Oasis nxt NTU / NTNU Single Room
+case_16,bert_frozen,5,1488289428814168989,0.65618295,4.73,台北設計風宅｜三房六床雙衛浴・核心地段・舒適又便利
+case_16,bert_frozen,6,1911361,0.656002,4.47,Taipei 101 Wu's Casita
+case_16,bert_frozen,7,922453021380974840,0.61579475,4.8,TPEHS XN916/黃色繽紛/夜市/西門町/台北車站/捷運西門站走路6分鐘/電梯/住1-6人
+case_16,bert_frozen,8,902602739482681065,0.613889,4.75,［月租］6 mins to MRT Aprt. 2-4ppl 台北京站中山雙捷運/兩房一廳/寧夏夜市
+case_16,bert_frozen,9,1089809633688989134,0.5869747999999999,4.79,SUO-2頂級套房 3Mins Ximen MRT 西門町時尚房
+case_16,bert_frozen,10,1125060161086772702,0.5695200499999999,4.68,1793完美地點靠近雙連捷運站、寧夏夜市、赤峰街，文創商店、美食餐廳林立
+case_17,bert_frozen,1,19980159,0.7917404736842105,4.88,"A.K Easy Stay捷運西門站6號口,5分鐘2人房Mrt Ximen exit6.5min月租"
+case_17,bert_frozen,2,30826623,0.7699809999999999,4.48,全新裝潢41捷運步行只要3分鐘/臨江夜市/101信義商圈/松菸文創誠品/木柵動物園貓空纜車
+case_17,bert_frozen,3,911315797800647176,0.764301052631579,5.0,*Taipei Elegance* : 3BR in Zhongxiao Dunhua Center
+case_17,bert_frozen,4,37694427,0.7521193157894738,4.88,Love.好窩(B)電梯管理大樓/MRT六張犁7 min/專人收垃圾
+case_17,bert_frozen,5,42144624,0.6833278421052632,4.5,"Taipei NTNU/NTU ( 1min Taipower MRT, Shida market)"
+case_17,bert_frozen,6,1410135879240014588,0.6722945263157895,4.68,(秋)西門町/Ximen MRT7分鐘/電梯/2-6人/獨立門戶/陽台
+case_17,bert_frozen,7,1070913429574021660,0.6442687894736842,4.76,Longshan Temple MRT
+case_17,bert_frozen,8,1486740654831419843,0.6404761578947369,4.72,Compact Single Room｜Taipei Main STA.
+case_17,bert_frozen,9,46701535,0.6286285789473685,4.36,L4/文旅6人房/二房一廳一衛/雙線MRT南京復興5min/小巨蛋/松山機場/東區
+case_17,bert_frozen,10,1440318427192611603,0.5946902105263159,4.49,[有窗]Family Friendly Wooden Stay Sleeps | Near MRT
+case_18,bert_frozen,1,990565569140981821,0.7547619545454545,4.84,TPEHS  HK401/午後空間/西門町/夜市/台北車站/捷運西門町站走路6分鐘/電梯/住1-6人
+case_18,bert_frozen,2,941769468734169853,0.7349040909090909,4.79,W49N【西門電梯大樓 2房1衛】定期清潔與消毒/捷運西門站10分鐘/包裹代收／免追垃圾車 長租～
+case_18,bert_frozen,3,914874460132082126,0.728104,4.9,旅家雅舍11EF＠5B3B/電梯/10~14人古亭MRT 師大永康商圈
+case_18,bert_frozen,4,1211903908874462211,0.7191378636363637,4.87,Da'an 2BR • MRT at Door • 2 Baths + Workspace
+case_18,bert_frozen,5,24091419,0.7124819545454546,4.57,台北西門町 ~  青綠色 ~ (電梯/獨立衛浴間~禁菸)
+case_18,bert_frozen,6,45151585,0.6816820454545455,4.67,"Sleep Inn R4, 2-4人房, 101景 高樓層"
+case_18,bert_frozen,7,932530025864330666,0.6816795909090909,4.86,H9｜ 2-4Pax・Bidet・500mToXimenMRT・Lift・Heater
+case_18,bert_frozen,8,944490798474124575,0.6801604545454546,4.88,3/6minWalkXimenMRT/Lift/AC+H/WiFi/Washer/Microwave
+case_18,bert_frozen,9,690955889699049256,0.6674245,4.46,J3/靜謐裸色11人房/四房二衛/101跨年煙火/通化夜市/捷運101站、六張犁站8分鐘/信義商圈
+case_18,bert_frozen,10,775597173120420984,0.6354200454545454,4.8,SC Apt w/ lift near Ximen MRT 西門町Loft 近西門地鐵站 獨立浴室
+case_19,bert_frozen,1,1270851241063358413,0.7576133333333332,4.87,H42｜3-6Pax・Bidet・500mToXimenMRT・Microwave・Lift
+case_19,bert_frozen,2,34829989,0.7572064444444444,4.68,Taipei LUXURY/JIANTAN MRT 6 MIN/TAIPEI 101/XIMEN.
+case_19,bert_frozen,3,53266572,0.7406238888888889,4.98,西門 Ximen 捷運步行4分鐘，高樓層好安靜- Ur home away from home
+case_19,bert_frozen,4,753222264412770539,0.7279140555555556,4.84,SKY101景觀房2～6人房1分鐘到捷運M6出口 有陽台
+case_19,bert_frozen,5,957416316141090596,0.7171958888888889,4.96,Luxury Family Size Home｜5-min 101/MRT｜Sleeps 8
+case_19,bert_frozen,6,9686963,0.7110649444444443,4.9,Taipei 101 view+spacious+sunny house 台北101景觀陽光屋
+case_19,bert_frozen,7,693846133972752412,0.6870371666666667,4.95,走路2mins永春MRT饒河夜市Taipei 101大廚房大多人空間
+case_19,bert_frozen,8,1128108931742706459,0.6514132777777778,4.74,"台北 Ximen-夢想莊園,西門町站2分鐘,一大獨立套房4-10人（早餐免費供應）"
+case_19,bert_frozen,9,648931913187650395,0.6202604444444445,4.39,[Loft Taipei] 3 mins to MRT｜高樓層景觀窗｜舒適設計
+case_19,bert_frozen,10,885918476168948005,0.5459102777777778,4.54,通化夜市5分/近101/2bed/MRT8分/4人/市中心/大廚房/柚木大理石/電梯/Loft/月租
+case_20,bert_frozen,1,1491298342803152663,0.756211238095238,4.92,3 private rooms(same floor)
+case_20,bert_frozen,2,1292408143687836594,0.7327039523809524,4.95,Stylish 1B1b Taipei Main Station
+case_20,bert_frozen,3,23681472,0.7294260952380952,4.88,台北101附近地鐵市政府站3分鐘美食逛街全都有月租優惠20%
+case_20,bert_frozen,4,39737113,0.7200225714285715,4.97,3 mins to MRT｜Sunlight Park View｜Own Bathroom｜K22
+case_20,bert_frozen,5,1257670172496754537,0.7170636190476191,4.92,Family-friendly｜30s 夜市｜Near Taipei 101｜10mins MRT
+case_20,bert_frozen,6,34244190,0.695430380952381,4.87,【微笑的家 Smile】2~4人房  優質房源/有陽台/洗衣機/WIFI/西門站步行5分鐘
+case_20,bert_frozen,7,52800836,0.6921429523809524,4.81,Cosy Apt in front of Park; 3 minutes to MRT
+case_20,bert_frozen,8,37977824,0.6222954761904762,4.1,Taipei Stn  Single Rm經典單人房(shared bath) SL
+case_20,bert_frozen,9,1320760102931608987,0.6066459523809523,4.75,Taipei Dome#Taipei 101#MRT 3 min#Ximen#1-10 pax
+case_20,bert_frozen,10,1051057647509200277,0.5966810952380952,4.7,台北101discountD702黑色琴鍵/夜市台北車站西門町/捷運西門站走路5分鐘/電梯1-6人

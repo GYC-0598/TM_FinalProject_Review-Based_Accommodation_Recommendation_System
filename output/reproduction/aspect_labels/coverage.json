@@ -1,0 +1,27 @@
+{
+  "reviews": 1200,
+  "listings": 100,
+  "candidate_pairs": 200,
+  "review_annotations_per_aspect": {
+    "Cleanliness": 414,
+    "Location": 874,
+    "Quietness": 137,
+    "Service": 625,
+    "Facilities": 486,
+    "Value": 102,
+    "Wi-Fi": 36
+  },
+  "listing_coverage_per_aspect": {
+    "Cleanliness": 98,
+    "Location": 100,
+    "Quietness": 74,
+    "Service": 100,
+    "Facilities": 100,
+    "Value": 57,
+    "Wi-Fi": 28
+  },
+  "missing_policy_primary": "impute 2 after pooling observed ratings",
+  "missing_policy_sensitivity": "skip missing aspects and renormalize weights",
+  "relevance_mapping": "1.5 * (weighted aspect score - 1)",
+  "annotation": "deterministic phrase rules, unverified; 1 adverse, 2 mixed or mention only, 3 favorable"
+}

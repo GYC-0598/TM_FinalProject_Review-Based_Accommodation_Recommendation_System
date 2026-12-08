@@ -1,0 +1,378 @@
+{
+  "validation": {
+    "n_pairs": 12029,
+    "accuracy": 0.9107157702219636,
+    "macro_f1_four_way": 0.5531730007282547,
+    "macro_f1_sentiment_only_classes": 0.4201556660323303,
+    "mentioned_detection": {
+      "precision": 0.64086859688196,
+      "recall": 0.7683578104138852,
+      "f1": 0.6988463873709775
+    },
+    "classification_report": {
+      "Not Mentioned": {
+        "precision": 0.9660901006547444,
+        "recall": 0.9387522552464154,
+        "f1-score": 0.9522250048160278,
+        "support": 10531.0
+      },
+      "Negative": {
+        "precision": 0.5295238095238095,
+        "recall": 0.6191536748329621,
+        "f1-score": 0.5708418891170431,
+        "support": 449.0
+      },
+      "Neutral": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 24.0
+      },
+      "Positive": {
+        "precision": 0.6233254531126872,
+        "recall": 0.7717073170731708,
+        "f1-score": 0.6896251089799477,
+        "support": 1025.0
+      },
+      "accuracy": 0.9107157702219636,
+      "macro avg": {
+        "precision": 0.5297348408228103,
+        "recall": 0.5824033117881371,
+        "f1-score": 0.5531730007282547,
+        "support": 12029.0
+      },
+      "weighted avg": {
+        "precision": 0.9186598744626991,
+        "recall": 0.9107157702219636,
+        "f1-score": 0.913713132482799,
+        "support": 12029.0
+      }
+    },
+    "confusion_matrix_labels": [
+      "Not Mentioned",
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "confusion_matrix": [
+      [
+        9886,
+        215,
+        1,
+        429
+      ],
+      [
+        129,
+        278,
+        1,
+        41
+      ],
+      [
+        10,
+        6,
+        0,
+        8
+      ],
+      [
+        208,
+        26,
+        0,
+        791
+      ]
+    ],
+    "by_aspect": {
+      "Cleanliness": {
+        "n_pairs": 1719,
+        "macro_f1_four_way": 0.53315968151437,
+        "support_by_label": {
+          "Not Mentioned": 1560,
+          "Positive": 119,
+          "Negative": 39,
+          "Neutral": 1
+        },
+        "predictions_by_label": {
+          "Not Mentioned": 1520,
+          "Positive": 136,
+          "Negative": 62,
+          "Neutral": 1
+        }
+      },
+      "Location": {
+        "n_pairs": 1718,
+        "macro_f1_four_way": 0.4659542235401162,
+        "support_by_label": {
+          "Not Mentioned": 1481,
+          "Positive": 217,
+          "Neutral": 5,
+          "Negative": 15
+        },
+        "predictions_by_label": {
+          "Not Mentioned": 1436,
+          "Positive": 275,
+          "Negative": 7
+        }
+      },
+      "Quietness": {
+        "n_pairs": 1718,
+        "macro_f1_four_way": 0.5528190323891647,
+        "support_by_label": {
+          "Not Mentioned": 1667,
+          "Positive": 29,
+          "Negative": 22
+        },
+        "predictions_by_label": {
+          "Not Mentioned": 1662,
+          "Negative": 29,
+          "Positive": 27
+        }
+      },
+      "Service": {
+        "n_pairs": 1719,
+        "macro_f1_four_way": 0.5027745067392562,
+        "support_by_label": {
+          "Not Mentioned": 1439,
+          "Positive": 210,
+          "Negative": 66,
+          "Neutral": 4
+        },
+        "predictions_by_label": {
+          "Not Mentioned": 1416,
+          "Positive": 241,
+          "Negative": 62
+        }
+      },
+      "Facilities": {
+        "n_pairs": 1717,
+        "macro_f1_four_way": 0.5218883482527772,
+        "support_by_label": {
+          "Negative": 274,
+          "Not Mentioned": 1012,
+          "Positive": 417,
+          "Neutral": 14
+        },
+        "predictions_by_label": {
+          "Positive": 559,
+          "Not Mentioned": 820,
+          "Negative": 337,
+          "Neutral": 1
+        }
+      },
+      "Value": {
+        "n_pairs": 1719,
+        "macro_f1_four_way": 0.4371815422757972,
+        "support_by_label": {
+          "Not Mentioned": 1665,
+          "Negative": 24,
+          "Positive": 30
+        },
+        "predictions_by_label": {
+          "Not Mentioned": 1677,
+          "Positive": 26,
+          "Negative": 16
+        }
+      },
+      "Wi-Fi": {
+        "n_pairs": 1719,
+        "macro_f1_four_way": 0.6274628434536031,
+        "support_by_label": {
+          "Not Mentioned": 1707,
+          "Negative": 9,
+          "Positive": 3
+        },
+        "predictions_by_label": {
+          "Not Mentioned": 1702,
+          "Negative": 12,
+          "Positive": 5
+        }
+      }
+    }
+  },
+  "test": {
+    "n_pairs": 12064,
+    "accuracy": 0.9140417771883289,
+    "macro_f1_four_way": 0.5567178452304651,
+    "macro_f1_sentiment_only_classes": 0.42401481343483693,
+    "mentioned_detection": {
+      "precision": 0.6522702104097453,
+      "recall": 0.790073775989269,
+      "f1": 0.7145890203215044
+    },
+    "classification_report": {
+      "Not Mentioned": {
+        "precision": 0.9694872294794307,
+        "recall": 0.9406034238153788,
+        "f1-score": 0.9548269406173492,
+        "support": 10573.0
+      },
+      "Negative": {
+        "precision": 0.5288966725043783,
+        "recall": 0.598019801980198,
+        "f1-score": 0.5613382899628253,
+        "support": 505.0
+      },
+      "Neutral": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 24.0
+      },
+      "Positive": {
+        "precision": 0.6326034063260341,
+        "recall": 0.8108108108108109,
+        "f1-score": 0.7107061503416856,
+        "support": 962.0
+      },
+      "accuracy": 0.9140417771883289,
+      "macro avg": {
+        "precision": 0.5327468270774608,
+        "recall": 0.5873585091515969,
+        "f1-score": 0.5567178452304651,
+        "support": 12064.0
+      },
+      "weighted avg": {
+        "precision": 0.9222518048562978,
+        "recall": 0.9140417771883289,
+        "f1-score": 0.91698942276253,
+        "support": 12064.0
+      }
+    },
+    "confusion_matrix_labels": [
+      "Not Mentioned",
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "confusion_matrix": [
+      [
+        9945,
+        242,
+        2,
+        384
+      ],
+      [
+        149,
+        302,
+        0,
+        54
+      ],
+      [
+        7,
+        2,
+        0,
+        15
+      ],
+      [
+        157,
+        25,
+        0,
+        780
+      ]
+    ],
+    "by_aspect": {
+      "Cleanliness": {
+        "n_pairs": 1724,
+        "macro_f1_four_way": 0.5138408036547724,
+        "support_by_label": {
+          "Not Mentioned": 1560,
+          "Positive": 103,
+          "Negative": 61
+        },
+        "predictions_by_label": {
+          "Not Mentioned": 1507,
+          "Positive": 130,
+          "Negative": 87
+        }
+      },
+      "Location": {
+        "n_pairs": 1723,
+        "macro_f1_four_way": 0.46527122002946697,
+        "support_by_label": {
+          "Positive": 202,
+          "Not Mentioned": 1480,
+          "Negative": 35,
+          "Neutral": 6
+        },
+        "predictions_by_label": {
+          "Positive": 254,
+          "Not Mentioned": 1457,
+          "Negative": 11,
+          "Neutral": 1
+        }
+      },
+      "Quietness": {
+        "n_pairs": 1724,
+        "macro_f1_four_way": 0.5736439653768705,
+        "support_by_label": {
+          "Not Mentioned": 1657,
+          "Negative": 35,
+          "Positive": 32
+        },
+        "predictions_by_label": {
+          "Not Mentioned": 1661,
+          "Positive": 29,
+          "Negative": 34
+        }
+      },
+      "Service": {
+        "n_pairs": 1722,
+        "macro_f1_four_way": 0.5388999459318369,
+        "support_by_label": {
+          "Not Mentioned": 1418,
+          "Positive": 232,
+          "Negative": 71,
+          "Neutral": 1
+        },
+        "predictions_by_label": {
+          "Not Mentioned": 1391,
+          "Positive": 274,
+          "Negative": 57
+        }
+      },
+      "Facilities": {
+        "n_pairs": 1723,
+        "macro_f1_four_way": 0.5318684334730462,
+        "support_by_label": {
+          "Not Mentioned": 1079,
+          "Positive": 356,
+          "Negative": 274,
+          "Neutral": 14
+        },
+        "predictions_by_label": {
+          "Not Mentioned": 850,
+          "Positive": 516,
+          "Negative": 356,
+          "Neutral": 1
+        }
+      },
+      "Value": {
+        "n_pairs": 1724,
+        "macro_f1_four_way": 0.4288806583165872,
+        "support_by_label": {
+          "Not Mentioned": 1665,
+          "Positive": 32,
+          "Negative": 24,
+          "Neutral": 3
+        },
+        "predictions_by_label": {
+          "Not Mentioned": 1678,
+          "Negative": 20,
+          "Positive": 26
+        }
+      },
+      "Wi-Fi": {
+        "n_pairs": 1724,
+        "macro_f1_four_way": 0.699349091852009,
+        "support_by_label": {
+          "Not Mentioned": 1714,
+          "Negative": 5,
+          "Positive": 5
+        },
+        "predictions_by_label": {
+          "Not Mentioned": 1714,
+          "Negative": 6,
+          "Positive": 4
+        }
+      }
+    }
+  }
+}

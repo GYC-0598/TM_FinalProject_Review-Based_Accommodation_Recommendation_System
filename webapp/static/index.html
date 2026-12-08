@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <title>Taipei Stay Lab · 台北住宿推薦</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/assets/styles.css">
+  <script src="/assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到內容</a>
+  <header class="site-header">
+    <div class="shell topbar">
+      <a class="brand" href="#recommend" aria-label="Taipei Stay Lab 首頁">
+        <span class="brand-mark" aria-hidden="true">T</span>
+        <span>Taipei Stay <b>Lab</b></span>
+      </a>
+      <nav aria-label="主要功能">
+        <a href="#recommend" aria-current="page">住宿推薦</a>
+        <a href="#analyze">評論分析</a>
+        <a href="#results">實驗結果</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell" id="main">
+    <p id="app-error" class="notice error" role="alert" hidden></p>
+
+    <section data-view="recommend" aria-labelledby="recommend-title">
+      <div class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> 台北 Airbnb · 評論導向推薦</p>
+          <h1 id="recommend-title">在台北，<br>找到適合你的住宿<span>。</span></h1>
+          <p>調整七個面向的偏好，從台北 Airbnb 樣本中找出值得優先查看的 5 間房源。</p>
+        </div>
+        <div class="hero-art" aria-hidden="true"><div class="orbit"></div><div class="orbit inner"></div><div class="tower"></div><div class="horizon"></div></div>
+      </div>
+      <div class="workspace">
+        <form class="panel controls" id="recommend-form">
+          <div class="section-head"><div><h2>住宿偏好</h2><p>0 代表不納入排序，5 代表最重視。</p></div><button type="button" class="text-button" id="reset-weights">重設</button></div>
+          <div id="sliders" class="sliders"></div>
+          <label class="select-label" for="recommend-model">房源特徵模型</label>
+          <select id="recommend-model" required></select>
+          <button type="submit" class="primary">推薦住宿 <span aria-hidden="true">↗</span></button>
+          <p class="notice error" id="recommend-error" role="alert" hidden></p>
+        </form>
+        <section class="ranking" aria-labelledby="ranking-title">
+          <div class="section-head"><div><h2 id="ranking-title">推薦房源</h2><p id="ranking-status" role="status">正在載入房源排行…</p></div></div>
+          <ol id="listings" class="listing-list"></ol>
+          <p class="footnote">排名依歷史評論與房源樣本計算。即時價格、可訂日期與最新資料請以 Airbnb 為準。</p>
+        </section>
+      </div>
+    </section>
+
+    <section data-view="analyze" aria-labelledby="analyze-title" hidden>
+      <div class="page-heading"><p class="eyebrow"><span></span> 文字情緒推論</p><h1 id="analyze-title">一段評論，七個面向。</h1><p>輸入一段簡短英文住宿評論。模型會為每個面向輸出四類分數。</p></div>
+      <div class="workspace analysis-grid">
+        <form class="panel controls" id="analysis-form">
+          <div class="section-head"><h2>輸入評論</h2><button type="button" class="text-button" id="sample-review">帶入範例</button></div>
+          <label class="sr-only" for="review">英文住宿評論</label>
+          <textarea id="review" maxlength="600" required placeholder="The room was spotless, but it was noisy at night."></textarea>
+          <p id="character-count" class="counter">0 / 600</p>
+          <label class="select-label" for="analysis-model">情緒模型</label>
+          <select id="analysis-model" required></select>
+          <button type="submit" class="primary">分析評論 <span aria-hidden="true">↗</span></button>
+          <p class="notice error" id="analysis-error" role="alert" hidden></p>
+        </form>
+        <section aria-labelledby="sentiment-title">
+          <div class="section-head"><div><h2 id="sentiment-title">面向分析</h2><p id="analysis-status" role="status">送出評論後查看七個面向的結果。</p></div></div>
+          <div id="sentiments" class="sentiments"></div>
+          <p class="footnote">模型主要在英文資料上訓練。長輸入可能被 tokenizer 截斷。分類分數未經機率校準。</p>
+        </section>
+      </div>
+    </section>
+
+    <section data-view="results" aria-labelledby="results-title" hidden>
+      <div class="page-heading"><h1 id="results-title">統計實驗結果</h1><p>推薦方法的配對比較、面向與整體星等的關聯，以及排名消融分析。</p></div>
+      <p id="experiment-status" role="status">正在載入實驗紀錄…</p>
+      <div id="experiment-content"></div>
+    </section>
+  </main>
+  <footer class="shell footer"><span>Taipei Stay Lab</span><a href="/docs">API 文件 ↗</a></footer>
+</body>
+</html>

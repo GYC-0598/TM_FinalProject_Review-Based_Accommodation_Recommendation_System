@@ -1,0 +1,360 @@
+{
+  "source": "TRABL Hotel only, annotator 1 by default",
+  "split_summary": {
+    "train": {
+      "file": "data\\train.jsonl",
+      "annotator": 1,
+      "hotel_reviews": 2057,
+      "unique_snippets": 9326,
+      "pairs": 26568,
+      "labels": {
+        "Not Mentioned": 18652,
+        "Positive": 5412,
+        "Negative": 2389,
+        "Neutral": 115
+      },
+      "aspects": {
+        "Location": 3998,
+        "Service": 4039,
+        "Facilities": 5333,
+        "Wi-Fi": 3114,
+        "Quietness": 3237,
+        "Value": 3283,
+        "Cleanliness": 3564
+      },
+      "conflicting_snippet_aspects_discarded": {
+        "Facilities": 21,
+        "Quietness": 1,
+        "Service": 3,
+        "Location": 2,
+        "Cleanliness": 2
+      },
+      "blank_snippets_skipped": 0,
+      "unmapped_source_categories_top_20": [
+        {
+          "category": "food",
+          "count": 710
+        },
+        {
+          "category": "breakfast (by property)",
+          "count": 422
+        },
+        {
+          "category": "",
+          "count": 389
+        },
+        {
+          "category": "decor",
+          "count": 321
+        },
+        {
+          "category": "location with a view",
+          "count": 287
+        },
+        {
+          "category": "room type",
+          "count": 246
+        },
+        {
+          "category": "swimming pool",
+          "count": 190
+        },
+        {
+          "category": "parking",
+          "count": 173
+        },
+        {
+          "category": "restaurant",
+          "count": 132
+        },
+        {
+          "category": "access to the beach",
+          "count": 120
+        },
+        {
+          "category": "bar",
+          "count": 98
+        },
+        {
+          "category": "sightseeing",
+          "count": 85
+        },
+        {
+          "category": "accessibility facilities",
+          "count": 57
+        },
+        {
+          "category": "garden",
+          "count": 48
+        },
+        {
+          "category": "stairs",
+          "count": 45
+        },
+        {
+          "category": "balcony",
+          "count": 44
+        },
+        {
+          "category": "communal lounge/tv room",
+          "count": 41
+        },
+        {
+          "category": "kids",
+          "count": 41
+        },
+        {
+          "category": "dinner",
+          "count": 40
+        },
+        {
+          "category": "pets policy",
+          "count": 37
+        }
+      ],
+      "train_negative_pairs_per_snippet": 2,
+      "synthetic_not_mentioned_warning": "Missing aspect=weak negative label, not independently annotated."
+    },
+    "val": {
+      "file": "data\\val.jsonl",
+      "annotator": 1,
+      "hotel_reviews": 357,
+      "unique_snippets": 1719,
+      "pairs": 12029,
+      "labels": {
+        "Negative": 449,
+        "Not Mentioned": 10531,
+        "Positive": 1025,
+        "Neutral": 24
+      },
+      "aspects": {
+        "Facilities": 1717,
+        "Cleanliness": 1719,
+        "Location": 1718,
+        "Quietness": 1718,
+        "Service": 1719,
+        "Value": 1719,
+        "Wi-Fi": 1719
+      },
+      "conflicting_snippet_aspects_discarded": {
+        "Facilities": 2,
+        "Location": 1,
+        "Quietness": 1
+      },
+      "blank_snippets_skipped": 0,
+      "unmapped_source_categories_top_20": [
+        {
+          "category": "food",
+          "count": 112
+        },
+        {
+          "category": "decor",
+          "count": 65
+        },
+        {
+          "category": "breakfast (by property)",
+          "count": 64
+        },
+        {
+          "category": "room type",
+          "count": 51
+        },
+        {
+          "category": "location with a view",
+          "count": 51
+        },
+        {
+          "category": "",
+          "count": 50
+        },
+        {
+          "category": "swimming pool",
+          "count": 37
+        },
+        {
+          "category": "access to the beach",
+          "count": 31
+        },
+        {
+          "category": "parking",
+          "count": 26
+        },
+        {
+          "category": "restaurant",
+          "count": 24
+        },
+        {
+          "category": "bar",
+          "count": 18
+        },
+        {
+          "category": "sightseeing",
+          "count": 16
+        },
+        {
+          "category": "spa",
+          "count": 12
+        },
+        {
+          "category": "garden",
+          "count": 11
+        },
+        {
+          "category": "nature-peaceful trip",
+          "count": 11
+        },
+        {
+          "category": "terrace",
+          "count": 10
+        },
+        {
+          "category": "tour service",
+          "count": 10
+        },
+        {
+          "category": "accessibility facilities",
+          "count": 10
+        },
+        {
+          "category": "communal lounge/tv room",
+          "count": 10
+        },
+        {
+          "category": "towel",
+          "count": 9
+        }
+      ],
+      "train_negative_pairs_per_snippet": "all",
+      "synthetic_not_mentioned_warning": "Missing aspect=weak negative label, not independently annotated."
+    },
+    "test": {
+      "file": "data\\test.jsonl",
+      "annotator": 1,
+      "hotel_reviews": 382,
+      "unique_snippets": 1724,
+      "pairs": 12064,
+      "labels": {
+        "Positive": 962,
+        "Not Mentioned": 10573,
+        "Negative": 505,
+        "Neutral": 24
+      },
+      "aspects": {
+        "Location": 1723,
+        "Cleanliness": 1724,
+        "Quietness": 1724,
+        "Service": 1722,
+        "Facilities": 1723,
+        "Value": 1724,
+        "Wi-Fi": 1724
+      },
+      "conflicting_snippet_aspects_discarded": {
+        "Location": 1,
+        "Service": 2,
+        "Facilities": 1
+      },
+      "blank_snippets_skipped": 0,
+      "unmapped_source_categories_top_20": [
+        {
+          "category": "food",
+          "count": 130
+        },
+        {
+          "category": "",
+          "count": 71
+        },
+        {
+          "category": "breakfast (by property)",
+          "count": 71
+        },
+        {
+          "category": "decor",
+          "count": 56
+        },
+        {
+          "category": "swimming pool",
+          "count": 54
+        },
+        {
+          "category": "room type",
+          "count": 50
+        },
+        {
+          "category": "location with a view",
+          "count": 49
+        },
+        {
+          "category": "parking",
+          "count": 26
+        },
+        {
+          "category": "restaurant",
+          "count": 25
+        },
+        {
+          "category": "access to the beach",
+          "count": 19
+        },
+        {
+          "category": "towel",
+          "count": 15
+        },
+        {
+          "category": "bar",
+          "count": 15
+        },
+        {
+          "category": "sightseeing",
+          "count": 12
+        },
+        {
+          "category": "dinner",
+          "count": 10
+        },
+        {
+          "category": "garden",
+          "count": 10
+        },
+        {
+          "category": "spa",
+          "count": 9
+        },
+        {
+          "category": "wellness area",
+          "count": 8
+        },
+        {
+          "category": "shuttle service",
+          "count": 8
+        },
+        {
+          "category": "kids",
+          "count": 7
+        },
+        {
+          "category": "accessibility facilities",
+          "count": 6
+        }
+      ],
+      "train_negative_pairs_per_snippet": "all",
+      "synthetic_not_mentioned_warning": "Missing aspect=weak negative label, not independently annotated."
+    }
+  },
+  "aspects": [
+    "Cleanliness",
+    "Location",
+    "Quietness",
+    "Service",
+    "Facilities",
+    "Value",
+    "Wi-Fi"
+  ],
+  "labels": [
+    "Not Mentioned",
+    "Negative",
+    "Neutral",
+    "Positive"
+  ],
+  "backend": "bert_frozen",
+  "seed": 42
+}

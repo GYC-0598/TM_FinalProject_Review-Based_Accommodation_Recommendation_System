@@ -1,0 +1,57 @@
+{
+  "classification": {
+    "validation": {
+      "accuracy": {
+        "frozen": 0.9107157702219636,
+        "fine_tuned": 0.9518663230526229,
+        "fine_tuned_minus_frozen": 0.04115055283065927
+      },
+      "macro_f1_four_way": {
+        "frozen": 0.5531730007282547,
+        "fine_tuned": 0.6639649362367099,
+        "fine_tuned_minus_frozen": 0.11079193550845523
+      }
+    },
+    "test": {
+      "accuracy": {
+        "frozen": 0.9140417771883289,
+        "fine_tuned": 0.9578083554376657,
+        "fine_tuned_minus_frozen": 0.04376657824933683
+      },
+      "macro_f1_four_way": {
+        "frozen": 0.5567178452304651,
+        "fine_tuned": 0.6556377557415451,
+        "fine_tuned_minus_frozen": 0.09891991051108007
+      }
+    }
+  },
+  "fine_tuned_metrics_source": "output\\metrics_bert.json",
+  "fine_tuned_profiles_source": "output\\reproduction\\drive_models\\profiles_bert.csv",
+  "recommendation_input_dir": "output\\recommendation",
+  "frozen_model": {
+    "backend": "bert_frozen",
+    "model_name": "output/models/bert_base",
+    "base_revision": "86b5e0934494bd15c9632b12f734a8a67f723594",
+    "encoder_frozen": true,
+    "head": "multinomial logistic regression on pooled BERT output",
+    "selected_C": 10.0,
+    "aspects": [
+      "Cleanliness",
+      "Location",
+      "Quietness",
+      "Service",
+      "Facilities",
+      "Value",
+      "Wi-Fi"
+    ],
+    "labels": [
+      "Not Mentioned",
+      "Negative",
+      "Neutral",
+      "Positive"
+    ],
+    "max_length": 192,
+    "batch_size": 64,
+    "seed": 42
+  }
+}

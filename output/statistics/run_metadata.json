@@ -1,0 +1,22 @@
+{
+  "seed": 20261201,
+  "bootstrap": 5000,
+  "python": "3.13.2",
+  "pandas": "2.2.3",
+  "numpy": "2.2.4",
+  "scipy": "1.15.2",
+  "matplotlib": "3.10.1",
+  "sha256": {
+    "output\\recommendation\\selected_listings.csv": "2dbb65e89539dd2b7cd10a534a0e11c0c082f58ba8cf3558b0803b61e27df249",
+    "output\\recommendation\\profiles_bert.csv": "90d1a90ffbbb8eab44d9cb367e43322cba81e624b52a4a8303b95bdf7e37a973",
+    "output\\recommendation\\profiles_tfidf.csv": "15c8a495b0be33b8bee68785fc1a80053034fbd1a24c5e3e444a7da8cd7db481",
+    "output\\recommendation\\preference_cases.csv": "1f2c8c5f64c5f6aa06b843f4462b84a936ef01e298dadd02d98496892119be28",
+    "output\\recommendation\\evaluation_candidates.csv": "22145526f16a3d8a45e3ef7538ddd8a3d1ab8e365faf93d7528c3dd5f9a08feb",
+    "output\\recommendation\\recommendation_rankings.csv": "59f114443cf087faf7c92b331fda93b7d1d6e8db1e59d51ff010b32b593590bd",
+    "output\\reproduction\\drive_models\\ndcg_by_case.csv": "364cc555859a89da7e90a309950f95e59977bc1d7e658217c6f74546c6150ec9",
+    "output\\reproduction\\drive_models\\relevance_labels.csv": "ed1b813fc1b73984086683c8c42498aa8d9d73b0d13e042f906a4cbc7fb617ac",
+    "output\\reproduction\\frozen_bert\\ndcg_by_case.csv": "078ce79f6d8e4cb07d903ff87898e9bdfddcbeb4f5aa4999b01a568aefe0bfc4",
+    "output\\reproduction\\frozen_bert\\profiles_bert_frozen.csv": "c05a5245a0ac9730656bcc05c3e01b5109d3668ea95bf7d53eaebb47f7e6e1dc",
+    "output\\reproduction\\frozen_bert\\recommendation_rankings.csv": "a2a1a33063645f17b346f9d107939333b312e539ba1340012e6c04086956a49c"
+  }
+}

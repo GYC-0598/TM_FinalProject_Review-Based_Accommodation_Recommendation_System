@@ -6,6 +6,7 @@ __pycache__/
 # Model checkpoints
 output/models/
 output/checkpoints/
+output/reproduction/*/models/
 
 # Some README files
 airbnb_dataset_README_zh.md

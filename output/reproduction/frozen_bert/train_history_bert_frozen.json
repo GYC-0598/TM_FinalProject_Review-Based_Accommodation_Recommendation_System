@@ -1,0 +1,21 @@
+{
+  "selected_C": 10.0,
+  "validation_search": [
+    {
+      "C": 0.01,
+      "validation_macro_f1": 0.45759324373306315
+    },
+    {
+      "C": 0.1,
+      "validation_macro_f1": 0.519278594279807
+    },
+    {
+      "C": 1.0,
+      "validation_macro_f1": 0.5482714243600775
+    },
+    {
+      "C": 10.0,
+      "validation_macro_f1": 0.5531730007282547
+    }
+  ]
+}
